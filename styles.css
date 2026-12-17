@@ -249,3 +249,86 @@ footer .wrap{min-width:0}
  .detail-list,.directory-grid,.ref-offer-grid,.popular-grid{grid-template-columns:1fr}
  .topflex{justify-content:flex-start}
 }
+
+/* SHAMS reference-inspired responsive redesign */
+:root{--navy:#071b4b;--gold:#f4c94f;--ink:#17243b;--muted:#657187;--paper:#f5f7fa;--line:#e4e8ef}
+body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink);line-height:1.65}
+.wrap{width:min(1180px,calc(100% - 56px));margin-inline:auto}
+.topbar{background:#061638;color:#e8edf6}
+.topflex{min-height:42px;justify-content:flex-end;font-size:11px}
+header{z-index:30}
+nav{width:min(1180px,calc(100% - 56px));background:var(--navy);box-shadow:0 12px 35px #06163835}
+.navlinks{min-height:62px}
+.navlinks>a,.drop>button{font-size:11px;letter-spacing:.6px;font-weight:800;color:#fff;padding-inline:15px}
+.brand strong,.brand small{color:#fff}
+.call,.goldbtn{background:var(--gold);color:#101a2e}
+.hero{min-height:700px;height:760px}
+.shade{background:linear-gradient(90deg,rgba(3,15,39,.88),rgba(3,15,39,.63) 52%,rgba(3,15,39,.15))}
+.herotext{padding-top:270px}
+.hero h1{font-size:clamp(48px,5.6vw,76px);line-height:1.05;max-width:760px}
+.hero h1 em{color:var(--gold)}
+.herotext>p{font-size:17px;max-width:650px}
+.goldbtn,.outlinebtn{min-height:48px;padding:13px 24px;border-radius:3px;font-size:11px;font-weight:900;letter-spacing:.7px}
+.section{padding:88px 0}
+.section h2,.page-content h2{color:var(--navy);font-size:clamp(30px,3.3vw,44px);line-height:1.16}
+.section h2 em{color:#a9853d}
+.eyebrow{color:#a17b36;font-size:10px;letter-spacing:2.5px;font-weight:900}
+.setup-types{grid-template-columns:repeat(3,minmax(0,1fr))}
+.setup-type{min-height:330px}
+.setup-copy h2{color:#fff}
+.setup-copy p{font-size:14px}
+.services,.service-directory,.partner-section,.resources{background:#f5f7fa}
+.cards{gap:18px}
+.cards article,.directory-grid article,.offer-grid article,.resources-grid article{background:#fff;border:1px solid var(--line);border-radius:2px;box-shadow:0 8px 28px #0d23400a}
+.cards article{padding:30px 25px}
+.cards h3,.directory-grid h3,.offer-grid h3,.resources-grid h3{color:var(--navy)}
+.directory-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.directory-grid article{border-top:3px solid var(--gold);padding:25px}
+.offer-grid,.resources-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.offer-grid article,.resources-grid article{padding:27px}
+.ref-offers{background:#f2f4f8}
+.ref-offer-grid article{border-top:4px solid var(--gold)}
+.ref-offer-grid article>a{background:var(--navy);border-radius:2px}
+.popular-grid>a{background:#f5f7fa;border:1px solid var(--line);border-bottom:3px solid var(--gold);padding:28px}
+.popular-grid h3{color:var(--navy)}
+.why{background:var(--navy)}
+.why h2{color:#fff}.why h2 em{color:var(--gold)}
+.contact{background:#f2f4f8}
+.contact form,.calculator form{border:1px solid var(--line);box-shadow:0 12px 35px #10213a0d}
+.contact input,.contact select,.contact textarea{min-height:44px;border-radius:2px;font-size:13px}
+.faq-list details{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-list summary{font-weight:800;color:var(--navy);cursor:pointer}
+footer{background:#061638;color:#d9e1ef;padding-top:55px}
+footer a,footer p{color:#d9e1ef}
+.wa-float{z-index:80;width:54px;height:54px}
+.page-hero{background:linear-gradient(120deg,#061638,#102f68)}
+.sidebox{background:#f5f7fa;border:1px solid var(--line)}
+@media(max-width:900px){
+ .wrap{width:calc(100% - 36px)}
+ .topbar{display:none}
+ header,header .head{height:90px}
+ header{background:var(--navy)}
+ nav.mobile-open{padding-top:130px}
+ .hero{height:auto;min-height:640px}
+ .herotext{padding-top:205px;padding-bottom:55px}
+ .hero h1{font-size:clamp(40px,7vw,58px)}
+ .setup-types{grid-template-columns:1fr}
+ .setup-type{min-height:270px}
+ .twocol{grid-template-columns:1fr;gap:30px}
+ .directory-grid,.popular-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .offer-grid,.resources-grid,.ref-offer-grid{grid-template-columns:1fr}
+ .section{padding:64px 0}
+}
+@media(max-width:560px){
+ .wrap{width:calc(100% - 30px)}
+ header,header .head{height:82px}
+ nav.mobile-open{padding:125px 22px 25px}
+ .hero{min-height:620px;background-position:60% center}
+ .herotext{padding-top:195px;padding-bottom:42px}
+ .hero h1{font-size:clamp(36px,9vw,46px)}
+ .actions{flex-wrap:wrap}
+ .hero-trust{flex-direction:column;gap:7px}
+ .section{padding:52px 0}
+ .cards,.directory-grid,.popular-grid{grid-template-columns:1fr}
+ .contact form,.calculator form{padding:20px}
+}
