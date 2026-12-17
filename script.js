@@ -1,8 +1,62 @@
+/* SHAMS website interactions */
+(() => {
+  const WA_NUMBER = "971588853354";
+  const nav = document.querySelector("header nav");
+  const menuButton = document.querySelector(".hamb");
 
-/* Robust navigation controls */
-const siteNav=document.querySelector("header nav");
-const menuButton=document.querySelector(".hamb");
-menuButton?.addEventListener("click",()=>{const open=siteNav.classList.toggle("mobile-open");menuButton.setAttribute("aria-expanded",String(open));});
-document.querySelectorAll("header nav .drop > button").forEach(button=>button.addEventListener("click",event=>{if(window.innerWidth<=900){event.preventDefault();button.parentElement.classList.toggle("open");}}));
-document.querySelectorAll("header nav .mega-cat").forEach(button=>button.addEventListener("click",()=>{const root=button.closest(".service-mega");root.querySelectorAll(".mega-cat").forEach(item=>item.classList.toggle("active",item===button));root.querySelectorAll(".mega-panel").forEach(panel=>panel.classList.toggle("active",panel.id===button.dataset.panel));}));
-document.querySelectorAll("header nav a").forEach(link=>link.addEventListener("click",()=>{if(window.innerWidth<=900){siteNav.classList.remove("mobile-open");menuButton?.setAttribute("aria-expanded","false");}}));
+  menuButton?.addEventListener("click", () => {
+    const open = nav?.classList.toggle("mobile-open") ?? false;
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+
+  document.querySelectorAll("header nav .drop > button").forEach(button => {
+    button.addEventListener("click", event => {
+      if (window.innerWidth <= 900) {
+        event.preventDefault();
+        const parent = button.parentElement;
+        parent.classList.toggle("open");
+      }
+    });
+  });
+
+  document.querySelectorAll(".mega-cat").forEach(button => {
+    button.addEventListener("click", () => {
+      const root = button.closest(".service-mega");
+      root?.querySelectorAll(".mega-cat").forEach(item => item.classList.toggle("active", item === button));
+      root?.querySelectorAll(".mega-panel").forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
+    });
+  });
+
+  document.querySelectorAll("header nav a").forEach(link => {
+    link.addEventListener("click", () => {
+      if (window.innerWidth <= 900) {
+        nav?.classList.remove("mobile-open");
+        menuButton?.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+
+  function sendToWhatsApp(form) {
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const fields = [];
+    for (const [key, value] of data.entries()) {
+      if (String(value).trim()) fields.push(key.replace(/[_-]/g, " ") + ": " + String(value).trim());
+    }
+    const message = "Hello SHAMS, I would like to enquire about your services.\n\n" + fields.join("\n");
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+  }
+
+  ["enquiry", "quick-enquiry", "page-enquiry"].forEach(id => {
+    const form = document.getElementById(id);
+    form?.addEventListener("submit", event => {
+      event.preventDefault();
+      sendToWhatsApp(form);
+    });
+  });
+
+  document.querySelectorAll(".year").forEach(node => node.textContent = new Date().getFullYear());
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+})();
