@@ -131,3 +131,60 @@ body{overflow-x:hidden}
   .copyright{font-size:10px;line-height:1.8}
   .wa-float{right:14px;bottom:14px}
 }
+
+/* Mobile presentation refined to follow the supplied Decisive Zone reference */
+@media(max-width:900px){
+  .topbar{display:none}
+  header{height:104px;background:#061747;position:relative;z-index:100}
+  header .head{height:104px;width:calc(100% - 34px)}
+  .brand strong{color:#fff;font-size:27px;letter-spacing:1px}
+  .brand small{color:#d6deed;font-size:7px;letter-spacing:1.5px}
+  .mark{display:none}
+  .call{display:none}
+  .hamb{display:grid;position:relative;z-index:1003;border:0;font-size:0;width:44px;height:44px}
+  .hamb:before{content:"☰";font-size:32px;color:#fff;line-height:1}
+  .hamb[aria-expanded="true"]:before{content:"×";font-size:42px;color:#ffdc42}
+  nav{display:none}
+  nav.mobile-open{display:block;position:fixed;inset:0;z-index:1002;width:100%;height:100dvh;overflow-y:auto;background:#061747;padding:150px 28px 35px}
+  nav.mobile-open:before{content:"SHAMS";position:absolute;top:46px;left:28px;color:#fff;font:800 29px Manrope;letter-spacing:1px}
+  nav.mobile-open:after{content:"DOCUMENT CLEARANCE SERVICES";position:absolute;top:82px;left:29px;color:#d6deed;font:700 8px "DM Sans";letter-spacing:1.7px}
+  body:has(nav.mobile-open){overflow:hidden}
+  nav.mobile-open .navlinks{width:100%;max-width:520px;margin:0 auto;display:flex;flex-direction:column;align-items:stretch;padding:0;gap:0}
+  nav.mobile-open .navlinks>a,nav.mobile-open .drop>button{min-height:62px;justify-content:space-between;padding:12px 0;color:#fff;border-bottom:1px solid #ffffff28;font-size:15px;letter-spacing:1.1px;font-weight:600}
+  nav.mobile-open .navlinks .navcta{display:flex;margin:20px 0 0;padding:14px 18px;justify-content:center;background:#ffda3d;color:#101a30;border:0}
+  nav.mobile-open .drop,nav.mobile-open .nested{position:static}
+  nav.mobile-open .dropdown,nav.mobile-open .sub{position:static;width:100%;box-shadow:none;border:0;background:#0b2057;padding:0}
+  nav.mobile-open .drop.open>.dropdown,nav.mobile-open .nested.open>.sub{display:block}
+  nav.mobile-open .dropdown a,nav.mobile-open .nested>button{background:#0b2057;color:#fff;padding:13px 16px;border-bottom:1px solid #ffffff18;font-size:13px}
+  nav.mobile-open .service-mega{display:none;position:static;width:100%;grid-template-columns:40% 60%;background:#0b2057}
+  nav.mobile-open .drop.open>.service-mega{display:grid}
+  nav.mobile-open .mega-cat{font-size:11px;min-height:53px;padding:8px}
+  nav.mobile-open .mega-panel a{font-size:11px;padding:11px 8px}
+  .hero{min-height:690px;height:auto;background-position:58% center}
+  .shade{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.48) 36%,rgba(0,0,0,.82) 100%)}
+  .herotext{padding-top:260px;padding-bottom:48px}
+  .hero-kicker{font-size:20px;font-weight:300}
+  .hero h1{font-size:clamp(40px,8.2vw,56px);line-height:1.12;letter-spacing:-.7px;margin:20px 0}
+  .herotext>p{font-size:15px;line-height:1.55;font-weight:600;color:#fff}
+  .actions{gap:10px}
+  .goldbtn,.outlinebtn{font-size:12px;padding:14px 18px;border-radius:10px}
+  .hero-trust{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px 16px;margin-top:28px;font-size:11px}
+}
+@media(max-width:560px){
+  header,header .head{height:104px}
+  .head{width:calc(100% - 34px)}
+  .brand strong{font-size:26px}
+  .hamb{width:42px;height:42px}
+  nav.mobile-open{padding:150px 28px 30px}
+  nav.mobile-open:before{top:44px;left:28px;font-size:29px}
+  nav.mobile-open:after{top:80px;left:29px}
+  nav.mobile-open .navlinks>a,nav.mobile-open .drop>button{min-height:59px;font-size:14px}
+  .hero{min-height:700px;background-position:60% center}
+  .herotext{padding-top:270px;padding-bottom:38px}
+  .hero h1{font-size:clamp(38px,9.5vw,48px);line-height:1.12}
+  .hero-kicker{font-size:18px}
+  .herotext>p{font-size:13px}
+  .actions{display:flex;flex-wrap:nowrap;gap:9px}
+  .goldbtn,.outlinebtn{padding:13px 14px;font-size:10px;white-space:nowrap}
+  .hero-trust{font-size:10px;gap:8px 12px}
+}
