@@ -31,7 +31,16 @@
     cats.forEach(button => button.addEventListener("click", () => activate(button)));
   });
 
-  document.querySelectorAll("header nav a").forEach(link => {
+
+  document.querySelectorAll("header nav .subdrop-trigger").forEach(link => {
+    link.addEventListener("click", event => {
+      if (window.innerWidth <= 900) {
+        event.preventDefault();
+        link.parentElement?.classList.toggle("open");
+      }
+    });
+  });
+\n  document.querySelectorAll("header nav a").forEach(link => {
     link.addEventListener("click", () => {
       if (window.innerWidth <= 900) {
         nav?.classList.remove("mobile-open");
