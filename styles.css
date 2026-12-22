@@ -881,3 +881,10 @@ footer .foot .logo-brand img{
  header .head .logo-brand{width:190px!important;height:60px!important;padding:5px 8px!important}
  footer .foot .logo-brand{width:220px!important;max-width:220px!important;flex-basis:220px!important;height:74px!important}
 }
+
+
+/* Enhance the supplied SHAMS logo's original teal, blue and gold colours */
+header .head .logo-brand img,
+footer .foot .logo-brand img{
+  filter:saturate(1.9) contrast(1.22) brightness(1.08)!important;
+}
