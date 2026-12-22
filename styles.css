@@ -838,3 +838,11 @@ header nav .navlinks>a,header nav .navlinks .drop>button{
   .herotext>p{font-size:13px!important}
   .hero-trust{flex-direction:column!important;gap:7px!important}
 }
+
+
+/* FINAL HOMEPAGE FIRST-SCREEN SPACING */
+@media(min-width:901px){
+  .hero{min-height:760px!important;height:auto!important}
+  .herotext{padding-top:165px!important;padding-bottom:78px!important}
+  .hero h1{font-size:clamp(46px,4.8vw,68px)!important;line-height:1.08!important}
+}
