@@ -522,3 +522,21 @@ header nav .service-mega .mega-cat.active{background:#10285f!important}
  header nav .service-mega .mega-panel{min-height:250px}
  header nav .service-mega .mega-panel a{font-size:11px!important;padding:11px 8px!important}
 }
+
+
+/* Final hard override for the two-column Services menu */
+header nav .drop .service-mega .mega-panels{display:block!important;background:#fff!important;min-width:0!important;min-height:270px!important}
+header nav .drop .service-mega .mega-panels .mega-panel{display:none!important;visibility:hidden!important;opacity:0!important;min-height:270px!important;background:#fff!important}
+header nav .drop .service-mega .mega-panels .mega-panel.active,
+header nav .drop .service-mega .mega-panels #lic.mega-panel.active,
+header nav .drop .service-mega .mega-panels #vis.mega-panel.active,
+header nav .drop .service-mega .mega-panels #fin.mega-panel.active,
+header nav .drop .service-mega .mega-panels #oth.mega-panel.active{
+ display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:column!important;position:relative!important;z-index:5!important
+}
+header nav .drop .service-mega .mega-panels .mega-panel.active a{
+ display:block!important;visibility:visible!important;opacity:1!important;color:#071947!important;background:#fff!important;
+ font-size:13px!important;font-weight:700!important;padding:13px 16px!important;
+ border-bottom:1px solid #dfe4ec!important;line-height:1.4!important
+}
+header nav .drop .service-mega .mega-panels .mega-panel.active a:hover{background:#f2f4f8!important;color:#987638!important}
