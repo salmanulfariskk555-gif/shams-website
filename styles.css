@@ -454,3 +454,27 @@ header .head .logo-brand img,
     width:205px!important;max-height:80px!important;
   }
 }
+
+
+/* Use complete transparent logo artwork without a white rectangle */
+header .head .logo-brand,.head .logo-brand{
+  flex:0 0 300px!important;width:300px!important;max-width:300px!important;
+  height:115px!important;padding:0!important;margin:0 auto 0 0!important;
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  overflow:visible!important;background:transparent!important;border:0!important;
+  border-radius:0!important;box-shadow:none!important;line-height:0!important;
+}
+header .head .logo-brand img,.head .logo-brand img{
+  display:block!important;width:300px!important;max-width:100%!important;
+  height:auto!important;max-height:115px!important;object-fit:contain!important;
+  object-position:left center!important;background:transparent!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+@media(max-width:900px){
+ header .head .logo-brand,.head .logo-brand{flex-basis:250px!important;width:250px!important;max-width:60vw!important;height:96px!important}
+ header .head .logo-brand img,.head .logo-brand img{width:250px!important;max-height:96px!important}
+}
+@media(max-width:620px){
+ header .head .logo-brand,.head .logo-brand{flex-basis:205px!important;width:205px!important;max-width:58vw!important;height:80px!important}
+ header .head .logo-brand img,.head .logo-brand img{width:205px!important;max-height:80px!important}
+}
