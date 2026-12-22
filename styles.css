@@ -846,3 +846,38 @@ header nav .navlinks>a,header nav .navlinks .drop>button{
   .herotext{padding-top:165px!important;padding-bottom:78px!important}
   .hero h1{font-size:clamp(46px,4.8vw,68px)!important;line-height:1.08!important}
 }
+
+
+/* SHAMS brand visibility — consistent header and footer logo on every page */
+header .head .logo-brand{
+  width:270px!important;max-width:270px!important;flex-basis:270px!important;
+  height:88px!important;max-height:88px!important;padding:7px 12px!important;
+  background:#fff!important;border:1px solid #e7eaf0!important;border-radius:9px!important;
+  box-shadow:0 3px 12px rgba(0,0,0,.12)!important;overflow:hidden!important;
+}
+header .head .logo-brand img{
+  width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+  object-fit:contain!important;object-position:center!important;
+}
+footer .foot .logo-brand{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:270px!important;max-width:270px!important;flex:0 0 270px!important;
+  height:88px!important;max-height:88px!important;padding:7px 12px!important;
+  background:#fff!important;border:1px solid #e7eaf0!important;border-radius:9px!important;
+  box-shadow:0 3px 12px rgba(0,0,0,.12)!important;overflow:hidden!important;
+}
+footer .foot .logo-brand img{
+  display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+  object-fit:contain!important;object-position:center!important;
+}
+@media(max-width:1000px) and (min-width:901px){
+ header .head .logo-brand{width:235px!important;max-width:235px!important;flex-basis:235px!important;height:78px!important;padding:6px 10px!important}
+}
+@media(max-width:900px){
+ header .head .logo-brand{width:min(230px,58vw)!important;max-width:230px!important;height:70px!important;padding:6px 10px!important}
+ footer .foot .logo-brand{width:250px!important;max-width:250px!important;flex-basis:250px!important;height:82px!important}
+}
+@media(max-width:560px){
+ header .head .logo-brand{width:190px!important;height:60px!important;padding:5px 8px!important}
+ footer .foot .logo-brand{width:220px!important;max-width:220px!important;flex-basis:220px!important;height:74px!important}
+}
