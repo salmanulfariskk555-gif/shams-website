@@ -334,3 +334,5 @@ footer a,footer p{color:#d9e1ef}
 }
 
 .logo-brand{display:flex;align-items:center;max-width:240px;height:72px;overflow:hidden}.logo-brand img{display:block;width:220px;height:68px;object-fit:contain;object-position:left center}.foot .logo-brand{height:62px}.foot .logo-brand img{width:190px;height:58px}@media(max-width:620px){.logo-brand{max-width:170px;height:58px}.logo-brand img{width:165px;height:54px}.foot .logo-brand img{width:165px}}
+
+.logo-brand{overflow:hidden}.logo-pdf{display:block;border:0;width:220px;height:68px;pointer-events:none;background:transparent}.foot .logo-pdf{width:190px;height:58px}@media(max-width:620px){.logo-pdf{width:165px;height:54px}.foot .logo-pdf{width:165px}}
