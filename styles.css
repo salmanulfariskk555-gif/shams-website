@@ -478,3 +478,47 @@ header .head .logo-brand img,.head .logo-brand img{
  header .head .logo-brand,.head .logo-brand{flex-basis:205px!important;width:205px!important;max-width:58vw!important;height:80px!important}
  header .head .logo-brand img,.head .logo-brand img{width:205px!important;max-height:80px!important}
 }
+
+
+/* FIX: Services mega-menu right-hand panel visibility and contrast */
+header nav .service-mega{
+  display:none;
+  grid-template-columns: 39% 61%;
+  width:min(560px, 88vw);
+  min-height:270px;
+  background:#061747!important;
+  overflow:hidden;
+}
+header nav .drop:hover>.service-mega,
+header nav .drop:focus-within>.service-mega,
+header nav .drop.open>.service-mega{display:grid!important}
+header nav .service-mega .mega-cats{background:#061747!important}
+header nav .service-mega .mega-panels{
+  display:block!important;
+  min-width:0;
+  min-height:270px;
+  padding:0;
+  background:#fff!important;
+}
+header nav .service-mega .mega-panel{display:none!important;flex-direction:column!important;min-height:270px;background:#fff!important}
+header nav .service-mega .mega-panel.active{display:flex!important}
+header nav .service-mega .mega-panel a{
+  display:block!important;
+  color:#091a33!important;
+  background:#fff!important;
+  padding:14px 18px!important;
+  border-bottom:1px solid #e6e9ee!important;
+  font-size:12px!important;
+  font-weight:700!important;
+  line-height:1.4!important;
+  text-decoration:none!important;
+}
+header nav .service-mega .mega-panel a:hover{background:#f3f5f8!important;color:#987638!important}
+header nav .service-mega .mega-cat{color:#fff!important}
+header nav .service-mega .mega-cat.active{background:#10285f!important}
+@media(max-width:800px){
+ header nav .service-mega{width:100%!important;grid-template-columns:40% 60%!important;min-height:250px}
+ header nav .service-mega .mega-panels,
+ header nav .service-mega .mega-panel{min-height:250px}
+ header nav .service-mega .mega-panel a{font-size:11px!important;padding:11px 8px!important}
+}
