@@ -800,3 +800,41 @@ header nav .navlinks>a,header nav .navlinks .drop>button{
   header .head .logo-brand img{max-height:54px!important}
   header .head .call,header .head .refer-cta{padding:0 9px!important;font-size:9px!important}
 }
+
+
+/* HOMEPAGE HERO FIX — prevent CTA clipping and orphaned heading words */
+.hero{
+  height:auto!important;
+  min-height:850px!important;
+  overflow:visible!important;
+  display:block!important;
+}
+.herotext{
+  padding-top:270px!important;
+  padding-bottom:92px!important;
+}
+.hero h1{
+  max-width:1020px!important;
+  width:100%!important;
+  font-size:clamp(46px,5.1vw,72px)!important;
+  line-height:1.08!important;
+  letter-spacing:-1.2px!important;
+  overflow-wrap:normal!important;
+  word-break:normal!important;
+}
+.herotext>p{max-width:760px!important;line-height:1.65!important}
+.actions{position:relative!important;z-index:2!important;margin-bottom:0!important;flex-wrap:wrap!important}
+.hero-trust{position:relative!important;z-index:2!important}
+.setup-types{position:relative!important;z-index:1!important;margin-top:0!important}
+@media(max-width:900px){
+  .hero{min-height:760px!important}
+  .herotext{padding-top:210px!important;padding-bottom:70px!important}
+  .hero h1{max-width:760px!important;font-size:clamp(42px,7vw,60px)!important}
+}
+@media(max-width:560px){
+  .hero{min-height:700px!important}
+  .herotext{padding-top:185px!important;padding-bottom:62px!important}
+  .hero h1{font-size:clamp(36px,9vw,46px)!important;line-height:1.1!important}
+  .herotext>p{font-size:13px!important}
+  .hero-trust{flex-direction:column!important;gap:7px!important}
+}
