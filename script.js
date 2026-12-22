@@ -40,7 +40,7 @@
       }
     });
   });
-\n  document.querySelectorAll("header nav a").forEach(link => {
+  document.querySelectorAll("header nav a").forEach(link => {
     link.addEventListener("click", () => {
       if (window.innerWidth <= 900 && !link.classList.contains("subdrop-trigger")) {
         nav?.classList.remove("mobile-open");
