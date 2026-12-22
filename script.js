@@ -20,12 +20,15 @@
     });
   });
 
-  document.querySelectorAll(".mega-cat").forEach(button => {
-    button.addEventListener("click", () => {
-      const root = button.closest(".service-mega");
-      root?.querySelectorAll(".mega-cat").forEach(item => item.classList.toggle("active", item === button));
-      root?.querySelectorAll(".mega-panel").forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
-    });
+  document.querySelectorAll(".service-mega").forEach(root => {
+    const cats = [...root.querySelectorAll(".mega-cat")];
+    const panels = [...root.querySelectorAll(".mega-panel")];
+    const activate = (button) => {
+      cats.forEach(item => item.classList.toggle("active", item === button));
+      panels.forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
+    };
+    if (cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
+    cats.forEach(button => button.addEventListener("click", () => activate(button)));
   });
 
   document.querySelectorAll("header nav a").forEach(link => {
