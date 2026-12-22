@@ -592,3 +592,18 @@ header nav .company-menu .subdropdown a:hover{background:#f5f7fa!important;color
  header nav .company-menu .subdrop.open>.subdropdown,
  header nav .company-menu .subdrop:focus-within>.subdropdown{display:block!important}
 }
+
+
+/* Refer and Earn header CTA */
+header .head .refer-cta{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:52px!important;padding:0 28px!important;margin-left:14px!important;
+ background:#102b91!important;color:#ffd34f!important;border:1px solid rgba(255,211,79,.25)!important;
+ border-radius:8px!important;font-size:15px!important;font-weight:800!important;
+ letter-spacing:.04em!important;text-decoration:none!important;white-space:nowrap!important;
+ box-shadow:0 8px 20px rgba(0,0,0,.16)!important
+}
+header .head .refer-cta:hover{background:#173bb7!important;color:#fff!important;transform:translateY(-1px)}
+@media(max-width:760px){
+ header .head .refer-cta{min-height:40px!important;padding:0 12px!important;margin-left:6px!important;font-size:11px!important}
+}
