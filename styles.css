@@ -565,3 +565,30 @@ header nav .service-mega .service-group a:hover{color:#987638!important;backgrou
  header nav .service-mega .service-group{padding:12px!important}
 }
 @media(max-width:520px){header nav .service-mega{grid-template-columns:1fr!important}}
+
+
+/* Company Setup > Free Zone nested directory */
+header nav .company-menu{overflow:visible!important}
+header nav .company-menu .subdrop{position:relative!important;display:block!important}
+header nav .company-menu .subdrop-trigger{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:18px!important}
+header nav .company-menu .subdropdown{
+ display:none!important;position:absolute!important;left:100%!important;top:0!important;
+ width:350px!important;max-height:72vh!important;overflow-y:auto!important;
+ background:#fff!important;padding:8px 0!important;border-top:3px solid #eac34c!important;
+ box-shadow:0 14px 30px rgba(0,0,0,.2)!important;z-index:10001!important
+}
+header nav .company-menu .subdrop:hover>.subdropdown,
+header nav .company-menu .subdrop:focus-within>.subdropdown,
+header nav .company-menu .subdrop.open>.subdropdown{display:block!important}
+header nav .company-menu .subdropdown a{
+ display:block!important;padding:10px 15px!important;color:#10234c!important;
+ background:#fff!important;font-size:12px!important;font-weight:600!important;
+ line-height:1.35!important;white-space:normal!important;border-bottom:1px solid #edf0f4!important
+}
+header nav .company-menu .subdropdown a:hover{background:#f5f7fa!important;color:#987638!important}
+@media(max-width:900px){
+ header nav .company-menu .subdropdown{position:static!important;width:100%!important;max-height:none!important;box-shadow:none!important;border-top:0!important;padding:0 0 0 10px!important}
+ header nav .company-menu .subdrop:hover>.subdropdown{display:none!important}
+ header nav .company-menu .subdrop.open>.subdropdown,
+ header nav .company-menu .subdrop:focus-within>.subdropdown{display:block!important}
+}
