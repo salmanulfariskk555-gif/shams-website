@@ -1534,3 +1534,75 @@ img,video,iframe{max-width:100%;height:auto}
   header .head .logo-brand{width:34vw;max-width:125px}
   .herotext h1{font-size:32px!important}
 }
+
+
+/* FINAL MOBILE HEADER ALIGNMENT */
+@media(max-width:600px){
+  header .head{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px!important;
+    grid-template-areas:"brand brand menu" "call refer refer"!important;
+    align-items:center!important;
+    column-gap:10px!important;
+    row-gap:9px!important;
+    padding-top:10px!important;
+    padding-bottom:10px!important;
+    min-height:0!important;
+  }
+  header .head>.logo-brand{
+    grid-area:brand!important;
+    display:flex!important;
+    align-items:center!important;
+    width:min(100%,210px)!important;
+    max-width:100%!important;
+    height:76px!important;
+    padding:5px 8px!important;
+    background:#fff!important;
+    border-radius:12px!important;
+    overflow:hidden!important;
+  }
+  header .head>.logo-brand img{
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-height:none!important;
+    object-fit:contain!important;
+  }
+  header .head>.hamb{
+    grid-area:menu!important;
+    justify-self:end!important;
+    align-self:center!important;
+    width:42px!important;
+    height:42px!important;
+    flex-basis:42px!important;
+    margin:0!important;
+  }
+  header .head>.call{
+    grid-area:call!important;
+    justify-self:start!important;
+    width:auto!important;
+    max-width:100%!important;
+    min-height:42px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    white-space:nowrap!important;
+  }
+  header .head>.refer-cta{
+    grid-area:refer!important;
+    justify-self:end!important;
+    width:auto!important;
+    max-width:100%!important;
+    min-height:42px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    white-space:nowrap!important;
+  }
+}
+@media(max-width:380px){
+  header .head{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px!important;column-gap:7px!important}
+  header .head>.logo-brand{height:68px!important;width:min(100%,180px)!important}
+  header .head>.call,header .head>.refer-cta{font-size:8px!important;padding:8px 6px!important}
+  header .head>.hamb{width:38px!important;height:38px!important;flex-basis:38px!important}
+}
