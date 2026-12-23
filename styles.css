@@ -1706,3 +1706,20 @@ img,video,iframe{max-width:100%;height:auto}
   header .head>.call,header .head>.refer-cta{font-size:9px!important;padding:10px 8px!important;min-height:40px!important}
   header nav{max-height:calc(100dvh - 145px)!important}
 }
+
+
+/* Remove obsolete pseudo-brand banner from the legacy mobile menu */
+@media(max-width:900px){
+  header nav.mobile-open::before,
+  header nav.mobile-open::after{
+    content:none!important;
+    display:none!important;
+  }
+  header nav.mobile-open{
+    padding-top:0!important;
+    margin-top:0!important;
+  }
+  header nav.mobile-open .navlinks{
+    padding-top:8px!important;
+  }
+}
