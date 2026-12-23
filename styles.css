@@ -2781,3 +2781,22 @@ footer .shams-contact-item h3{color:#d7b45a!important}
 @media(max-width:560px){
  header nav .mobile-menu-brand{width:min(245px,calc(100vw - 104px))!important;height:78px!important}
 }
+
+
+/* DESKTOP BRAND LOGO — use the full logo artwork without excess inner whitespace */
+@media(min-width:901px){
+  header .head .logo-brand{
+    width:340px!important;max-width:340px!important;flex:0 0 340px!important;
+    height:104px!important;max-height:104px!important;
+    padding:5px 10px!important;overflow:hidden!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    background:#fff!important;border:1px solid #e6eaf0!important;border-radius:10px!important
+  }
+  header .head .logo-brand img{
+    width:116%!important;height:116%!important;max-width:none!important;max-height:none!important;
+    object-fit:contain!important;object-position:center!important;transform:scale(1.04)!important
+  }
+  footer .shams-footer-logo img{
+    transform:scale(1.12)!important;transform-origin:left center!important
+  }
+}
