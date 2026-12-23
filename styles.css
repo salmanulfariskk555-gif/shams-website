@@ -2297,3 +2297,189 @@ footer { background:#07164f !important; color:#fff !important; }
     max-height:calc(66dvh - 82px) !important;
   }
 }
+
+
+/* FINAL REFERENCE-MATCH MOBILE MENU: split logo/navigation panel, no overlap. */
+@media (max-width:900px) {
+  header { position:relative !important; z-index:1001 !important; }
+  header nav,
+  header nav.mobile-open {
+    display:none !important;
+    position:fixed !important;
+    inset:0 0 auto 0 !important;
+    z-index:10020 !important;
+    width:100vw !important;
+    height:min(490px,76dvh) !important;
+    min-height:390px !important;
+    max-height:76dvh !important;
+    margin:0 !important;
+    padding:0 !important;
+    overflow:hidden !important;
+    box-sizing:border-box !important;
+    background:#07164f !important;
+    box-shadow:0 12px 32px rgba(0,0,0,.24) !important;
+  }
+  header nav.mobile-open { display:block !important; }
+  header nav .mobile-menu-brand {
+    position:absolute !important;
+    display:flex !important;
+    left:4.2% !important;
+    top:50% !important;
+    transform:translateY(-50%) !important;
+    width:38% !important;
+    max-width:300px !important;
+    margin:0 !important;
+    padding:0 !important;
+    border:0 !important;
+    align-items:center !important;
+    justify-content:flex-start !important;
+    z-index:2 !important;
+  }
+  header nav .mobile-menu-brand img {
+    display:block !important;
+    width:100% !important;
+    height:auto !important;
+    max-height:110px !important;
+    object-fit:contain !important;
+  }
+  header nav .mobile-menu-close {
+    position:absolute !important;
+    top:19px !important;
+    right:24px !important;
+    z-index:10 !important;
+    display:grid !important;
+    place-items:center !important;
+    width:42px !important;
+    height:42px !important;
+    padding:0 !important;
+    margin:0 !important;
+    border:0 !important;
+    background:transparent !important;
+    color:#f4d438 !important;
+    font:400 42px/1 Arial,sans-serif !important;
+    cursor:pointer !important;
+  }
+  header nav .navlinks {
+    position:absolute !important;
+    top:82px !important;
+    right:5% !important;
+    left:auto !important;
+    width:39% !important;
+    max-width:340px !important;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:calc(76dvh - 100px) !important;
+    margin:0 !important;
+    padding:0 0 12px !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    gap:0 !important;
+    overflow-y:auto !important;
+    overflow-x:hidden !important;
+    box-sizing:border-box !important;
+    scrollbar-width:thin !important;
+    scrollbar-color:#8b8b8b transparent !important;
+  }
+  header nav .navlinks > a,
+  header nav .navlinks > .drop > button {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:space-between !important;
+    width:100% !important;
+    min-height:57px !important;
+    height:auto !important;
+    padding:12px 2px !important;
+    margin:0 !important;
+    border:0 !important;
+    border-bottom:1px solid rgba(255,255,255,.13) !important;
+    border-radius:0 !important;
+    background:transparent !important;
+    color:#fff !important;
+    text-align:left !important;
+    text-transform:uppercase !important;
+    letter-spacing:1.25px !important;
+    font:500 13px/1.35 Arial,sans-serif !important;
+    white-space:normal !important;
+    box-shadow:none !important;
+  }
+  header nav .navlinks > .drop > button::after { content:none !important; display:none !important; }
+  header nav .navlinks > a.current-page,
+  header nav .navlinks > .drop.current-section > button {
+    color:#e5ca68 !important;
+    border-left:3px solid #2aa79b !important;
+    padding-left:13px !important;
+  }
+  header nav .dropdown,
+  header nav .service-mega,
+  header nav .subdropdown {
+    position:static !important;
+    display:none !important;
+    width:100% !important;
+    max-width:none !important;
+    max-height:none !important;
+    overflow:visible !important;
+    margin:0 !important;
+    padding:5px 0 8px 12px !important;
+    border:0 !important;
+    border-left:1px solid rgba(255,255,255,.2) !important;
+    border-radius:0 !important;
+    background:rgba(255,255,255,.045) !important;
+    box-shadow:none !important;
+    transform:none !important;
+  }
+  header nav .drop.open > .dropdown,
+  header nav .subdrop.open > .subdropdown { display:block !important; }
+  header nav .dropdown a,
+  header nav .service-mega a,
+  header nav .subdropdown a {
+    display:block !important;
+    width:100% !important;
+    min-height:38px !important;
+    height:auto !important;
+    padding:9px 10px !important;
+    margin:0 !important;
+    border:0 !important;
+    background:transparent !important;
+    color:#e8edf6 !important;
+    text-align:left !important;
+    text-transform:none !important;
+    letter-spacing:.1px !important;
+    font:400 12px/1.45 Arial,sans-serif !important;
+    white-space:normal !important;
+    box-shadow:none !important;
+  }
+  header nav .service-mega .service-group { display:block !important; width:100% !important; padding:4px 0 !important; }
+  header nav .service-mega h4 { margin:8px 10px 3px !important; color:#e5ca68 !important; font-size:11px !important; }
+  header nav .navlinks > a.navcta { background:#f4d438 !important; color:#07164f !important; justify-content:center !important; }
+  body.mobile-menu-open { overflow:hidden !important; }
+}
+@media (max-width:520px) {
+  header nav,
+  header nav.mobile-open {
+    height:min(490px,72dvh) !important;
+    max-height:72dvh !important;
+  }
+  header nav .mobile-menu-brand { left:4% !important; width:35% !important; }
+  header nav .mobile-menu-brand img { max-height:86px !important; }
+  header nav .mobile-menu-close { top:14px !important; right:16px !important; }
+  header nav .navlinks {
+    top:70px !important;
+    right:5% !important;
+    width:45% !important;
+    max-height:calc(72dvh - 82px) !important;
+  }
+  header nav .navlinks > a,
+  header nav .navlinks > .drop > button {
+    min-height:52px !important;
+    font-size:11px !important;
+    letter-spacing:.9px !important;
+  }
+  header nav .dropdown a,
+  header nav .service-mega a,
+  header nav .subdropdown a { font-size:10px !important; padding:8px !important; }
+}
+@media (max-width:360px) {
+  header nav .mobile-menu-brand { width:32% !important; }
+  header nav .navlinks { width:49% !important; right:4% !important; }
+}
