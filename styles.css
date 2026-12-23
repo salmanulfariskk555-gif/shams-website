@@ -2272,3 +2272,28 @@ footer { background:#07164f !important; color:#fff !important; }
   .shams-footer-bottom-inner { flex-direction:column; text-align:center; gap:18px; }
   .shams-footer-legal { justify-content:center; gap:12px 20px; }
 }
+
+
+/* Mobile navigation overlap correction: keep logo out of the link stack. */
+@media (max-width:900px) {
+  header nav .mobile-menu-brand { display:none !important; }
+  header nav.mobile-open { display:block !important; box-sizing:border-box !important; }
+  header nav .navlinks {
+    position:relative !important;
+    top:auto !important;
+    right:auto !important;
+    width:calc(100% - 48px) !important;
+    max-width:560px !important;
+    margin:76px auto 18px !important;
+    padding:0 0 14px !important;
+    max-height:calc(68dvh - 94px) !important;
+    overflow-y:auto !important;
+  }
+}
+@media (max-width:480px) {
+  header nav .navlinks {
+    width:calc(100% - 40px) !important;
+    margin-top:68px !important;
+    max-height:calc(66dvh - 82px) !important;
+  }
+}
