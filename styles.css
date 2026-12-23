@@ -1950,3 +1950,48 @@ body.page-terms .page-hero{background-image:url("https://images.unsplash.com/pho
   body.page-golden-visa .page-hero{background-position:58% center!important}
   body.page-about .page-hero,body.page-careers .page-hero{background-position:48% center!important}
 }
+
+
+/* MOBILE MENU — compact panel, softer navy and a clear close control */
+@media(max-width:900px){
+  header .head>.hamb{
+    color:#eaf3f5!important;
+    background:rgba(255,255,255,.08)!important;
+    border:1px solid rgba(255,255,255,.22)!important;
+    border-radius:6px!important;
+    line-height:1!important;
+    font-size:28px!important;
+    font-weight:400!important;
+    cursor:pointer!important;
+  }
+  header nav,
+  header nav.mobile-open{
+    height:auto!important;
+    min-height:0!important;
+    max-height:calc(100dvh - 150px)!important;
+    padding:0 12px 10px!important;
+    background:#09263b!important;
+    box-shadow:0 10px 20px rgba(0,0,0,.12)!important;
+  }
+  header nav .navlinks{
+    height:auto!important;
+    min-height:0!important;
+    padding:4px 0 8px!important;
+    margin:0!important;
+  }
+  header nav .navlinks>a,
+  header nav .navlinks>.drop>button{
+    min-height:44px!important;
+    padding:10px 12px!important;
+    border-bottom-color:rgba(220,235,242,.10)!important;
+  }
+  header nav .navlinks>a.navcta{
+    margin:10px 0 2px!important;
+    min-height:46px!important;
+    background:#159b98!important;
+  }
+  header nav .dropdown,
+  header nav .service-mega{
+    background:#0b3048!important;
+  }
+}
