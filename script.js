@@ -86,8 +86,11 @@
   document.querySelectorAll("header nav .subdrop-trigger").forEach(link => {
     link.addEventListener("click", event => {
       if (window.innerWidth <= 900) {
-        event.preventDefault();
-        link.parentElement?.classList.toggle("open");
+        const parent = link.parentElement;
+        if (!parent?.classList.contains("open")) {
+          event.preventDefault();
+          parent?.classList.add("open");
+        }
       }
     });
   });
@@ -104,7 +107,7 @@
 
   document.querySelectorAll("header nav a").forEach(link => {
     link.addEventListener("click", () => {
-      if (window.innerWidth <= 900 && !link.classList.contains("subdrop-trigger")) {
+      if (window.innerWidth <= 900 && (!link.classList.contains("subdrop-trigger") || link.parentElement?.classList.contains("open"))) {
         nav?.classList.remove("mobile-open");
         document.body.classList.remove("mobile-menu-open");
         menuButton?.setAttribute("aria-expanded", "false");
