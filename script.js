@@ -15,6 +15,14 @@
   const nav = document.querySelector("header nav");
   const menuButton = document.querySelector(".hamb");
 
+  // Declare before wiring the close button (avoids initialization error).
+  function closeMobileMenu() {
+    nav?.classList.remove("mobile-open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-label", "Open menu");
+    if (menuButton) menuButton.textContent = "☰";
+  }
+
   // Build the branded mobile panel once, while keeping the existing desktop nav.
   if (nav && !nav.querySelector(".mobile-menu-brand")) {
     const sourceLogo = document.querySelector("header .head .logo-brand");
@@ -33,12 +41,6 @@
     closeButton.addEventListener("click", closeMobileMenu);
   }
 
-  const closeMobileMenu = () => {
-    nav?.classList.remove("mobile-open");
-    menuButton?.setAttribute("aria-expanded", "false");
-    menuButton?.setAttribute("aria-label", "Open menu");
-    if (menuButton) menuButton.textContent = "☰";
-  };
   menuButton?.addEventListener("click", () => {
     const open = nav?.classList.toggle("mobile-open") ?? false;
     menuButton.setAttribute("aria-expanded", String(open));
