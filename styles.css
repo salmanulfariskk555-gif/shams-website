@@ -1995,3 +1995,191 @@ body.page-terms .page-hero{background-image:url("https://images.unsplash.com/pho
     background:#0b3048!important;
   }
 }
+
+
+/* REFERENCE-INSPIRED MOBILE NAVIGATION PANEL
+   Branded split layout: SHAMS logo on the left, expandable navigation on the right. */
+@media (max-width: 900px) {
+  header { position: relative; z-index: 1001; }
+  header .head > .hamb {
+    display: block !important;
+    margin-left: auto !important;
+    width: 46px !important;
+    height: 46px !important;
+    color: var(--gold) !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    font-size: 0 !important;
+    padding: 0 !important;
+  }
+  header .head > .hamb::before {
+    content: "☰";
+    font-size: 29px;
+    line-height: 1;
+    color: var(--navy);
+  }
+  header nav {
+    display: none !important;
+    position: fixed !important;
+    inset: 0 0 auto 0 !important;
+    z-index: 1002 !important;
+    width: 100% !important;
+    height: min(490px, 68dvh) !important;
+    min-height: 390px !important;
+    max-height: 68dvh !important;
+    overflow-y: auto !important;
+    padding: 0 !important;
+    background: #07164f !important;
+    box-shadow: 0 12px 30px rgba(0,0,0,.2) !important;
+  }
+  header nav.mobile-open { display: grid !important; }
+  header nav .mobile-menu-brand {
+    position: absolute !important;
+    left: 4.2% !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: 43% !important;
+    max-width: 270px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+  }
+  header nav .mobile-menu-brand img {
+    display: block !important;
+    width: 100% !important;
+    max-height: 100px !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+  header nav .mobile-menu-close {
+    position: absolute !important;
+    top: 20px !important;
+    right: 24px !important;
+    z-index: 5 !important;
+    width: 42px !important;
+    height: 42px !important;
+    border: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    color: #f4d438 !important;
+    font: 400 42px/1 Arial,sans-serif !important;
+    cursor: pointer !important;
+  }
+  header nav .navlinks {
+    position: absolute !important;
+    top: 68px !important;
+    right: 5% !important;
+    width: 37% !important;
+    max-width: 300px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: calc(68dvh - 88px) !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 0 0 12px !important;
+    margin: 0 !important;
+    gap: 0 !important;
+  }
+  header nav .navlinks > a,
+  header nav .navlinks > .drop > button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    min-height: 56px !important;
+    padding: 12px 2px !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,.13) !important;
+    background: transparent !important;
+    color: #fff !important;
+    text-align: left !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.5px !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+  }
+  header nav .navlinks > .drop > button::after {
+    content: "⌄";
+    margin-left: 8px;
+    color: #fff;
+    font-size: 20px;
+    line-height: 1;
+  }
+  header nav .navlinks > a.navcta {
+    justify-content: center !important;
+    min-height: 46px !important;
+    margin: 12px 0 0 !important;
+    padding: 10px !important;
+    background: var(--gold) !important;
+    color: var(--navy) !important;
+    border: 0 !important;
+    letter-spacing: .4px !important;
+  }
+  header nav .dropdown,
+  header nav .service-mega,
+  header nav .subdropdown {
+    position: static !important;
+    display: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 5px 0 8px 10px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-left: 1px solid rgba(255,255,255,.2) !important;
+    box-shadow: none !important;
+    background: rgba(255,255,255,.045) !important;
+  }
+  header nav .drop.open > .dropdown,
+  header nav .subdrop.open > .subdropdown {
+    display: block !important;
+  }
+  header nav .dropdown a,
+  header nav .service-mega a,
+  header nav .subdropdown a {
+    display: block !important;
+    min-height: 38px !important;
+    padding: 9px 10px !important;
+    color: #e9edf9 !important;
+    background: transparent !important;
+    border: 0 !important;
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+    text-transform: none !important;
+    letter-spacing: .2px !important;
+  }
+  header nav .dropdown a:hover,
+  header nav .service-mega a:hover { color: var(--gold) !important; }
+}
+@media (max-width: 480px) {
+  header nav {
+    height: min(480px, 66dvh) !important;
+    min-height: 370px !important;
+    max-height: 66dvh !important;
+  }
+  header nav .navlinks {
+    top: 68px !important;
+    right: 5% !important;
+    width: 40% !important;
+    max-height: calc(66dvh - 82px) !important;
+  }
+  header nav .navlinks > a,
+  header nav .navlinks > .drop > button {
+    min-height: 53px !important;
+    font-size: 11px !important;
+    letter-spacing: 1.15px !important;
+  }
+  header nav .mobile-menu-brand { width: 42% !important; }
+  header nav .mobile-menu-close { top: 17px !important; right: 18px !important; }
+}
+@media (max-width: 360px) {
+  header nav .navlinks { width: 43% !important; }
+  header nav .mobile-menu-brand { width: 39% !important; }
+}
