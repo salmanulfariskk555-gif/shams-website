@@ -961,3 +961,80 @@ body.page-service-enquiry .page-hero{
  .page-hero>.wrap{padding-top:24px;padding-bottom:24px}
  .page-hero h1{font-size:clamp(32px,9vw,44px)!important}
 }
+
+
+/* === SHAMS OFFICIAL LOGO COLOUR THEME ===
+   Deep blue + teal + gold, coordinated with the supplied SHAMS logo.
+   Keep page layouts and existing content unchanged. */
+:root{
+  --shams-navy:#082b45;
+  --shams-blue:#0b4263;
+  --shams-teal:#159b98;
+  --shams-teal-dark:#0d7778;
+  --shams-gold:#d7b45a;
+  --shams-ink:#183247;
+  --shams-muted:#647887;
+  --shams-paper:#f3f8f8;
+  --navy:var(--shams-navy);
+  --gold:var(--shams-gold);
+  --ink:var(--shams-ink);
+  --muted:var(--shams-muted);
+  --paper:var(--shams-paper);
+}
+header,footer{background:var(--shams-navy)!important}
+header nav,nav{background:var(--shams-blue)!important}
+header nav .navlinks>a:hover,
+header nav .navlinks .drop:hover>button,
+header nav .navlinks>a:focus,
+header nav .navlinks .drop>button:focus{color:var(--shams-gold)!important}
+header .head .call,
+header .head .refer-cta,
+.goldbtn,.navlinks .navcta{
+  background:var(--shams-teal)!important;color:#fff!important;
+  border-color:var(--shams-teal)!important;
+}
+header .head .call:hover,header .head .refer-cta:hover,
+.goldbtn:hover,.navlinks .navcta:hover{
+  background:var(--shams-teal-dark)!important;color:#fff!important;
+}
+.outlinebtn{border-color:var(--shams-teal)!important;color:var(--shams-teal)!important}
+.outlinebtn:hover{background:var(--shams-teal)!important;color:#fff!important}
+.hero h1 em,.why h2 em{color:var(--shams-gold)!important}
+.eyebrow,.herotext>label,.textlink,.cards article>a,
+.details>a,.details>p,.directory-grid a:hover,
+.offer-grid article>span,.resources-grid small,
+.offer-grid a,.resources-grid a{color:var(--shams-teal-dark)!important}
+.eyebrow:before,.herotext>label:before{background:var(--shams-gold)!important}
+.cards article,.directory-grid article,.offer-grid article,
+.resources-grid article,.ref-offer-grid article{
+  border-top-color:var(--shams-teal)!important;
+}
+.popular-grid>a{border-bottom-color:var(--shams-gold)!important}
+.setup-type:before{
+  background:linear-gradient(135deg,rgba(8,43,69,.92),rgba(13,119,120,.78))!important;
+}
+.setup-copy>span,.offer-tag{color:var(--shams-gold)!important}
+.page-hero{
+  background-color:var(--shams-navy)!important;
+  background-image:linear-gradient(110deg,rgba(8,43,69,.90),rgba(13,119,120,.48))!important;
+}
+.page-hero:before{
+  background:linear-gradient(90deg,rgba(8,43,69,.88),rgba(11,66,99,.58) 58%,rgba(13,119,120,.28))!important;
+}
+.sidebox{border-top:3px solid var(--shams-teal)!important}
+.offer-panel{border-left-color:var(--shams-teal)!important}
+.ref-section-title>i{background:var(--shams-teal)!important}
+.ref-offer-grid article>a,.popular-grid>a:hover{
+  background:var(--shams-navy)!important;
+}
+.contact input:focus,.contact select:focus,.contact textarea:focus{
+  border-color:var(--shams-teal)!important;
+}
+.wa-float{background:#168b60!important}
+footer .footerlinks a:hover,footer a:hover{color:var(--shams-gold)!important}
+@media(max-width:900px){
+  header nav.mobile-open{background:var(--shams-navy)!important}
+  header nav.mobile-open .dropdown,
+  header nav.mobile-open .service-mega,
+  header nav.mobile-open .service-group{background:var(--shams-blue)!important}
+}
