@@ -1,6 +1,9 @@
 /* SHAMS website interactions */
 (() => {
   const WA_NUMBER = "971588853354";
+  const pageName = (window.location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "").toLowerCase();
+  if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
+
   const nav = document.querySelector("header nav");
   const menuButton = document.querySelector(".hamb");
 
