@@ -2483,3 +2483,46 @@ footer { background:#07164f !important; color:#fff !important; }
   header nav .mobile-menu-brand { width:32% !important; }
   header nav .navlinks { width:49% !important; right:4% !important; }
 }
+
+
+/* DESKTOP HEADER CLEANUP — mobile-only cloned logo and close control
+   must never appear in the desktop navigation row. */
+@media (min-width: 901px) {
+  header nav .mobile-menu-brand,
+  header nav .mobile-menu-close {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  header nav {
+    display: block !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 58px !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  header nav .navlinks {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    width: min(1160px, calc(100% - 48px)) !important;
+    max-width: 1160px !important;
+    height: 58px !important;
+    min-height: 58px !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+    overflow: visible !important;
+  }
+}
