@@ -888,3 +888,76 @@ header .head .logo-brand img,
 footer .foot .logo-brand img{
   filter:saturate(1.9) contrast(1.22) brightness(1.08)!important;
 }
+
+
+/* SHAMS — unique photographic banner backgrounds across every inner page */
+.page-hero{
+  position:relative!important;
+  isolation:isolate;
+  min-height:310px;
+  display:flex;
+  align-items:center;
+  background-position:center 48%!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+}
+.page-hero:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(5,18,39,.88) 0%,rgba(5,18,39,.68) 55%,rgba(5,18,39,.30) 100%);
+}
+.page-hero>.wrap{position:relative;z-index:1;padding-top:24px;padding-bottom:24px}
+.page-hero .crumb,.page-hero h1,.page-hero p{ text-shadow:0 2px 12px rgba(0,0,0,.28) }
+.page-hero h1{max-width:900px}
+.page-hero p{max-width:700px}
+body.page-about .page-hero,
+body.page-contact .page-hero,
+body.page-news .page-hero,
+body.page-resources .page-hero,
+body.page-privacy .page-hero,
+body.page-terms .page-hero,
+body.page-refer-earn .page-hero{
+ background-image:url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=88")!important;
+}
+body.page-business-setup .page-hero,
+body.page-mainland-setup .page-hero,
+body.page-freezone-setup .page-hero,
+body.page-offshore-setup .page-hero,
+body.page-uae-license .page-hero,
+body.page-management-consultancy-license .page-hero{
+ background-image:url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=88")!important;
+}
+body.page-residence-visa .page-hero,
+body.page-family-visa .page-hero,
+body.page-dependent-visa .page-hero,
+body.page-partner-visa .page-hero,
+body.page-golden-visa .page-hero,
+body.page-freelance-visa .page-hero,
+body.page-remote-work-visa .page-hero,
+body.page-visa-services .page-hero,
+body.page-uk-citizenship-program .page-hero,
+body.page-vip-medical-eid .page-hero{
+ background-image:url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2200&q=88")!important;
+}
+body.page-license-cancellation .page-hero,
+body.page-license-freezing .page-hero,
+body.page-license-modification .page-hero,
+body.page-license-renewal .page-hero,
+body.page-license-services .page-hero,
+body.page-corporate-tax .page-hero,
+body.page-bank-account-opening .page-hero{
+ background-image:url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=88")!important;
+}
+body.page-all-services .page-hero,
+body.page-customs-registration .page-hero,
+body.page-document-clearing .page-hero,
+body.page-office-spaces .page-hero,
+body.page-pro-services .page-hero,
+body.page-product-registration .page-hero,
+body.page-service-enquiry .page-hero{
+ background-image:url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=88")!important;
+}
+@media(max-width:620px){
+ .page-hero{min-height:280px;background-position:center!important}
+ .page-hero>.wrap{padding-top:24px;padding-bottom:24px}
+ .page-hero h1{font-size:clamp(32px,9vw,44px)!important}
+}
