@@ -2197,9 +2197,23 @@ footer { background:#07164f !important; color:#fff !important; }
 }
 .shams-footer-inner {
   display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(360px,.95fr);
+  width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  grid-template-columns:minmax(0,1fr) minmax(0,.95fr);
   align-items:center;
-  gap:56px;
+  gap:clamp(24px,4vw,56px);
+}
+.shams-footer-brand,
+.shams-contact-card { min-width:0; box-sizing:border-box; }
+.shams-useful-links { width:100%; box-sizing:border-box; }
+@media (min-width:761px) and (max-width:1100px) {
+  .shams-footer-main { padding:54px 0 44px; }
+  .shams-footer-inner { grid-template-columns:minmax(0,1fr); gap:34px; }
+  .shams-footer-brand { max-width:680px; width:100%; margin:0 auto; }
+  .shams-footer-logo { width:min(100%,360px); }
+  .shams-contact-card { width:min(100%,680px); margin:0 auto; }
+  .shams-useful-links { max-width:100%; }
 }
 .shams-footer-logo { display:inline-flex; width:min(100%,390px); margin:0 0 26px; }
 .shams-footer-logo img { display:block; width:100%; height:auto; max-height:120px; object-fit:contain; object-position:left center; }
