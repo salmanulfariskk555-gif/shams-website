@@ -15,10 +15,26 @@
   const nav = document.querySelector("header nav");
   const menuButton = document.querySelector(".hamb");
 
+  const closeMobileMenu = () => {
+    nav?.classList.remove("mobile-open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-label", "Open menu");
+    if (menuButton) menuButton.textContent = "☰";
+  };
   menuButton?.addEventListener("click", () => {
     const open = nav?.classList.toggle("mobile-open") ?? false;
     menuButton.setAttribute("aria-expanded", String(open));
     menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    menuButton.textContent = open ? "×" : "☰";
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMobileMenu();
+  });
+  document.addEventListener("click", event => {
+    if (window.innerWidth <= 900 && nav?.classList.contains("mobile-open")) {
+      const target = event.target;
+      if (target instanceof Element && !target.closest("header")) closeMobileMenu();
+    }
   });
 
   document.querySelectorAll("header nav .drop > button").forEach(button => {
