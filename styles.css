@@ -1188,3 +1188,29 @@ footer .footerlinks a:hover,footer a:hover{color:var(--shams-gold)!important}
     box-shadow:none!important;
   }
 }
+
+
+/* SHAMS logo palette: submenu hover + persistent current service highlight */
+@media (hover:hover) and (min-width:901px){
+  header nav .dropdown a:hover,
+  header nav .company-menu .subdropdown a:hover,
+  header nav .service-mega .service-group a:hover,
+  header nav .dropdown .subdrop-trigger:hover{
+    background:#159b98!important;
+    color:#ffffff!important;
+    border-left:3px solid #d7b45a!important;
+    padding-left:12px!important;
+    box-shadow:none!important;
+  }
+}
+header nav a.current-page,
+header nav .drop.current-section > button{
+  background:#d7b45a!important;
+  color:#082b45!important;
+  border-left:3px solid #159b98!important;
+}
+header nav a.current-page:hover,
+header nav .drop.current-section > button:hover{
+  background:#159b98!important;
+  color:#ffffff!important;
+}
