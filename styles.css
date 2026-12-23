@@ -2400,8 +2400,9 @@ footer .shams-footer-legal a{display:inline-block!important;margin:0!important;p
     display:none!important;
     position:absolute!important;
     top:100%!important;
-    left:0!important;
+    left:50%!important;
     right:auto!important;
+    transform:translateX(-50%)!important;
     width:min(860px,calc(100vw - 48px))!important;
     max-width:calc(100vw - 48px)!important;
     min-width:0!important;
