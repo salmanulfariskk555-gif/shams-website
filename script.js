@@ -34,7 +34,7 @@
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "shams-logo.png?v=20261223-mobile-logo-white";
+        mobileLogoImage.src = "shams-logo-final.webp?v=20261223-mobile-logo-fit";
         mobileLogoImage.style.setProperty("background", "#fff", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
