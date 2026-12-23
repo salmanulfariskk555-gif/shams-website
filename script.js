@@ -15,6 +15,24 @@
   const nav = document.querySelector("header nav");
   const menuButton = document.querySelector(".hamb");
 
+  // Build the branded mobile panel once, while keeping the existing desktop nav.
+  if (nav && !nav.querySelector(".mobile-menu-brand")) {
+    const sourceLogo = document.querySelector("header .head .logo-brand");
+    if (sourceLogo) {
+      const mobileLogo = sourceLogo.cloneNode(true);
+      mobileLogo.classList.add("mobile-menu-brand");
+      mobileLogo.setAttribute("href", "index.html");
+      nav.prepend(mobileLogo);
+    }
+    const closeButton = document.createElement("button");
+    closeButton.className = "mobile-menu-close";
+    closeButton.type = "button";
+    closeButton.setAttribute("aria-label", "Close menu");
+    closeButton.innerHTML = "&times;";
+    nav.appendChild(closeButton);
+    closeButton.addEventListener("click", closeMobileMenu);
+  }
+
   const closeMobileMenu = () => {
     nav?.classList.remove("mobile-open");
     menuButton?.setAttribute("aria-expanded", "false");
