@@ -31,6 +31,17 @@
       const mobileLogo = sourceLogo.cloneNode(true);
       mobileLogo.classList.add("mobile-menu-brand");
       mobileLogo.setAttribute("href", "index.html");
+      // Use the clean logo asset in the mobile panel and force a neutral white tile.
+      const mobileLogoImage = mobileLogo.querySelector("img");
+      if (mobileLogoImage) {
+        mobileLogoImage.src = "shams-logo.png?v=20261223-mobile-logo-white";
+        mobileLogoImage.style.setProperty("background", "#fff", "important");
+        mobileLogoImage.style.setProperty("object-fit", "contain", "important");
+      }
+      mobileLogo.style.setProperty("background", "#fff", "important");
+      mobileLogo.style.setProperty("background-image", "none", "important");
+      mobileLogo.style.setProperty("border", "1px solid rgba(215,180,90,.6)", "important");
+      mobileLogo.prepend(document.createTextNode(""));
       nav.prepend(mobileLogo);
     }
   }
