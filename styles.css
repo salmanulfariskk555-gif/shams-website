@@ -2478,3 +2478,182 @@ footer .shams-footer-legal a{display:inline-block!important;margin:0!important;p
     padding-left:8px!important;
   }
 }
+
+
+/* =========================================================
+   SHAMS SITE-WIDE RESPONSIVE BASELINE — FINAL OVERRIDES
+   Desktop, laptop, tablet and mobile; overrides legacy conflicts.
+   ========================================================= */
+html{width:100%;max-width:100%;overflow-x:clip;scroll-padding-top:110px}
+body{width:100%;max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+main,section,footer,header{min-width:0}
+.wrap{width:min(1160px,calc(100% - 48px));margin-left:auto;margin-right:auto}
+.page-content,.page-hero,.page-grid,.directory-grid,.freezone-directory,.offer-grid,.resources-grid{min-width:0}
+.page-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
+.page-grid>*{min-width:0}
+.page-content p,.page-content li,.sidebox a,.directory-grid a{overflow-wrap:anywhere}
+.page-content img{height:auto;max-width:100%}
+.plain-form,.contact form{width:100%;max-width:100%;min-width:0}
+.plain-form input,.plain-form select,.plain-form textarea,.contact input,.contact select,.contact textarea{width:100%;max-width:100%;min-width:0}
+.wa-float{z-index:9000}
+
+/* Desktop/laptop navigation and Services mega dropdown */
+@media(min-width:901px){
+  header nav{overflow:visible!important}
+  header nav .navlinks{width:min(1160px,calc(100% - 40px))!important;gap:clamp(3px,.55vw,9px)!important}
+  header nav .navlinks>a,header nav .navlinks>.drop>button{
+    padding-left:clamp(4px,.55vw,9px)!important;
+    padding-right:clamp(4px,.55vw,9px)!important;
+    font-size:clamp(10px,.78vw,13px)!important;
+    white-space:nowrap!important;
+  }
+  header nav .navlinks>a.navcta{padding-left:clamp(9px,1vw,17px)!important;padding-right:clamp(9px,1vw,17px)!important}
+  header nav .navlinks>.drop{position:relative!important}
+  header nav .navlinks>.drop>.service-mega{
+    display:none!important;position:absolute!important;top:100%!important;left:50%!important;right:auto!important;
+    transform:translateX(-50%)!important;width:min(860px,calc(100vw - 40px))!important;
+    max-width:calc(100vw - 40px)!important;min-width:0!important;height:auto!important;min-height:0!important;
+    max-height:min(70vh,560px)!important;overflow:auto!important;margin:0!important;padding:24px!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:start!important;align-content:start!important;
+    gap:22px!important;background:#fff!important;border-top:3px solid #d7b45a!important;
+    box-shadow:0 18px 42px rgba(4,18,38,.22)!important;z-index:12000!important;
+  }
+  header nav .navlinks>.drop:hover>.service-mega,
+  header nav .navlinks>.drop:focus-within>.service-mega,
+  header nav .navlinks>.drop.open>.service-mega{display:grid!important}
+  header nav .service-mega>.service-group{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    width:100%!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important;
+    background:transparent!important;border:0!important;box-shadow:none!important
+  }
+  header nav .service-mega>.service-group h4{
+    margin:0 0 10px!important;padding:0 0 9px!important;color:#102b48!important;
+    border-bottom:2px solid #d7b45a!important;font:800 12px/1.35 Manrope,sans-serif!important;letter-spacing:.6px!important
+  }
+  header nav .service-mega>.service-group a{
+    display:block!important;width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;
+    margin:0!important;padding:8px 0!important;background:transparent!important;color:#304257!important;
+    border:0!important;border-bottom:1px solid #edf0f3!important;font:600 12px/1.45 "DM Sans",sans-serif!important;
+    text-align:left!important;text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
+    overflow-wrap:anywhere!important
+  }
+  header nav .service-mega>.service-group a:hover{padding-left:8px!important;border-left:3px solid #159b98!important;color:#0d7778!important;background:#f5f9fa!important}
+}
+
+/* Tablet and mobile: opaque reference-style menu with separate logo and links */
+@media(max-width:900px){
+  html,body{overflow-x:hidden!important}
+  header{position:relative!important;z-index:10010!important}
+  header .head{
+    width:calc(100% - 32px)!important;min-height:78px!important;height:78px!important;
+    display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;
+    gap:12px!important;padding:8px 0!important
+  }
+  header .head>.call,header .head>.refer-cta{display:none!important}
+  header .head>.hamb{
+    display:grid!important;place-items:center!important;flex:0 0 46px!important;width:46px!important;height:46px!important;
+    margin:0!important;padding:0!important;border:0!important;background:transparent!important;color:#fff!important;
+    font:400 30px/1 Arial,sans-serif!important;cursor:pointer!important
+  }
+  header nav,header nav.mobile-open{
+    display:none!important;position:fixed!important;inset:0!important;z-index:20000!important;
+    width:100vw!important;height:100dvh!important;min-height:100dvh!important;max-height:100dvh!important;
+    margin:0!important;padding:0!important;overflow:hidden!important;background:#07164f!important;
+    box-shadow:0 12px 32px rgba(0,0,0,.3)!important
+  }
+  header nav.mobile-open{display:block!important}
+  header nav .mobile-menu-brand{
+    display:flex!important;position:absolute!important;left:4%!important;top:50%!important;right:auto!important;
+    transform:translateY(-50%)!important;width:34%!important;max-width:270px!important;height:auto!important;
+    margin:0!important;padding:0!important;border:0!important;background:transparent!important;
+    align-items:center!important;justify-content:center!important;z-index:2!important
+  }
+  header nav .mobile-menu-brand img{display:block!important;width:100%!important;height:auto!important;max-height:120px!important;object-fit:contain!important}
+  header nav .mobile-menu-close{
+    display:grid!important;position:absolute!important;top:14px!important;right:18px!important;z-index:20!important;
+    place-items:center!important;width:44px!important;height:44px!important;margin:0!important;padding:0!important;
+    border:0!important;background:transparent!important;color:#f4d438!important;font:400 42px/1 Arial,sans-serif!important;
+    cursor:pointer!important
+  }
+  header nav .navlinks{
+    display:flex!important;position:absolute!important;top:68px!important;right:4%!important;left:auto!important;
+    width:56%!important;max-width:620px!important;height:calc(100dvh - 92px)!important;min-height:0!important;
+    max-height:calc(100dvh - 92px)!important;margin:0!important;padding:0 0 24px!important;
+    flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;
+    overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain!important;
+    scrollbar-width:thin!important;box-sizing:border-box!important
+  }
+  header nav .navlinks>a,header nav .navlinks>.drop>button{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-width:0!important;min-height:48px!important;height:auto!important;
+    margin:0!important;padding:11px 4px!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.16)!important;
+    background:transparent!important;color:#fff!important;font:600 12px/1.4 Manrope,Arial,sans-serif!important;
+    text-align:left!important;text-transform:uppercase!important;letter-spacing:.7px!important;white-space:normal!important;
+    overflow-wrap:anywhere!important;box-shadow:none!important
+  }
+  header nav .navlinks>.drop>button:after{content:"⌄";font-size:18px!important;margin-left:8px!important;color:#f4d438!important}
+  header nav .navlinks>a.current-page,header nav .navlinks>.drop.current-section>button{
+    color:#f4d438!important;border-left:3px solid #159b98!important;padding-left:10px!important
+  }
+  header nav .navlinks>a.navcta{
+    justify-content:center!important;min-height:46px!important;margin:12px 0 0!important;padding:10px!important;
+    border:0!important;background:#159b98!important;color:#fff!important
+  }
+  header nav .dropdown,header nav .service-mega,header nav .subdropdown{
+    display:none!important;position:static!important;inset:auto!important;transform:none!important;
+    width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;min-height:0!important;
+    max-height:none!important;overflow:visible!important;margin:0!important;padding:5px 0 8px 12px!important;
+    grid-template-columns:1fr!important;gap:0!important;border:0!important;border-left:1px solid rgba(255,255,255,.2)!important;
+    background:rgba(255,255,255,.045)!important;box-shadow:none!important
+  }
+  header nav .drop.open>.dropdown,header nav .drop.open>.service-mega,header nav .subdrop.open>.subdropdown{display:block!important}
+  header nav .service-mega>.service-group{display:block!important;width:100%!important;margin:0!important;padding:4px 0!important}
+  header nav .service-mega>.service-group h4{margin:7px 8px 3px!important;color:#f1d16a!important;font-size:11px!important}
+  header nav .dropdown a,header nav .service-mega a,header nav .subdropdown a{
+    display:block!important;width:100%!important;min-height:36px!important;height:auto!important;margin:0!important;
+    padding:8px 10px!important;border:0!important;background:transparent!important;color:#e8edf6!important;
+    font:500 11px/1.45 "DM Sans",Arial,sans-serif!important;text-align:left!important;text-transform:none!important;
+    letter-spacing:0!important;white-space:normal!important;overflow-wrap:anywhere!important
+  }
+  body.mobile-menu-open{overflow:hidden!important}
+  .page-grid{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
+  .page-grid .sidebox{order:2!important}
+  .directory-grid,.freezone-directory{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .cards,.steps{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .section{padding:64px 0!important}
+  .twocol{grid-template-columns:minmax(0,1fr)!important;gap:30px!important}
+  footer .shams-footer-inner{grid-template-columns:minmax(0,1fr)!important;gap:30px!important}
+  footer .shams-footer-brand{text-align:center!important}
+  footer .shams-footer-logo{display:flex!important;margin:0 auto 20px!important}
+  footer .shams-socials{justify-content:center!important}
+  footer .shams-footer-brand h3{text-align:center!important}
+  footer .shams-useful-links{margin:0 auto!important}
+  footer .shams-useful-links a{text-align:center!important}
+  footer .shams-footer-bottom-inner{flex-direction:column!important;align-items:center!important;text-align:center!important}
+  footer .shams-footer-legal{justify-content:center!important}
+  .wa-float{right:14px!important;bottom:14px!important;width:48px!important;height:48px!important}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)!important}
+  .page-hero{min-height:0!important;padding:42px 0 36px!important}
+  .page-hero h1{font-size:clamp(30px,8.5vw,42px)!important;line-height:1.12!important;overflow-wrap:break-word!important}
+  .page-hero p{font-size:14px!important}
+  .page-content{padding:34px 0 46px!important}
+  .directory-grid,.freezone-directory,.cards,.steps{grid-template-columns:minmax(0,1fr)!important}
+  .sectionhead{display:block!important}
+  .sectionhead p{max-width:none!important}
+  .actions{flex-wrap:wrap!important}
+  .hero .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .hero .actions a{min-width:0!important;padding:12px 8px!important;font-size:10px!important}
+  .plain-form,.contact form{padding:20px!important}
+  footer .shams-footer-inner{width:calc(100% - 32px)!important}
+  footer .shams-contact-card{padding:28px 18px!important}
+}
+@media(max-width:390px){
+  header nav .mobile-menu-brand{width:31%!important;left:3%!important}
+  header nav .navlinks{width:59%!important;right:3%!important}
+  header nav .navlinks>a,header nav .navlinks>.drop>button{font-size:10px!important;letter-spacing:.45px!important}
+  .hero h1{font-size:clamp(32px,9vw,38px)!important}
+  .hero .actions{grid-template-columns:1fr!important}
+}
