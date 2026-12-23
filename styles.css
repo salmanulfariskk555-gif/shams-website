@@ -1100,3 +1100,42 @@ footer .footerlinks a:hover,footer a:hover{color:var(--shams-gold)!important}
     background:#159b98!important;color:#fff!important;
   }
 }
+
+/* STRONG OVERRIDE: visible logo-palette hover states for every navigation item */
+@media (hover:hover) and (min-width:901px){
+  header nav .navlinks > :is(a,.drop) > :is(button,a),
+  header nav .navlinks > a{
+    transition:background-color .2s ease,color .2s ease!important;
+  }
+  header nav .navlinks > :is(a,.drop):nth-child(3n+1):hover,
+  header nav .navlinks > :is(a,.drop):nth-child(3n+1):hover > button{
+    background:#159b98!important;color:#fff!important;
+  }
+  header nav .navlinks > :is(a,.drop):nth-child(3n+2):hover,
+  header nav .navlinks > :is(a,.drop):nth-child(3n+2):hover > button{
+    background:#0b4263!important;color:#fff!important;
+  }
+  header nav .navlinks > :is(a,.drop):nth-child(3n):hover,
+  header nav .navlinks > :is(a,.drop):nth-child(3n):hover > button{
+    background:#d7b45a!important;color:#082b45!important;
+  }
+  header nav .navlinks > a.navcta:hover{
+    background:#159b98!important;color:#fff!important;
+  }
+  header nav .dropdown a:hover,
+  header nav .company-menu .subdropdown a:hover,
+  header nav .service-mega .service-group a:hover{
+    background:#e5f5f3!important;color:#0d7778!important;
+    border-left:4px solid #159b98!important;padding-left:12px!important;
+  }
+  header nav .company-menu .subdropdown a:nth-child(3n+2):hover,
+  header nav .dropdown a:nth-child(3n+2):hover,
+  header nav .service-mega .service-group a:nth-child(3n+2):hover{
+    background:#eaf1f7!important;color:#0b4263!important;border-left-color:#0b4263!important;
+  }
+  header nav .company-menu .subdropdown a:nth-child(3n):hover,
+  header nav .dropdown a:nth-child(3n):hover,
+  header nav .service-mega .service-group a:nth-child(3n):hover{
+    background:#fbf4df!important;color:#85651e!important;border-left-color:#d7b45a!important;
+  }
+}
