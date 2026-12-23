@@ -141,7 +141,7 @@
   if (siteFooter) {
     siteFooter.innerHTML = `
       <div class="shams-footer-main">
-        <div class="wrap shams-footer-inner">
+        <div class="shams-footer-inner">
           <div class="shams-footer-brand">
             <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
               <img src="shams-logo-final.webp?v=footer-reference-20261223" alt="SHAMS Business Services" width="600" height="200">
@@ -181,7 +181,7 @@
         </div>
       </div>
       <div class="shams-footer-bottom">
-        <div class="wrap shams-footer-bottom-inner">
+        <div class="shams-footer-bottom-inner">
           <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
           <div class="shams-footer-legal">
             <a href="privacy.html">Privacy Policy</a>
