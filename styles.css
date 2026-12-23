@@ -2758,3 +2758,26 @@ footer .shams-contact-item h3{color:#d7b45a!important}
   header nav .navlinks{left:16px!important;right:16px!important;width:auto!important}
   header nav .navlinks>a.navcta{font-size:12px!important;letter-spacing:.2px!important}
 }
+
+
+/* Mobile menu logo sizing and alignment */
+@media(max-width:900px){
+ header nav .mobile-menu-brand{
+  left:16px!important;top:16px!important;
+  width:min(245px,calc(100vw - 104px))!important;
+  max-width:calc(100vw - 104px)!important;
+  height:78px!important;min-height:78px!important;
+  padding:4px 9px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  background:#fff!important;border-radius:10px!important;
+  box-sizing:border-box!important;overflow:hidden!important
+ }
+ header nav .mobile-menu-brand img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-height:68px!important;object-fit:contain!important;
+  object-position:center center!important;margin:0!important;padding:0!important
+ }
+}
+@media(max-width:560px){
+ header nav .mobile-menu-brand{width:min(245px,calc(100vw - 104px))!important;height:78px!important}
+}
