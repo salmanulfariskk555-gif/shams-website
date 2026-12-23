@@ -126,48 +126,59 @@
     });
   });
 
-  // One consistent, complete SHAMS footer across every page.
+  // Consistent, reference-inspired SHAMS footer across every page.
   const siteFooter = document.querySelector("footer");
   if (siteFooter) {
     siteFooter.innerHTML = `
-      <div class="wrap footer-main">
-        <div class="footer-brand">
-          <a class="brand logo-brand" href="index.html" aria-label="SHAMS Business Services">
-            <img src="shams-logo-final.webp?v=footer-brand-20261223" alt="SHAMS Business Services" width="600" height="200">
-          </a>
-          <p>Your trusted partner in business setup, visa assistance and document clearance services in Dubai, UAE.</p>
-          <a class="footer-review" href="https://www.google.com/search?q=SHAMS+Document+Clearance+Services+Dubai+Google+Reviews" target="_blank" rel="noopener">Google Reviews ↗</a>
-        </div>
-        <div class="footer-column">
-          <h3>Quick Links</h3>
-          <a href="index.html">Home</a>
-          <a href="about.html">About SHAMS</a>
-          <a href="all-services.html">All Services</a>
-          <a href="resources.html">Resources</a>
-          <a href="news.html">News &amp; Updates</a>
-          <a href="refer-earn.html">Refer &amp; Earn</a>
-        </div>
-        <div class="footer-column">
-          <h3>Our Services</h3>
-          <a href="business-setup.html">Business Setup</a>
-          <a href="license-services.html">License Services</a>
-          <a href="residence-visa.html">Residence Visa</a>
-          <a href="golden-visa.html">Golden Visa</a>
-          <a href="pro-services.html">PRO Services</a>
-          <a href="document-clearing.html">Document Clearing</a>
-        </div>
-        <div class="footer-column footer-contact">
-          <h3>Contact SHAMS</h3>
-          <a href="tel:+971588853354"><span>Phone</span>+971 58 885 3354</a>
-          <a href="https://wa.me/971588853354" target="_blank" rel="noopener"><span>WhatsApp</span>Chat with our team ↗</a>
-          <a href="mailto:info@shamsbiz.com"><span>Email</span>info@shamsbiz.com</a>
-          <p><span>Location</span>Dubai, United Arab Emirates</p>
-          <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener"><span>Instagram</span>@alshamsdoc ↗</a>
+      <div class="shams-footer-main">
+        <div class="wrap shams-footer-inner">
+          <div class="shams-footer-brand">
+            <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
+              <img src="shams-logo-final.webp?v=footer-reference-20261223" alt="SHAMS Business Services" width="600" height="200">
+            </a>
+            <div class="shams-socials">
+              <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
+            </div>
+            <h3>Useful Links</h3>
+            <div class="shams-useful-links">
+              <a href="about.html">About Us</a>
+              <a href="careers.html">Careers</a>
+              <a href="business-setup.html">Business Setup</a>
+              <a href="resources.html">Resources</a>
+              <a href="mainland-setup.html">Mainland</a>
+              <a href="contact.html">Contact Us</a>
+              <a href="freezone-setup.html">Free Zone</a>
+              <a href="news.html">News &amp; Updates</a>
+            </div>
+          </div>
+          <div class="shams-contact-card">
+            <section class="shams-contact-item">
+              <span class="shams-contact-icon" aria-hidden="true">⌖</span>
+              <h3>Visit Us</h3>
+              <p>Dubai, United Arab Emirates</p>
+            </section>
+            <section class="shams-contact-item">
+              <span class="shams-contact-icon" aria-hidden="true">☎</span>
+              <h3>Call Us</h3>
+              <a href="tel:+971588853354">+971 58 885 3354</a>
+            </section>
+            <section class="shams-contact-item">
+              <span class="shams-contact-icon" aria-hidden="true">✉</span>
+              <h3>Mail Us</h3>
+              <a href="mailto:info@shamsbiz.com">info@shamsbiz.com</a>
+            </section>
+          </div>
         </div>
       </div>
-      <div class="wrap footer-bottom">
-        <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact Us</a></div>
-        <div class="copyright">© <span id="year"></span> SHAMS Business Services. All rights reserved. <span>Dubai, UAE</span></div>
+      <div class="shams-footer-bottom">
+        <div class="wrap shams-footer-bottom-inner">
+          <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
+          <div class="shams-footer-legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
       </div>`;
   }
 
