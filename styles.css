@@ -1349,3 +1349,108 @@ body.page-contact .wa-float{background:var(--contact-teal)!important}
   body.page-contact .page-hero h1{font-size:clamp(34px,9vw,48px)!important}
   body.page-contact .plain-form{padding:22px!important}
 }
+
+
+/* Shared complete SHAMS footer — consistent on all pages */
+footer{
+  background:#082b45!important;
+  color:#eaf3f5!important;
+  border-top:4px solid #d7b45a!important;
+  padding:48px 0 0!important;
+}
+footer .footer-main{
+  display:grid!important;
+  grid-template-columns:1.45fr .85fr .95fr 1.15fr!important;
+  gap:34px!important;
+  align-items:start!important;
+  padding:0 0 34px!important;
+}
+footer .footer-brand .logo-brand{
+  display:flex!important;
+  width:235px!important;
+  max-width:100%!important;
+  height:82px!important;
+  padding:5px 8px!important;
+  background:#fff!important;
+  border-radius:7px!important;
+  overflow:hidden!important;
+}
+footer .footer-brand .logo-brand img{
+  width:100%!important;
+  height:100%!important;
+  max-height:72px!important;
+  object-fit:contain!important;
+}
+footer .footer-brand>p{
+  max-width:300px!important;
+  color:#d1e0e7!important;
+  font-size:13px!important;
+  line-height:1.8!important;
+  margin:18px 0 12px!important;
+}
+footer .footer-review{
+  color:#d7b45a!important;
+  font-size:12px!important;
+  font-weight:700!important;
+}
+footer .footer-column{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:11px!important;
+}
+footer .footer-column h3{
+  margin:2px 0 9px!important;
+  color:#d7b45a!important;
+  font:800 15px "Manrope",sans-serif!important;
+  letter-spacing:.02em!important;
+}
+footer .footer-column>a,
+footer .footer-column>p{
+  margin:0!important;
+  color:#eaf3f5!important;
+  font:500 12px/1.65 "DM Sans",sans-serif!important;
+  text-decoration:none!important;
+}
+footer .footer-column>a:hover,
+footer .footer-legal a:hover{
+  color:#159b98!important;
+}
+footer .footer-contact span{
+  display:block!important;
+  color:#d7b45a!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase!important;
+}
+footer .footer-bottom{
+  border-top:1px solid rgba(215,180,90,.35)!important;
+  padding:17px 0 20px!important;
+  display:flex!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  gap:16px!important;
+  flex-wrap:wrap!important;
+}
+footer .footer-legal{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:10px 20px!important;
+}
+footer .footer-legal a,
+footer .copyright,
+footer .copyright span{
+  color:#c8d8e0!important;
+  font:400 11px/1.7 "DM Sans",sans-serif!important;
+}
+footer .copyright{margin:0!important;padding:0!important}
+@media(max-width:900px){
+  footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px!important}
+}
+@media(max-width:560px){
+  footer{padding-top:34px!important}
+  footer .footer-main{grid-template-columns:1fr!important;gap:24px!important}
+  footer .footer-bottom{align-items:flex-start!important;flex-direction:column!important}
+  footer .footer-brand .logo-brand{width:210px!important;height:74px!important}
+}
