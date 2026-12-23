@@ -1166,3 +1166,25 @@ footer .footerlinks a:hover,footer a:hover{color:var(--shams-gold)!important}
     border-left:3px solid #d7b45a!important;
   }
 }
+
+
+/* Enforce only the exact SHAMS logo colours on every desktop menu hover */
+@media (hover:hover) and (min-width:901px){
+  header nav .dropdown a:hover,
+  header nav .company-menu .subdropdown a:hover,
+  header nav .service-mega .service-group a:hover,
+  header nav .dropdown a:nth-child(3n+1):hover,
+  header nav .dropdown a:nth-child(3n+2):hover,
+  header nav .dropdown a:nth-child(3n):hover,
+  header nav .company-menu .subdropdown a:nth-child(3n+1):hover,
+  header nav .company-menu .subdropdown a:nth-child(3n+2):hover,
+  header nav .company-menu .subdropdown a:nth-child(3n):hover,
+  header nav .service-mega .service-group a:nth-child(3n+1):hover,
+  header nav .service-mega .service-group a:nth-child(3n+2):hover,
+  header nav .service-mega .service-group a:nth-child(3n):hover{
+    background:#159b98!important;
+    color:#ffffff!important;
+    border-left-color:#d7b45a!important;
+    box-shadow:none!important;
+  }
+}
