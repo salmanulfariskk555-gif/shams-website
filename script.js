@@ -1,5 +1,16 @@
 /* SHAMS website interactions */
 (() => {
+  // SHAMS official logo as the browser tab favicon.
+  const favicon = document.createElement("link");
+  favicon.rel = "icon";
+  favicon.type = "image/png";
+  favicon.href = "/shams-logo.png?v=shams-favicon-20261223";
+  document.head.appendChild(favicon);
+  const appleIcon = document.createElement("link");
+  appleIcon.rel = "apple-touch-icon";
+  appleIcon.href = "/shams-logo.png?v=shams-favicon-20261223";
+  document.head.appendChild(appleIcon);
+
   const WA_NUMBER = "971588853354";
   const pageName = (window.location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "").toLowerCase();
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
