@@ -18,13 +18,22 @@
   // Declare before wiring the close button (avoids initialization error).
   function closeMobileMenu() {
     nav?.classList.remove("mobile-open");
+    document.body.classList.remove("mobile-menu-open");
     menuButton?.setAttribute("aria-expanded", "false");
     menuButton?.setAttribute("aria-label", "Open menu");
     if (menuButton) menuButton.textContent = "☰";
   }
 
-  // Add a dedicated close control. Keep the brand logo in the page header,
-  // not inside the navigation list, so it cannot overlap menu links.
+  // Reference-style mobile panel: SHAMS logo on the left, menu on the right.
+  if (nav && !nav.querySelector(".mobile-menu-brand")) {
+    const sourceLogo = document.querySelector("header .head .logo-brand");
+    if (sourceLogo) {
+      const mobileLogo = sourceLogo.cloneNode(true);
+      mobileLogo.classList.add("mobile-menu-brand");
+      mobileLogo.setAttribute("href", "index.html");
+      nav.prepend(mobileLogo);
+    }
+  }
   if (nav && !nav.querySelector(".mobile-menu-close")) {
     const closeButton = document.createElement("button");
     closeButton.className = "mobile-menu-close";
@@ -37,6 +46,7 @@
 
   menuButton?.addEventListener("click", () => {
     const open = nav?.classList.toggle("mobile-open") ?? false;
+    document.body.classList.toggle("mobile-menu-open", open);
     menuButton.setAttribute("aria-expanded", String(open));
     menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     menuButton.textContent = open ? "×" : "☰";
