@@ -2183,3 +2183,78 @@ body.page-terms .page-hero{background-image:url("https://images.unsplash.com/pho
   header nav .navlinks { width: 43% !important; }
   header nav .mobile-menu-brand { width: 39% !important; }
 }
+
+
+/* SHAMS FOOTER — reference-inspired mobile and desktop treatment */
+footer { background:#07164f !important; color:#fff !important; }
+.shams-footer-main {
+  position:relative;
+  overflow:hidden;
+  padding:64px 0 56px;
+  background:
+    linear-gradient(rgba(8,12,25,.82),rgba(8,12,25,.88)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;
+}
+.shams-footer-inner {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(360px,.95fr);
+  align-items:center;
+  gap:56px;
+}
+.shams-footer-logo { display:inline-flex; width:min(100%,390px); margin:0 0 26px; }
+.shams-footer-logo img { display:block; width:100%; height:auto; max-height:120px; object-fit:contain; object-position:left center; }
+.shams-socials { display:flex; gap:12px; margin:0 0 34px; }
+.shams-socials a {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-width:104px; min-height:42px; padding:8px 15px;
+  border-radius:24px; background:#fff; color:#07164f;
+  font-size:13px; font-weight:800; text-decoration:none;
+}
+.shams-footer-brand h3 { margin:0 0 18px; color:#fff; text-align:center; font:800 24px Manrope,sans-serif; }
+.shams-useful-links {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px 34px; max-width:610px;
+}
+.shams-useful-links a {
+  color:#fff; text-align:center; text-decoration:none;
+  font:700 17px Manrope,sans-serif; padding:6px 3px;
+}
+.shams-useful-links a:hover,.shams-footer-legal a:hover { color:#f4d438; }
+.shams-contact-card {
+  background:#07164f; padding:42px 46px;
+  box-shadow:0 12px 35px rgba(0,0,0,.22);
+}
+.shams-contact-item { text-align:center; padding:0 0 30px; margin:0 0 30px; border-bottom:1px solid rgba(255,255,255,.14); }
+.shams-contact-item:last-child { padding-bottom:0; margin-bottom:0; border-bottom:0; }
+.shams-contact-icon {
+  display:grid; place-items:center; width:66px; height:66px;
+  margin:0 auto 18px; border-radius:50%; background:#fff; color:#07164f;
+  font:700 32px/1 Arial,sans-serif;
+}
+.shams-contact-item h3 { margin:0 0 8px; color:#fff; font:800 23px Manrope,sans-serif; }
+.shams-contact-item p,.shams-contact-item a {
+  display:block; margin:0; color:#fff; text-decoration:none;
+  font:700 17px/1.55 Manrope,sans-serif; overflow-wrap:anywhere;
+}
+.shams-footer-bottom { background:#07164f; padding:22px 0 28px; }
+.shams-footer-bottom-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+.shams-footer-bottom p { margin:0; color:#e8ebf5; font-size:13px; }
+.shams-footer-legal { display:flex; flex-wrap:wrap; gap:22px; }
+.shams-footer-legal a { color:#fff; text-decoration:none; font-size:13px; font-weight:700; }
+@media(max-width:760px) {
+  .shams-footer-main { padding:48px 0 0; }
+  .shams-footer-inner { grid-template-columns:1fr; gap:38px; }
+  .shams-footer-brand { text-align:center; }
+  .shams-footer-logo { width:min(88%,390px); margin:0 auto 25px; }
+  .shams-footer-logo img { object-position:center; }
+  .shams-socials { justify-content:center; margin-bottom:28px; }
+  .shams-footer-brand h3 { margin-bottom:16px; font-size:22px; }
+  .shams-useful-links { gap:14px 16px; margin:0 auto; max-width:520px; }
+  .shams-useful-links a { font-size:15px; }
+  .shams-contact-card { width:100%; box-sizing:border-box; padding:34px 24px; }
+  .shams-contact-item { padding-bottom:26px; margin-bottom:26px; }
+  .shams-contact-item p,.shams-contact-item a { font-size:15px; }
+  .shams-footer-bottom { padding:22px 0 28px; }
+  .shams-footer-bottom-inner { flex-direction:column; text-align:center; gap:18px; }
+  .shams-footer-legal { justify-content:center; gap:12px 20px; }
+}
