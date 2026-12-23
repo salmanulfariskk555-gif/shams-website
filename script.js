@@ -43,6 +43,17 @@
       }
     });
   });
+  // Keep the selected service highlighted after navigation.
+  const currentPath = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+  document.querySelectorAll("header nav a[href]").forEach(link => {
+    const rawHref = link.getAttribute("href") || "";
+    const linkPath = rawHref.split("#")[0].split("?")[0].split("/").pop().toLowerCase();
+    if (linkPath && linkPath === currentPath) {
+      link.classList.add("current-page");
+      link.closest(".drop")?.classList.add("current-section");
+    }
+  });
+
   document.querySelectorAll("header nav a").forEach(link => {
     link.addEventListener("click", () => {
       if (window.innerWidth <= 900 && !link.classList.contains("subdrop-trigger")) {
