@@ -2725,3 +2725,36 @@ footer .shams-useful-links a{color:#edf5f7!important}
 footer .shams-useful-links a:hover{color:#d7b45a!important}
 footer .shams-contact-card{background:#0b3652!important;border:1px solid rgba(215,180,90,.28)!important}
 footer .shams-contact-item h3{color:#d7b45a!important}
+
+
+/* MOBILE MENU FINAL FIX — prevent clipped CTA and duplicate hamburger glyph */
+@media(max-width:900px){
+  header nav.mobile-open{box-sizing:border-box!important;width:100%!important;max-width:100vw!important;left:0!important;right:0!important;overflow:hidden!important;padding:0!important}
+  header nav.mobile-open:before,header nav.mobile-open:after{display:none!important;content:none!important}
+  header .head>.hamb{font-size:0!important;line-height:0!important;overflow:hidden!important}
+  header .head>.hamb:before{content:"☰"!important;display:block!important;font:400 30px/1 Arial,sans-serif!important;color:#fff!important}
+  header .head>.hamb[aria-expanded="true"]:before{content:"×"!important;font-size:38px!important;color:#f1d16a!important}
+  header nav .mobile-menu-brand{background:#fff!important;border:1px solid rgba(215,180,90,.6)!important;overflow:hidden!important}
+  header nav .mobile-menu-brand img{object-fit:contain!important;object-position:center!important}
+  header nav .navlinks{
+    left:16px!important;right:16px!important;width:auto!important;max-width:none!important;
+    margin:0!important;padding:0 0 max(24px,env(safe-area-inset-bottom))!important;
+    box-sizing:border-box!important;overflow-x:hidden!important
+  }
+  header nav .navlinks>a,header nav .navlinks>.drop>button{box-sizing:border-box!important;max-width:100%!important}
+  header nav .navlinks>a.navcta{
+    display:flex!important;width:100%!important;max-width:100%!important;min-width:0!important;
+    margin:16px 0 4px!important;padding:13px 10px!important;box-sizing:border-box!important;
+    white-space:normal!important;overflow-wrap:anywhere!important
+  }
+  header nav .navlinks>a.current-page{
+    background:rgba(255,255,255,.045)!important;color:#f1d16a!important;
+    border-left:3px solid #159b98!important
+  }
+}
+@media(max-width:560px){
+  header nav .mobile-menu-brand{width:min(195px,calc(100vw - 104px))!important;max-width:calc(100vw - 104px)!important}
+  header nav .mobile-menu-close{right:16px!important}
+  header nav .navlinks{left:16px!important;right:16px!important;width:auto!important}
+  header nav .navlinks>a.navcta{font-size:12px!important;letter-spacing:.2px!important}
+}
