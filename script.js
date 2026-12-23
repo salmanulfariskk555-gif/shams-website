@@ -90,6 +90,51 @@
     });
   });
 
+  // One consistent, complete SHAMS footer across every page.
+  const siteFooter = document.querySelector("footer");
+  if (siteFooter) {
+    siteFooter.innerHTML = `
+      <div class="wrap footer-main">
+        <div class="footer-brand">
+          <a class="brand logo-brand" href="index.html" aria-label="SHAMS Business Services">
+            <img src="shams-logo-final.webp?v=footer-brand-20261223" alt="SHAMS Business Services" width="600" height="200">
+          </a>
+          <p>Your trusted partner in business setup, visa assistance and document clearance services in Dubai, UAE.</p>
+          <a class="footer-review" href="https://www.google.com/search?q=SHAMS+Document+Clearance+Services+Dubai+Google+Reviews" target="_blank" rel="noopener">Google Reviews ↗</a>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About SHAMS</a>
+          <a href="all-services.html">All Services</a>
+          <a href="resources.html">Resources</a>
+          <a href="news.html">News &amp; Updates</a>
+          <a href="refer-earn.html">Refer &amp; Earn</a>
+        </div>
+        <div class="footer-column">
+          <h3>Our Services</h3>
+          <a href="business-setup.html">Business Setup</a>
+          <a href="license-services.html">License Services</a>
+          <a href="residence-visa.html">Residence Visa</a>
+          <a href="golden-visa.html">Golden Visa</a>
+          <a href="pro-services.html">PRO Services</a>
+          <a href="document-clearing.html">Document Clearing</a>
+        </div>
+        <div class="footer-column footer-contact">
+          <h3>Contact SHAMS</h3>
+          <a href="tel:+971588853354"><span>Phone</span>+971 58 885 3354</a>
+          <a href="https://wa.me/971588853354" target="_blank" rel="noopener"><span>WhatsApp</span>Chat with our team ↗</a>
+          <a href="mailto:info@shamsbiz.com"><span>Email</span>info@shamsbiz.com</a>
+          <p><span>Location</span>Dubai, United Arab Emirates</p>
+          <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener"><span>Instagram</span>@alshamsdoc ↗</a>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact Us</a></div>
+        <div class="copyright">© <span id="year"></span> SHAMS Business Services. All rights reserved. <span>Dubai, UAE</span></div>
+      </div>`;
+  }
+
   document.querySelectorAll(".year").forEach(node => node.textContent = new Date().getFullYear());
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
