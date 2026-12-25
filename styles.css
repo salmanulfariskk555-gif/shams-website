@@ -2817,3 +2817,111 @@ footer .shams-contact-item h3{color:#d7b45a!important}
     object-fit:contain!important;object-position:center!important;transform:none!important;
   }
 }
+
+
+/* SHAMS CLIENT-APPROVED 2027 REFERENCE COLOUR THEME */
+:root{
+  --navy:#00242D;
+  --gold:#E8B83E;
+  --ink:#DCE4E5;
+  --muted:#AABABD;
+  --paper:#062F38;
+  --shams-teal:#10A7A1;
+  --shams-silver:#D8DEDF;
+}
+html,body{background:#00242D!important;color:#D8DEDF!important}
+body{color:#D8DEDF!important}
+header,nav,.topbar,.head,.herofoot,footer,.why,.calculator,.cta-band,
+.page-hero,.page-content,.section,.intro,.services,.process,.contact,
+.resources,.faq,.offers,.special-offers,.ref-offers,.popular-licenses,
+.partner-section,.setup-types,.setup-type,.service-directory{
+  background-color:#00242D!important;color:#D8DEDF!important
+}
+.topbar,footer,.herofoot{background:#001B22!important}
+header nav,nav{background:#00313A!important}
+header nav .navlinks>a,header nav .drop>button{color:#D8DEDF!important}
+header nav .navlinks>a:hover,header nav .drop>button:hover,
+header nav .navlinks>a.current-page,header nav .navlinks>.drop.current-section>button{
+  color:#E8B83E!important
+}
+header .call,.call,.navcta,.goldbtn,.actions .goldbtn,
+.contact form .goldbtn,.calculator .goldbtn{
+  background:#E8B83E!important;color:#00242D!important;border-color:#E8B83E!important
+}
+header .call:hover,.goldbtn:hover{background:#F3CC62!important;color:#00242D!important}
+.outlinebtn{border-color:#10A7A1!important;color:#D8DEDF!important}
+.outlinebtn:hover{background:#10A7A1!important;color:#00242D!important}
+h1,h2,h3,h4,.hero h1 em,.section h2 em,.intro h2 em,
+.eyebrow,.herotext>label,.topflex a:hover,.textlink,
+.cards article>a,.directory-grid a:hover,.offer-grid a,
+.resources-grid a,.details>a,.details>p,.faq-list summary:after{
+  color:#E8B83E!important
+}
+p,li,small,.muted,.page-content p,.page-content li,
+.intro p,.sectionhead p,.cards p,.steps p,.why .twocol>div>p,
+.points small,.calculator p,.page-hero p,.crumb,.offer-grid p,
+.resources-grid p,.details small,.hint{
+  color:#C2CDCF!important
+}
+.hero .shade,.page-hero{
+  background-image:linear-gradient(110deg,rgba(0,28,35,.94),rgba(0,36,45,.78) 58%,rgba(0,36,45,.48))!important
+}
+.hero h1 em{color:#E8B83E!important}
+.hero-trust,.hero-trust span{color:#D8DEDF!important}
+.hero-trust span:before{color:#10A7A1!important}
+.cards article,.directory-grid article,.offer-grid article,
+.resources-grid article,.ref-offer-grid article,.popular-grid>a,
+.detail-list article,.sidebox,.offer-panel,.partner-section .steps article,
+.faq-list details,.contact form,.calculator form,.plain-form{
+  background:#073640!important;color:#D8DEDF!important;
+  border-color:rgba(16,167,161,.38)!important
+}
+.cards article:hover,.popular-grid>a:hover{box-shadow:0 14px 32px rgba(0,0,0,.25)!important}
+.cards article i,.points p>b,.steps article>b,.directory-grid h3,
+.ref-section-title h2,.popular-grid h3{color:#10A7A1!important}
+.cards article>b,.offer-grid article>span,.resources-grid small,
+.ref-offers .offer-tag,.popular-grid>a>b{color:#E8B83E!important}
+.dropdown,.dropdown a,.subdropdown,.subdropdown a,
+.service-mega,.service-mega a,.mega-panels,.mega-panel,
+.wide-menu,.nested>button{
+  background:#073640!important;color:#D8DEDF!important
+}
+.dropdown a:hover,.subdropdown a:hover,.service-mega a:hover,
+.mega-panel a:hover,.nested>button:hover{
+  background:#0A4650!important;color:#E8B83E!important
+}
+.mega-cats,.mega-panels,.service-mega{background:#00313A!important}
+.mega-cat{color:#D8DEDF!important}
+.mega-cat:hover,.mega-cat.active{background:#0A4650!important;border-left-color:#10A7A1!important}
+.mega-panel a{color:#D8DEDF!important;border-color:rgba(216,222,223,.15)!important}
+input,select,textarea,.contact input,.contact select,.contact textarea,
+.calculator input,.calculator select,.plain-form input,.plain-form select,
+.plain-form textarea{
+  background:#002B34!important;color:#D8DEDF!important;
+  border:1px solid rgba(16,167,161,.55)!important
+}
+input::placeholder,textarea::placeholder{color:#91A5A9!important}
+input:focus,select:focus,textarea:focus{border-color:#E8B83E!important;outline:1px solid #E8B83E!important}
+option{background:#073640!important;color:#D8DEDF!important}
+a{transition:color .2s ease,background-color .2s ease}
+a:hover{color:#10A7A1}
+.textlink{border-color:#10A7A1!important}
+.steps article,.points p,.faq-list details,.directory-grid a{
+  border-color:rgba(216,222,223,.18)!important
+}
+.photo>b{background:#00313A!important;color:#E8B83E!important}
+footer .shams-footer-main{background:#00242D!important}
+footer .shams-footer-bottom{background:#001B22!important;border-color:rgba(232,184,62,.35)!important}
+footer .shams-contact-card{background:#073640!important;border-color:rgba(16,167,161,.4)!important}
+footer .shams-footer-brand h3,footer .shams-contact-item h3{color:#E8B83E!important}
+footer .shams-useful-links a{color:#D8DEDF!important}
+footer .shams-useful-links a:hover{color:#10A7A1!important}
+.wa-float{background:#10A7A1!important;color:#00242D!important}
+@media(max-width:900px){
+  header,header .head{background:#00242D!important}
+  header nav.mobile-open{background:linear-gradient(145deg,#00313A 0%,#00242D 100%)!important}
+  header nav .mobile-menu-brand{background:#fff!important}
+  header nav .navlinks>a,header nav .navlinks>.drop>button{color:#D8DEDF!important}
+  header nav .navlinks>a.current-page,header nav .navlinks>.drop.current-section>button{color:#E8B83E!important}
+  header nav .navlinks>a.navcta{background:#10A7A1!important;color:#00242D!important}
+}
