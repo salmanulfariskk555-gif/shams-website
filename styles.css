@@ -3100,3 +3100,81 @@ body[class*="page-"] footer{
 }
 body[class*="page-"] footer .footerlinks a{color:#D8DEDF!important}
 body[class*="page-"] footer .footerlinks a:hover{color:#E8B83E!important}
+
+
+/* SHAMS FINAL SITE-WIDE POLISH — section-aware palette and navigation */
+:root{
+ --shams-deep:#00242D;--shams-gold:#E8B83E;--shams-aqua:#10A7A1;
+ --shams-silver:#D8DEDF;--shams-paper:#F3F6F5;--shams-text:#18343A;
+}
+/* Desktop mega menu: light, premium panel with clear contrast */
+header nav .dropdown.service-mega,
+header nav .service-mega{
+ background:#FFFFFF!important;color:var(--shams-text)!important;
+ border:1px solid #D8E2E0!important;border-top:3px solid var(--shams-gold)!important;
+ box-shadow:0 18px 42px rgba(0,25,31,.18)!important;
+}
+header nav .service-mega .service-group{background:#FFFFFF!important}
+header nav .service-mega h4{
+ color:var(--shams-deep)!important;border-bottom:2px solid var(--shams-gold)!important;
+}
+header nav .service-mega a{
+ display:block!important;background:#FFFFFF!important;color:#30484D!important;
+ border-bottom:1px solid #E7ECEB!important;
+}
+header nav .service-mega a:hover{
+ background:#EDF7F6!important;color:#087F7C!important;
+ padding-left:8px!important;
+}
+header nav .dropdown:not(.service-mega){
+ background:#FFFFFF!important;border-top:3px solid var(--shams-gold)!important;
+ box-shadow:0 14px 34px rgba(0,25,31,.16)!important;
+}
+header nav .dropdown:not(.service-mega) a{
+ background:#FFFFFF!important;color:#263F44!important;
+}
+header nav .dropdown:not(.service-mega) a:hover{
+ background:#EDF7F6!important;color:#087F7C!important;
+}
+/* Inner pages: consistent light reading surface and teal/gold hierarchy */
+.page-content,.page-content .wrap{color:var(--shams-text)!important}
+.page-content .detail-list article,.page-content .sidebox,
+.page-content .offer-panel,.page-content .directory-grid article{
+ background:#FFFFFF!important;color:var(--shams-text)!important;
+ border:1px solid #D8E2E0!important;border-top:3px solid var(--shams-aqua)!important;
+ box-shadow:0 8px 24px rgba(0,36,45,.06)!important;
+}
+.page-content h2,.page-content h3{color:var(--shams-deep)!important}
+.page-content .eyebrow{color:#087F7C!important}
+.page-content p,.page-content li{color:#52676B!important}
+.page-content a:not(.goldbtn){color:#087F7C!important}
+.page-content a:not(.goldbtn):hover{color:#A87508!important}
+.page-hero{background:linear-gradient(115deg,#00242D 0%,#06434A 62%,#087F7C 100%)!important}
+.page-hero .goldbtn,.cta-band .goldbtn,.hero .goldbtn{
+ background:#E8B83E!important;color:#00242D!important;border:1px solid #E8B83E!important;
+}
+.page-hero .goldbtn:hover,.cta-band .goldbtn:hover,.hero .goldbtn:hover{
+ background:#F4CC62!important;color:#00242D!important;
+}
+/* Main site section rhythm: light content, deep brand panels */
+main{background:#F3F6F5!important}
+.section,.intro,.process,.faq,.resources,.service-directory,.popular-licenses,
+.ref-offers,.partner-section{background:#F3F6F5!important}
+.services,.special-offers,.contact{background:#E8EFEE!important}
+.why,.calculator,.cta-band{background:#00242D!important}
+.cards article,.directory-grid article,.offer-grid article,.resources-grid article,
+.ref-offer-grid article,.popular-grid>a,.detail-list article,.sidebox,
+.offer-panel,.faq-list details{
+ background:#FFFFFF!important;color:#18343A!important;
+ border-color:#D8E2E0!important;
+}
+input,select,textarea{background:#F8FAF9!important;color:#18343A!important;border-color:#C9D8D6!important}
+input:focus,select:focus,textarea:focus{border-color:#10A7A1!important;outline-color:#10A7A1!important}
+@media(max-width:900px){
+ header nav.mobile-open{background:linear-gradient(145deg,#00343D,#00242D)!important}
+ header nav .navlinks>a.navcta{background:#E8B83E!important;color:#00242D!important}
+ header nav .dropdown.service-mega,header nav .service-mega{
+  background:#FFFFFF!important;color:#18343A!important;
+ }
+ header nav .service-mega a{background:#FFFFFF!important;color:#30484D!important}
+}
