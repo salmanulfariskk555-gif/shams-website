@@ -2925,3 +2925,102 @@ footer .shams-useful-links a:hover{color:#10A7A1!important}
   header nav .navlinks>a.current-page,header nav .navlinks>.drop.current-section>button{color:#E8B83E!important}
   header nav .navlinks>a.navcta{background:#10A7A1!important;color:#00242D!important}
 }
+
+
+/* SHAMS BALANCED COLOUR APPLICATION — section-aware refinement */
+:root{
+ --navy:#00242D;--gold:#E8B83E;--ink:#18343A;--muted:#65777B;
+ --paper:#F2F6F5;--shams-teal:#10A7A1;--shams-silver:#D8DEDF;
+}
+/* Keep the main reading canvas light; use teal for strong brand moments. */
+html,body{background:#F3F6F5!important;color:#18343A!important}
+main{background:#F3F6F5!important}
+.section,.intro,.process,.faq,.resources,.service-directory,
+.partner-section,.popular-licenses,.ref-offers{
+ background:#F3F6F5!important;color:#18343A!important
+}
+.services,.special-offers,.contact{
+ background:#E8EFEE!important;color:#18343A!important
+}
+.section h2,.intro h2,.page-content h2,.sectionhead h2{
+ color:#00343D!important
+}
+.section h2 em,.intro h2 em,.sectionhead h2 em{color:#B98212!important}
+.eyebrow,.ref-section-title>span{color:#0A827F!important}
+.sectionhead p,.intro p,.section p,.page-content p,.page-content li,
+.cards p,.steps p,.directory-grid a,.offer-grid p,.resources-grid p,
+.faq-list details p{color:#52676B!important}
+/* Teal brand panels are reserved for hero, feature and conversion sections. */
+.hero{background-color:#00242D!important}
+.hero .shade{background:linear-gradient(90deg,rgba(0,30,37,.94),rgba(0,36,45,.72) 60%,rgba(0,36,45,.25))!important}
+.hero h1,.hero h1 em{color:#F7F8F5!important}
+.hero h1 em{color:#E8B83E!important}
+.why,.calculator,.cta-band{
+ background:#00242D!important;color:#F4F7F6!important
+}
+.why h2,.calculator h2,.cta-band h2{color:#F4F7F6!important}
+.why h2 em,.calculator h2 em{color:#E8B83E!important}
+.why p,.calculator p{color:#D0DCDD!important}
+/* Cards remain bright and readable, with teal edges and gold micro-accents. */
+.cards article,.directory-grid article,.offer-grid article,
+.resources-grid article,.ref-offer-grid article,.popular-grid>a,
+.detail-list article,.sidebox,.offer-panel,.partner-section .steps article,
+.faq-list details{
+ background:#FFFFFF!important;color:#18343A!important;
+ border:1px solid #D6E2E0!important;border-top:3px solid #10A7A1!important
+}
+.cards article i,.points p>b,.steps article>b{color:#0A918B!important}
+.cards article>b,.offer-grid article>span,.resources-grid small,
+.ref-offers .offer-tag,.popular-grid>a>b{color:#B98212!important}
+.cards h3,.steps h3,.directory-grid h3,.offer-grid h3,
+.resources-grid h3,.popular-grid h3,.sidebox h3{color:#00343D!important}
+.cards article>a,.offer-grid a,.resources-grid a,.directory-grid a:hover,
+.textlink{color:#087F7C!important}
+.cards article:hover,.popular-grid>a:hover{
+ border-color:#10A7A1!important;box-shadow:0 14px 30px rgba(0,36,45,.10)!important
+}
+/* Contact forms and inputs: clean silver-white surfaces. */
+.contact form,.calculator form,.plain-form{
+ background:#FFFFFF!important;color:#18343A!important;
+ border:1px solid #D6E2E0!important
+}
+.contact form h3,.calculator form h3{color:#00343D!important}
+input,select,textarea,.contact input,.contact select,.contact textarea,
+.calculator input,.calculator select,.plain-form input,.plain-form select,
+.plain-form textarea{
+ background:#F8FAF9!important;color:#18343A!important;
+ border:1px solid #C9D8D6!important
+}
+input::placeholder,textarea::placeholder{color:#7D9092!important}
+input:focus,select:focus,textarea:focus{border-color:#10A7A1!important;outline:1px solid #10A7A1!important}
+option{background:#fff!important;color:#18343A!important}
+/* Header, navigation and footer retain the deep brand colour. */
+.topbar,header,header .head,nav,footer{background:#00242D!important}
+header nav{background:#00343D!important}
+header nav .navlinks>a,header nav .drop>button{color:#F1F5F4!important}
+header nav .navlinks>a:hover,header nav .drop>button:hover{color:#E8B83E!important}
+.call,.goldbtn,.navcta{background:#E8B83E!important;color:#00242D!important}
+.outlinebtn{border-color:#10A7A1!important;color:#fff!important}
+.outlinebtn:hover{background:#10A7A1!important;color:#00242D!important}
+.dropdown,.dropdown a,.subdropdown,.subdropdown a,
+.service-mega,.service-mega a,.mega-panels,.mega-panel,.wide-menu,.nested>button{
+ background:#073640!important;color:#F1F5F4!important
+}
+.dropdown a:hover,.subdropdown a:hover,.service-mega a:hover,
+.mega-panel a:hover,.nested>button:hover{background:#0A4650!important;color:#E8B83E!important}
+footer .shams-footer-main{background:#00242D!important}
+footer .shams-footer-bottom{background:#001B22!important}
+footer .shams-footer-brand h3,footer .shams-contact-item h3{color:#E8B83E!important}
+footer .shams-useful-links a{color:#D8DEDF!important}
+footer .shams-useful-links a:hover{color:#10A7A1!important}
+.wa-float{background:#10A7A1!important;color:#00242D!important}
+.page-hero{background-color:#00242D!important;color:#fff!important}
+.page-hero h1{color:#fff!important}
+.page-hero h1 em{color:#E8B83E!important}
+.page-content{background:#F3F6F5!important;color:#18343A!important}
+.page-content h2{color:#00343D!important}
+.sidebox{background:#fff!important}
+@media(max-width:900px){
+ header nav.mobile-open{background:linear-gradient(145deg,#00343D,#00242D)!important}
+ header nav .navlinks>a.navcta{background:#10A7A1!important;color:#00242D!important}
+}
