@@ -4035,3 +4035,271 @@ header nav .navlinks .drop>.dropdown.service-mega .service-group>a:focus{
   background:#07383D!important;color:#D8DEDF!important;
  }
 }
+
+
+/* ==========================================================
+   SHAMS SITE-WIDE PAGE-BY-PAGE DESIGN SYSTEM
+   Reference structure: Decisive Zone; SHAMS 2027 palette only.
+   Deep teal #002B30 | teal #10A7A1 | gold #E8B83E | silver #D8DEDF
+   ========================================================== */
+:root{
+ --shams-deep:#002B30;
+ --shams-deeper:#001F24;
+ --shams-teal:#10A7A1;
+ --shams-teal-mid:#0A4A4D;
+ --shams-gold:#E8B83E;
+ --shams-silver:#D8DEDF;
+ --shams-silver-light:#EEF2F1;
+ --shams-ink:#062F33;
+ --shams-muted:#52696A;
+}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;color:var(--shams-ink);background:var(--shams-deep)}
+h1,h2,h3,h4,h5,h6{font-family:"Manrope","DM Sans",sans-serif;letter-spacing:-.035em}
+p,li{line-height:1.72}
+a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s ease}
+.wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+
+/* Global header: consistent, restrained, no accidental white surfaces */
+body .topbar,body header,body header .head,body header nav{
+ background:var(--shams-deeper)!important;color:var(--shams-silver)!important;
+}
+body .topbar{border-bottom:1px solid rgba(216,222,223,.12)!important}
+body header .head{min-height:112px!important;border-bottom:1px solid rgba(216,222,223,.1)!important}
+body header nav{border-bottom:1px solid rgba(16,167,161,.22)!important}
+body header nav .navlinks>a,body header nav .navlinks>.drop>button{
+ color:var(--shams-silver)!important;font-weight:700!important;
+ letter-spacing:.025em!important;text-transform:uppercase!important;
+}
+body header nav .navlinks>a:hover,body header nav .navlinks>.drop:hover>button,
+body header nav .navlinks>.drop:focus-within>button{
+ color:var(--shams-gold)!important;background:rgba(16,167,161,.16)!important;
+}
+body header nav .navlinks>.navcta,body header .call,body header .refer-cta{
+ background:var(--shams-teal)!important;color:#F4F7F6!important;
+ border:1px solid var(--shams-teal)!important;border-radius:4px!important;
+}
+body header nav .navlinks>.navcta:hover,body header .call:hover,body header .refer-cta:hover{
+ background:var(--shams-gold)!important;border-color:var(--shams-gold)!important;color:var(--shams-deep)!important;
+}
+
+/* Every dropdown: deep teal panel and readable silver links */
+body header nav .navlinks .drop>.dropdown,
+body header nav .navlinks .drop:hover>.dropdown,
+body header nav .navlinks .drop:focus-within>.dropdown,
+body header nav .navlinks .drop>.dropdown.company-menu,
+body header nav .navlinks .drop>.dropdown.service-mega{
+ background:var(--shams-deep)!important;background-color:var(--shams-deep)!important;
+ border:1px solid rgba(16,167,161,.42)!important;
+ border-top:3px solid var(--shams-gold)!important;
+ box-shadow:0 20px 46px rgba(0,0,0,.42)!important;
+}
+body header nav .navlinks .drop>.dropdown>a,
+body header nav .navlinks .drop>.dropdown .service-group>a,
+body header nav .navlinks .drop>.dropdown .subdrop-trigger,
+body header nav .navlinks .drop>.dropdown .subdropdown>a{
+ background:var(--shams-deep)!important;background-color:var(--shams-deep)!important;
+ color:var(--shams-silver)!important;border:0!important;
+ border-bottom:1px solid rgba(216,222,223,.13)!important;
+ font-size:13px!important;font-weight:600!important;line-height:1.45!important;
+}
+body header nav .navlinks .drop>.dropdown>a:hover,
+body header nav .navlinks .drop>.dropdown .service-group>a:hover,
+body header nav .navlinks .drop>.dropdown .subdrop-trigger:hover,
+body header nav .navlinks .drop>.dropdown .subdropdown>a:hover{
+ background:var(--shams-teal-mid)!important;background-color:var(--shams-teal-mid)!important;
+ color:var(--shams-gold)!important;
+}
+body header nav .navlinks .drop>.dropdown.service-mega{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+ gap:14px!important;width:min(1000px,calc(100vw - 40px))!important;
+ padding:20px!important;
+}
+body header nav .navlinks .drop>.dropdown.service-mega .service-group{
+ background:var(--shams-teal-mid)!important;border:1px solid rgba(16,167,161,.28)!important;
+ border-radius:4px!important;overflow:hidden!important;
+}
+body header nav .navlinks .drop>.dropdown.service-mega .service-group h4{
+ color:var(--shams-gold)!important;background:var(--shams-teal-mid)!important;
+ border-bottom:2px solid var(--shams-gold)!important;padding:13px 14px!important;
+ font-size:12px!important;letter-spacing:.1em!important;
+}
+body header nav .navlinks .drop>.dropdown.service-mega .service-group>a{
+ color:var(--shams-silver)!important;background:var(--shams-teal-mid)!important;
+ padding:11px 13px!important;min-height:42px!important;
+}
+body header nav .navlinks .drop>.dropdown.service-mega .service-group>a:hover{
+ color:var(--shams-gold)!important;background:#0D5B5C!important;padding-left:17px!important;
+}
+
+/* Homepage hero — cinematic image treatment, similar hierarchy to reference */
+body .hero,body .page-hero{
+ position:relative!important;isolation:isolate!important;
+ background-color:var(--shams-deep)!important;color:var(--shams-silver-light)!important;
+}
+body .hero .shade,body .page-hero:before{
+ background:linear-gradient(90deg,rgba(0,31,36,.94) 0%,rgba(0,43,48,.78) 54%,rgba(0,43,48,.34) 100%)!important;
+}
+body .hero h1,body .page-hero h1,body .hero h2{color:#F0F4F3!important}
+body .hero h1 em,body .page-hero h1 em,body .hero h2 em{color:var(--shams-gold)!important}
+body .hero label,body .hero .hero-kicker,body .page-hero .eyebrow{
+ color:var(--shams-teal)!important;letter-spacing:.16em!important;font-weight:800!important;
+}
+body .hero p,body .page-hero p,body .page-hero .crumb{color:var(--shams-silver)!important}
+body .goldbtn,body .hero .goldbtn,body .page-hero .goldbtn{
+ background:var(--shams-gold)!important;color:var(--shams-deep)!important;
+ border:1px solid var(--shams-gold)!important;border-radius:4px!important;font-weight:800!important;
+}
+body .outlinebtn{background:rgba(0,31,36,.28)!important;color:#F4F7F6!important;border:1px solid var(--shams-silver)!important}
+body .outlinebtn:hover{background:var(--shams-teal)!important;border-color:var(--shams-teal)!important}
+body .hero .herofoot{background:var(--shams-deeper)!important;color:var(--shams-gold)!important;border-top:1px solid rgba(232,184,62,.55)!important}
+
+/* Company setup feature panels: three strong image-led cards */
+body .setup-types{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;background:var(--shams-deep)!important}
+body .setup-type{position:relative!important;min-height:350px!important;overflow:hidden!important}
+body .setup-type:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,rgba(16,167,161,.54),rgba(0,31,36,.88))!important;z-index:0}
+body .setup-type:nth-child(2):before{background:linear-gradient(145deg,rgba(10,74,77,.58),rgba(0,31,36,.9))!important}
+body .setup-type:nth-child(3):before{background:linear-gradient(145deg,rgba(0,43,48,.58),rgba(0,31,36,.92))!important}
+body .setup-copy{position:relative!important;z-index:1!important;color:var(--shams-silver-light)!important}
+body .setup-copy>span{color:var(--shams-gold)!important;letter-spacing:.14em!important;font-weight:800!important}
+body .setup-copy h2{color:#F1F5F4!important}
+body .setup-copy p{color:rgba(238,242,241,.86)!important}
+body .setup-copy>a{color:var(--shams-silver-light)!important;border:1px solid var(--shams-gold)!important;background:rgba(0,43,48,.22)!important}
+body .setup-copy>a:hover{color:var(--shams-deep)!important;background:var(--shams-gold)!important}
+
+/* Intentional alternating section rhythm, rather than one flat colour */
+body .intro.section,body .section.why,body .section.resources,body .section.faq,
+body .page-content{
+ background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;
+}
+body .intro h2,body .section.why h2,body .section.resources h2,body .section.faq h2,
+body .page-content h2,body .page-content h3{color:var(--shams-deep)!important}
+body .intro p,body .section.why p,body .section.resources p,body .section.faq p,
+body .page-content p,body .page-content li{color:#415B5C!important}
+body .eyebrow,body .page-content .eyebrow{color:#078D88!important;letter-spacing:.14em!important;font-weight:800!important}
+body .intro h2 em,body .section.why h2 em,body .page-content h2 em{color:#B98A1E!important}
+body .photo b{background:var(--shams-deep)!important;color:var(--shams-gold)!important}
+
+/* Dark feature sections with silver cards, as seen in reference content rhythm */
+body .section.services,body .section.service-directory,body .section.process,
+body .section.partner-section,body .section.offers,body .section.calculator,
+body .contact.section,body .ref-offers.section{
+ background:var(--shams-deep)!important;color:var(--shams-silver-light)!important;
+}
+body .section.services h2,body .section.service-directory h2,body .section.process h2,
+body .section.partner-section h2,body .section.offers h2,body .section.calculator h2,
+body .contact.section h2,body .ref-offers.section h2{color:#F1F5F4!important}
+body .section.services h2 em,body .section.service-directory h2 em,
+body .section.process h2 em,body .section.partner-section h2 em{color:var(--shams-gold)!important}
+body .section.services p,body .section.service-directory p,body .section.process p,
+body .section.partner-section p,body .section.offers p,body .section.calculator p,
+body .contact.section p{color:var(--shams-silver)!important}
+body .cards>*,body .directory-grid>*,body .offer-grid>*,body .popular-grid>*,
+body .resources-grid>*,body .points>*,body .steps>*{
+ background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;
+ border:1px solid rgba(16,167,161,.42)!important;border-top:3px solid var(--shams-teal)!important;
+ border-radius:5px!important;box-shadow:0 12px 28px rgba(0,0,0,.12)!important;
+}
+body .cards h3,body .directory-grid h3,body .offer-grid h3,body .popular-grid h3,
+body .resources-grid h3,body .points h3,body .steps h3{color:var(--shams-deep)!important}
+body .cards p,body .directory-grid p,body .offer-grid p,body .popular-grid p,
+body .resources-grid p,body .points p,body .steps p{color:#52696A!important}
+body .cards a,body .directory-grid a,body .offer-grid a,body .popular-grid a,
+body .resources-grid a,body .points a,body .steps a{color:#087E7A!important;font-weight:800!important}
+body .cards a:hover,body .directory-grid a:hover,body .offer-grid a:hover,
+body .popular-grid a:hover,body .resources-grid a:hover{color:#A77A14!important}
+body .sectionhead p{color:var(--shams-silver)!important}
+
+/* Offers and pricing: silver cards plus one deep-teal featured choice */
+body .section.special-offers,body .popular-licenses.section{
+ background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;
+}
+body .special-offers h2,body .popular-licenses h2{color:var(--shams-deep)!important}
+body .ref-offers .ref-section-title{color:var(--shams-silver-light)!important}
+body .ref-offer-grid>*{background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;border-top:4px solid var(--shams-teal)!important}
+body .ref-offer-grid>*:nth-child(2){background:var(--shams-teal-mid)!important;color:var(--shams-silver-light)!important;border-top-color:var(--shams-gold)!important}
+body .ref-offer-grid>*:nth-child(2) h3,body .ref-offer-grid>*:nth-child(2) p{color:var(--shams-silver-light)!important}
+body .offer-tag{color:#A77A14!important}
+body .offer-price{color:var(--shams-deep)!important}
+body .ref-offer-grid>*:nth-child(2) .offer-price{color:var(--shams-gold)!important}
+
+/* Inner pages: breadcrumb + image-led hero + split content and dark side enquiry */
+body .page-hero{padding-block:88px 76px!important;background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7))!important}
+body .page-hero .crumb a{color:var(--shams-gold)!important}
+body .page-content{padding-block:72px!important}
+body .page-grid{display:grid!important;grid-template-columns:minmax(0,1.7fr) minmax(270px,.8fr)!important;gap:36px!important;align-items:start!important}
+body .page-grid>div:first-child{background:transparent!important}
+body .page-grid .sidebox,body .page-grid .offer-panel{
+ background:var(--shams-deep)!important;color:var(--shams-silver-light)!important;
+ border:1px solid rgba(16,167,161,.4)!important;border-top:4px solid var(--shams-gold)!important;
+ border-radius:5px!important;box-shadow:0 16px 36px rgba(0,0,0,.16)!important;padding:28px!important;
+}
+body .page-grid .sidebox h2,body .page-grid .sidebox h3,
+body .page-grid .offer-panel h2,body .page-grid .offer-panel h3{color:var(--shams-gold)!important}
+body .page-grid .sidebox p,body .page-grid .sidebox li,
+body .page-grid .offer-panel p,body .page-grid .offer-panel li{color:var(--shams-silver)!important}
+body .page-grid .detail-list li:before{color:#078D88!important}
+body .cta-band{background:linear-gradient(115deg,var(--shams-teal-mid),var(--shams-deep))!important;color:var(--shams-silver-light)!important;border-top:3px solid var(--shams-gold)!important}
+body .cta-band h2,body .cta-band h3{color:var(--shams-gold)!important}
+body .cta-band p{color:var(--shams-silver)!important}
+
+/* Calculator and forms: strong contrast, no accidental white page background */
+body .plain-form,body .contact .plain-form,body .calculator-form{
+ background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;
+ border:1px solid rgba(16,167,161,.45)!important;border-top:4px solid var(--shams-gold)!important;
+ border-radius:7px!important;box-shadow:0 18px 42px rgba(0,0,0,.18)!important;padding:30px!important;
+}
+body input,body select,body textarea{
+ background:#F2F5F4!important;color:var(--shams-deep)!important;
+ border:1px solid #9FB8B6!important;border-radius:4px!important;
+}
+body input:focus,body select:focus,body textarea:focus{outline:2px solid var(--shams-teal)!important;border-color:var(--shams-teal)!important}
+body input::placeholder,body textarea::placeholder{color:#687F80!important}
+body button[type=submit],body .plain-form button,body .plain-form input[type=submit]{
+ background:var(--shams-gold)!important;color:var(--shams-deep)!important;border:1px solid var(--shams-gold)!important;
+ font-weight:800!important;
+}
+
+/* FAQ accordion, details, lists and table surfaces */
+body .faq-list details,body .faq-list .faq-item,body details{
+ background:var(--shams-silver-light)!important;color:var(--shams-ink)!important;
+ border-bottom:1px solid rgba(0,43,48,.18)!important;
+}
+body .faq-list summary,body details summary{color:var(--shams-deep)!important;font-weight:800!important}
+body .faq-list details p,body details p{color:#52696A!important}
+body .detail-list li{border-bottom:1px solid rgba(0,43,48,.13)!important}
+
+/* Footer: deep teal with silver details and gold separators */
+body footer,body .foot,body .copyright{
+ background:var(--shams-deeper)!important;color:var(--shams-silver)!important;
+ border-top:2px solid var(--shams-gold)!important;
+}
+body footer h2,body footer h3,body footer h4{color:var(--shams-gold)!important}
+body footer a,body footer p,body .copyright a,body .copyright p{color:var(--shams-silver)!important}
+body footer a:hover,body .copyright a:hover{color:var(--shams-gold)!important}
+body .wa-float{border:2px solid var(--shams-gold)!important}
+
+/* Responsive section layouts */
+@media(max-width:900px){
+ body .setup-types{grid-template-columns:1fr!important}
+ body .setup-type{min-height:270px!important}
+ body .page-grid{grid-template-columns:1fr!important}
+ body header nav .navlinks .drop>.dropdown.service-mega{
+  display:grid!important;grid-template-columns:1fr!important;width:100%!important;
+  min-width:0!important;max-width:100%!important;padding:12px!important;gap:10px!important;
+  position:static!important;background:var(--shams-deep)!important;
+ }
+ body header nav .navlinks .drop>.dropdown.service-mega .service-group,
+ body header nav .navlinks .drop>.dropdown.service-mega .service-group h4,
+ body header nav .navlinks .drop>.dropdown.service-mega .service-group>a{
+  width:100%!important;background:var(--shams-teal-mid)!important;
+ }
+ body header nav .navlinks .drop>.dropdown.service-mega .service-group h4{color:var(--shams-gold)!important}
+ body header nav .navlinks .drop>.dropdown.service-mega .service-group>a{color:var(--shams-silver)!important}
+}
+@media(max-width:600px){
+ body .wrap{width:calc(100% - 32px)!important}
+ body .page-hero{padding-block:58px 48px!important}
+ body .page-content{padding-block:44px!important}
+ body .plain-form{padding:22px!important}
+}
