@@ -78,17 +78,22 @@
       event.preventDefault();
       event.stopPropagation();
       const parent = button.parentElement;
-      const wasOpen = parent.classList.contains("open");
-      document.querySelectorAll("header nav .drop.open").forEach(item => {
+      const wasOpen = parent.classList.contains("open") && parent.dataset.menuOpen === "true";
+      document.querySelectorAll("header nav .drop").forEach(item => {
         item.classList.remove("open", "click-closed");
+        item.dataset.menuOpen = "false";
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+        item.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
       });
       if (!wasOpen) {
         parent.classList.add("open");
-        parent.classList.remove("click-closed");
+        parent.dataset.menuOpen = "true";
+        parent.querySelector(":scope > .dropdown")?.style.removeProperty("display");
         button.setAttribute("aria-expanded", "true");
       } else {
         parent.classList.add("click-closed");
+        parent.dataset.menuOpen = "false";
+        parent.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
         button.setAttribute("aria-expanded", "false");
       }
     });
