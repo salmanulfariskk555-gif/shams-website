@@ -4649,3 +4649,19 @@ footer .shams-footer-logo{width:280px;max-width:100%;height:108px}
  .shams-css-services{font-size:7px}
  .shams-css-tagline{font-size:7px;padding:4px 5px}
 }
+
+
+/* FINAL FIX: the cloned mobile wordmark must never appear in desktop navigation. */
+header nav .mobile-menu-brand{display:none!important}
+@media(max-width:900px){
+  header nav .mobile-menu-brand{display:none!important}
+  header nav.mobile-open .mobile-menu-brand{
+    display:flex!important;position:relative!important;left:auto!important;top:auto!important;
+    width:210px!important;max-width:62vw!important;height:84px!important;
+    margin:18px auto 22px!important;overflow:hidden!important;
+  }
+  header nav.mobile-open .mobile-menu-brand .shams-css-logo{width:100%!important;height:100%!important}
+}
+/* Keep the primary logo aligned inside the header and prevent overflow. */
+header .head>.logo-brand{display:flex!important;align-items:center!important;justify-content:flex-start!important;overflow:hidden!important}
+header .head>.logo-brand .shams-css-logo{width:100%!important;height:100%!important}
