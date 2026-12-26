@@ -4507,3 +4507,19 @@ footer .shams-footer-logo img{
   mix-blend-mode:normal!important;
   opacity:1!important;
 }
+
+
+/* FINAL SHAMS LOGO CONTRAST FIX: preserve original navy/teal/gold artwork */
+header .head .logo-brand,
+header .head>.logo-brand{
+  background:radial-gradient(ellipse at center, rgba(255,255,255,.10) 0%, rgba(255,255,255,.045) 48%, rgba(255,255,255,0) 76%)!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+header .head .logo-brand img,
+header .head>.logo-brand img,
+footer .foot .logo-brand img{
+  filter:drop-shadow(0 0 1px rgba(255,255,255,.92)) drop-shadow(0 0 4px rgba(255,255,255,.38)) saturate(1.35) contrast(1.08)!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+}
