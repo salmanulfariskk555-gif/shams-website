@@ -4496,3 +4496,14 @@ header .head .logo-brand img,
 /* SHAMS LOGO VISIBILITY — transparent artwork on dark header */
 header .head .logo-brand,header nav .mobile-menu-brand{background:transparent!important;border:0!important;box-shadow:none!important}
 header .head .logo-brand img,header nav .mobile-menu-brand img{mix-blend-mode:normal!important;filter:brightness(0) invert(1) drop-shadow(0 2px 7px rgba(0,0,0,.28))!important;opacity:1!important;object-fit:contain!important}
+
+
+/* SHAMS BRAND COLOURS — use original blue, teal and gold logo artwork */
+header .head .logo-brand img,
+footer .foot .logo-brand img,
+header nav .mobile-menu-brand img,
+footer .shams-footer-logo img{
+  filter:none!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+}
