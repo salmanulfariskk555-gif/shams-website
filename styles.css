@@ -4040,11 +4040,11 @@ header nav .navlinks .drop>.dropdown.service-mega .service-group>a:focus{
 /* ==========================================================
    SHAMS SITE-WIDE PAGE-BY-PAGE DESIGN SYSTEM
    Reference structure: Decisive Zone; SHAMS 2027 palette only.
-   Deep teal #002B30 | teal #10A7A1 | gold #E8B83E | silver #D8DEDF
+   Deep teal #00252F | teal #10A7A1 | gold #E8B83E | silver #D8DEDF
    ========================================================== */
 :root{
- --shams-deep:#002B30;
- --shams-deeper:#001F24;
+ --shams-deep:#00252F;
+ --shams-deeper:#001D24;
  --shams-teal:#10A7A1;
  --shams-teal-mid:#0A4A4D;
  --shams-gold:#E8B83E;
