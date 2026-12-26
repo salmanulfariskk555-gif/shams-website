@@ -4492,3 +4492,7 @@ header .head .logo-brand img,
 @media(max-width:900px){
   header .head .logo-brand{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;}
 }
+
+/* SHAMS LOGO VISIBILITY — transparent artwork on dark header */
+header .head .logo-brand,header nav .mobile-menu-brand{background:transparent!important;border:0!important;box-shadow:none!important}
+header .head .logo-brand img,header nav .mobile-menu-brand img{mix-blend-mode:normal!important;filter:brightness(0) invert(1) drop-shadow(0 2px 7px rgba(0,0,0,.28))!important;opacity:1!important;object-fit:contain!important}
