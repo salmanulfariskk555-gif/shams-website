@@ -4561,3 +4561,35 @@ header .head .logo-brand img,header .head>.logo-brand img,header nav .mobile-men
  header .head .logo-brand{width:300px!important;max-width:300px!important;flex:0 0 300px!important;height:114px!important;max-height:114px!important}
  header .head .logo-brand img{width:100%!important;height:100%!important;max-height:114px!important;object-fit:contain!important;object-position:left center!important}
 }
+
+
+/* SHAMS brand logo: crisp, native logo colours; no synthetic tint or glow */
+header .head .logo-brand,
+header .head>.logo-brand,
+header nav .mobile-menu-brand{
+  background:transparent!important;
+  background-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+header .head .logo-brand img,
+header .head>.logo-brand img,
+header nav .mobile-menu-brand img,
+footer .foot .logo-brand img,
+footer .shams-footer-logo img{
+  filter:none!important;
+  -webkit-filter:none!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+  image-rendering:auto!important;
+  object-fit:contain!important;
+}
+@media(min-width:901px){
+ header .head .logo-brand{width:270px!important;max-width:270px!important;flex:0 0 270px!important;height:100px!important;max-height:100px!important}
+ header .head .logo-brand img{width:100%!important;height:100%!important;max-height:100px!important;object-fit:contain!important;object-position:left center!important}
+}
+@media(max-width:900px){
+ header .head .logo-brand{width:min(220px,52vw)!important;height:72px!important}
+ header .head .logo-brand img{width:100%!important;height:100%!important;object-fit:contain!important}
+}
