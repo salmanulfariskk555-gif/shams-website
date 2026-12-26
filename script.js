@@ -256,19 +256,3 @@ document.addEventListener("DOMContentLoaded", function () {
     logo.style.imageRendering = "auto";
   });
 });
-
-
-/* SHAMS typographic logo: editable HTML/CSS lettering, sized to the original header mark. */
-document.addEventListener("DOMContentLoaded", function () {
-  function makeShamsWordmark() {
-    return '<span class="shams-css-logo" role="img" aria-label="SHAMS Business Services. Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business and Visa Services.">' +
-      '<span class="shams-css-main"><span class="shams-css-symbol">S</span><span class="shams-css-name"><span class="shams-css-title">SHAMS</span><span class="shams-css-subtitle">BUSINESS SERVICES</span></span></span>' +
-      '<span class="shams-css-rule"></span>' +
-      '<span class="shams-css-services">BUSINESS SETUP <i>•</i> GOLDEN VISA <i>•</i> VISA SERVICES</span>' +
-      '<span class="shams-css-tagline">Your Trusted Partner in <b>Business &amp; Visa Services.</b></span>' +
-      '</span>';
-  }
-  document.querySelectorAll("header .logo-brand, header .mobile-menu-brand, footer .shams-footer-logo").forEach(function (brand) {
-    brand.innerHTML = makeShamsWordmark();
-  });
-});
