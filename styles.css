@@ -4138,7 +4138,7 @@ body .hero,body .page-hero{
  background-color:var(--shams-deep)!important;color:var(--shams-silver-light)!important;
 }
 body .hero .shade,body .page-hero:before{
- background:linear-gradient(90deg,rgba(0,31,36,.94) 0%,rgba(0,43,48,.78) 54%,rgba(0,43,48,.34) 100%)!important;
+ background:linear-gradient(90deg,rgba(0,31,36,.62) 0%,rgba(0,43,48,.42) 54%,rgba(0,43,48,.34) 100%)!important;
 }
 body .hero h1,body .page-hero h1,body .hero h2{color:#F0F4F3!important}
 body .hero h1 em,body .page-hero h1 em,body .hero h2 em{color:var(--shams-gold)!important}
@@ -4224,7 +4224,7 @@ body .offer-price{color:var(--shams-deep)!important}
 body .ref-offer-grid>*:nth-child(2) .offer-price{color:var(--shams-gold)!important}
 
 /* Inner pages: breadcrumb + image-led hero + split content and dark side enquiry */
-body .page-hero{padding-block:88px 76px!important;background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7))!important}
+body .page-hero{padding-block:88px 76px!important;background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.38))!important}
 body .page-hero .crumb a{color:var(--shams-gold)!important}
 body .page-content{padding-block:72px!important}
 body .page-grid{display:grid!important;grid-template-columns:minmax(0,1.7fr) minmax(270px,.8fr)!important;gap:36px!important;align-items:start!important}
@@ -4353,14 +4353,14 @@ html body{background-color:#00252F!important}
 
 /* PAGE-SPECIFIC IMAGE BACKDROPS — SHAMS 2027 palette overlay */
 html body.page-about .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.93),rgba(0,43,48,.67)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.93),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-business-setup .page-hero,
 html body.page-mainland-setup .page-hero,
 html body.page-freezone-setup .page-hero,
 html body.page-offshore-setup .page-hero,
 html body.page-management-consultancy-license .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-family-visa .page-hero,
 html body.page-dependent-visa .page-hero,
@@ -4371,7 +4371,7 @@ html body.page-freelance-visa .page-hero,
 html body.page-remote-work-visa .page-hero,
 html body.page-visa-services .page-hero,
 html body.page-uk-citizenship-program .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.66)),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.34)),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-license-renewal .page-hero,
 html body.page-license-modification .page-hero,
@@ -4379,36 +4379,36 @@ html body.page-license-cancellation .page-hero,
 html body.page-license-freezing .page-hero,
 html body.page-license-services .page-hero,
 html body.page-uae-license .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-corporate-tax .page-hero,
 html body.page-bank-account-opening .page-hero,
 html body.page-customs-registration .page-hero,
 html body.page-product-registration .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-document-clearing .page-hero,
 html body.page-pro-services .page-hero,
 html body.page-vip-medical-eid .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-office-spaces .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-contact .page-hero,
 html body.page-service-enquiry .page-hero,
 html body.page-refer-earn .page-hero,
 html body.page-careers .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.38)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-news .page-hero,
 html body.page-resources .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.36)),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body.page-privacy .page-hero,
 html body.page-terms .page-hero,
 html body.page-all-services .page-hero{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62),rgba(0,43,48,.38)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
 }
 html body .page-hero{
  background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;
@@ -4419,6 +4419,6 @@ html body .page-hero{
 /* HOMEPAGE HERO IMAGE — explicit rule (homepage uses .hero, not .page-hero) */
 html body > .hero,
 html body .hero#home{
- background-image:linear-gradient(90deg,rgba(0,31,36,.94) 0%,rgba(0,43,48,.78) 48%,rgba(0,43,48,.48) 100%),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+ background-image:linear-gradient(90deg,rgba(0,31,36,.62) 0%,rgba(0,43,48,.42) 48%,rgba(0,43,48,.25) 100%),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
  background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;
 }
