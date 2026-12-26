@@ -245,3 +245,13 @@ document.addEventListener("DOMContentLoaded", function () {
     logo.style.objectFit = "contain";
   });
 });
+
+
+/* SHAMS brand-colour contrast on the dark header: preserve the original navy/teal/gold artwork and add only a soft light halo for legibility. */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".logo-brand img, .mobile-menu-brand img").forEach(function (logo) {
+    logo.style.filter = "saturate(1.55) contrast(1.12) drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 0 4px rgba(255,255,255,.32))";
+    logo.style.mixBlendMode = "normal";
+    logo.style.opacity = "1";
+  });
+});
