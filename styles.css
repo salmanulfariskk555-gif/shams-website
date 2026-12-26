@@ -4523,3 +4523,28 @@ footer .foot .logo-brand img{
   mix-blend-mode:normal!important;
   opacity:1!important;
 }
+
+
+/* SHAMS LOGO FINAL: crisp original artwork, no glow, no tint, no blending. */
+header .head .logo-brand,
+header .head>.logo-brand{
+  background:transparent!important;
+  background-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+header .head .logo-brand img,
+header .head>.logo-brand img,
+header nav .mobile-menu-brand img,
+footer .foot .logo-brand img{
+  filter:none!important;
+  -webkit-filter:none!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+  image-rendering:auto!important;
+}
+@media(min-width:901px){
+  header .head .logo-brand{width:310px!important;max-width:310px!important;flex:0 0 310px!important;height:112px!important;max-height:112px!important;}
+  header .head .logo-brand img{width:100%!important;height:100%!important;max-height:112px!important;object-fit:contain!important;object-position:left center!important;}
+}
