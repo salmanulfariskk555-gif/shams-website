@@ -4465,3 +4465,30 @@ html body header nav .navlinks .drop.click-closed>.dropdown{
  html body header nav.mobile-open .navlinks .drop.open>.dropdown{display:block!important}
  html body header nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{display:grid!important}
 }
+
+
+/* SHAMS HEADER LOGO — transparent, integrated wordmark treatment */
+header .head .logo-brand,
+.head .logo-brand{
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  overflow:visible!important;
+}
+header .head .logo-brand img,
+.head .logo-brand img{
+  background:transparent!important;
+  mix-blend-mode:multiply;
+  filter:drop-shadow(0 2px 7px rgba(0,0,0,.18)) saturate(1.12) contrast(1.04)!important;
+  object-fit:contain!important;
+}
+@media(min-width:901px){
+  header .head .logo-brand{width:300px!important;max-width:300px!important;flex:0 0 300px!important;height:88px!important;max-height:88px!important;}
+  header .head .logo-brand img{width:100%!important;height:100%!important;max-height:88px!important;object-position:left center!important;}
+}
+@media(max-width:900px){
+  header .head .logo-brand{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;}
+}
