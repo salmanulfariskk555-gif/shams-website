@@ -34,7 +34,7 @@
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "shams-logo-final.webp?v=shams-full-logo-final-v7";
+        mobileLogoImage.src = "SHAMS-original-logo-transparent-HD.png?v=shams-full-logo-final-v7";
         mobileLogoImage.style.setProperty("background", "transparent", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
@@ -182,7 +182,7 @@
         <div class="shams-footer-inner">
           <div class="shams-footer-brand">
             <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
-              <img src="shams-logo-final.webp?v=shams-full-logo-final-v7" alt="SHAMS Business Services" width="600" height="200">
+              <img src="SHAMS-original-logo-transparent-HD.png?v=shams-full-logo-final-v7" alt="SHAMS Business Services" width="600" height="200">
             </a>
             <div class="shams-socials">
               <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
@@ -238,7 +238,7 @@
 /* Use the complete SHAMS brand logo, including service descriptors and tagline. */
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".logo-brand img").forEach(function (logo) {
-    logo.src = "shams-logo-final.webp?v=full-brand-20261226";
+    logo.src = "SHAMS-original-logo-transparent-HD.png?v=full-brand-20261226";
     logo.alt = "SHAMS Business Services — Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business & Visa Services.";
     logo.style.filter = "none";
     logo.style.mixBlendMode = "normal";
