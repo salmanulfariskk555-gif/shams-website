@@ -4,7 +4,7 @@
   ["icon", "shortcut icon", "apple-touch-icon"].forEach(rel => {
     const link = document.createElement("link");
     link.rel = rel;
-    link.href = "shams-logo-final.webp?v=shams-favicon-20261223b";
+    link.href = "shams-logo.png?v=shams-favicon-20261223b";
     document.head.appendChild(link);
   });
 
@@ -34,7 +34,7 @@
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "shams-logo-final.webp?v=20261223-mobile-logo-fit";
+        mobileLogoImage.src = "shams-logo.png?v=20261223-mobile-logo-fit";
         mobileLogoImage.style.setProperty("background", "#fff", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
@@ -182,7 +182,7 @@
         <div class="shams-footer-inner">
           <div class="shams-footer-brand">
             <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
-              <img src="shams-logo-final.webp?v=footer-reference-20261223" alt="SHAMS Business Services" width="600" height="200">
+              <img src="shams-logo.png?v=footer-reference-20261223" alt="SHAMS Business Services" width="600" height="200">
             </a>
             <div class="shams-socials">
               <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
