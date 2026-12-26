@@ -234,3 +234,14 @@
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+/* Use the complete SHAMS brand logo, including service descriptors and tagline. */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".logo-brand img").forEach(function (logo) {
+    logo.src = "shams-logo-final.webp?v=full-brand-20261226";
+    logo.alt = "SHAMS Business Services — Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business & Visa Services.";
+    logo.style.filter = "none";
+    logo.style.mixBlendMode = "normal";
+    logo.style.objectFit = "contain";
+  });
+});
