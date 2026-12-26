@@ -4430,3 +4430,9 @@ html body .page-hero:before{display:none!important;content:none!important}
 html body .hero .shade{background:linear-gradient(90deg,rgba(0,31,36,.48) 0%,rgba(0,43,48,.24) 58%,rgba(0,43,48,.10) 100%)!important}
 html body .page-hero{background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important}
 html body .hero#home{background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important}
+
+/* Dropdown click-to-toggle: allow the Services/Resources menus to close on repeat click */
+html body header nav .navlinks .drop.click-closed:hover>.dropdown,
+html body header nav .navlinks .drop.click-closed:focus-within>.dropdown{display:none!important}
+html body header nav .navlinks .drop.open>.dropdown{display:grid}
+html body header nav .navlinks .drop.open>.dropdown:not(.service-mega){display:block}
