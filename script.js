@@ -73,13 +73,34 @@
   });
 
   document.querySelectorAll("header nav .drop > button").forEach(button => {
+    button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", event => {
-      if (window.innerWidth <= 900) {
-        event.preventDefault();
-        const parent = button.parentElement;
-        parent.classList.toggle("open");
+      event.preventDefault();
+      event.stopPropagation();
+      const parent = button.parentElement;
+      const wasOpen = parent.classList.contains("open");
+      document.querySelectorAll("header nav .drop.open").forEach(item => {
+        item.classList.remove("open", "click-closed");
+        item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+      });
+      if (!wasOpen) {
+        parent.classList.add("open");
+        parent.classList.remove("click-closed");
+        button.setAttribute("aria-expanded", "true");
+      } else {
+        parent.classList.add("click-closed");
+        button.setAttribute("aria-expanded", "false");
       }
     });
+  });
+
+  document.addEventListener("click", event => {
+    if (event.target instanceof Element && !event.target.closest("header nav .drop")) {
+      document.querySelectorAll("header nav .drop.open").forEach(item => {
+        item.classList.remove("open", "click-closed");
+        item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+      });
+    }
   });
 
   document.querySelectorAll(".service-mega").forEach(root => {
