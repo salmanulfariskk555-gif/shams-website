@@ -35,7 +35,7 @@
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
         mobileLogoImage.src = "shams-logo-final.webp?v=shams-full-logo-final-v7";
-        mobileLogoImage.style.setProperty("background", "#fff", "important");
+        mobileLogoImage.style.setProperty("background", "transparent", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
       mobileLogo.style.setProperty("background", "transparent", "important");
