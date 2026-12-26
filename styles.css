@@ -4349,3 +4349,68 @@ html body{background-color:#00252F!important}
   color:#D8DEDF!important;
  }
 }
+
+
+/* PAGE-SPECIFIC IMAGE BACKDROPS — SHAMS 2027 palette overlay */
+html body.page-about .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.93),rgba(0,43,48,.67)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-business-setup .page-hero,
+html body.page-mainland-setup .page-hero,
+html body.page-freezone-setup .page-hero,
+html body.page-offshore-setup .page-hero,
+html body.page-management-consultancy-license .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-family-visa .page-hero,
+html body.page-dependent-visa .page-hero,
+html body.page-partner-visa .page-hero,
+html body.page-residence-visa .page-hero,
+html body.page-golden-visa .page-hero,
+html body.page-freelance-visa .page-hero,
+html body.page-remote-work-visa .page-hero,
+html body.page-visa-services .page-hero,
+html body.page-uk-citizenship-program .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.66)),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-license-renewal .page-hero,
+html body.page-license-modification .page-hero,
+html body.page-license-cancellation .page-hero,
+html body.page-license-freezing .page-hero,
+html body.page-license-services .page-hero,
+html body.page-uae-license .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-corporate-tax .page-hero,
+html body.page-bank-account-opening .page-hero,
+html body.page-customs-registration .page-hero,
+html body.page-product-registration .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-document-clearing .page-hero,
+html body.page-pro-services .page-hero,
+html body.page-vip-medical-eid .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-office-spaces .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-contact .page-hero,
+html body.page-service-enquiry .page-hero,
+html body.page-refer-earn .page-hero,
+html body.page-careers .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-news .page-hero,
+html body.page-resources .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.68)),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body.page-privacy .page-hero,
+html body.page-terms .page-hero,
+html body.page-all-services .page-hero{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94),rgba(0,43,48,.7)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+}
+html body .page-hero{
+ background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;
+ min-height:320px!important;display:flex!important;align-items:center!important;
+}
