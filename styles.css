@@ -4303,3 +4303,49 @@ body .wa-float{border:2px solid var(--shams-gold)!important}
  body .page-content{padding-block:44px!important}
  body .plain-form{padding:22px!important}
 }
+
+
+/* FINAL CASCADE FIX — remove legacy white dropdown panels on every page */
+html body[class] header nav .navlinks .drop>.dropdown.service-mega,
+html body[class] header nav .navlinks .drop:hover>.dropdown.service-mega,
+html body[class] header nav .navlinks .drop:focus-within>.dropdown.service-mega,
+html body header nav .navlinks .drop>.dropdown.service-mega{
+ background:#00252F!important;background-color:#00252F!important;
+ border:1px solid rgba(16,167,161,.5)!important;
+ border-top:3px solid #E8B83E!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group,
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group h4,
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group>a,
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group>a:hover{
+ background:#07383D!important;background-color:#07383D!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group h4{
+ color:#E8B83E!important;border-bottom:2px solid #E8B83E!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group>a{
+ color:#D8DEDF!important;border-bottom:1px solid rgba(216,222,223,.18)!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown.service-mega .service-group>a:hover{
+ color:#E8B83E!important;background:#0A4A4D!important;background-color:#0A4A4D!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown:not(.service-mega),
+html body[class] header nav .navlinks .drop>.dropdown:not(.service-mega)>a{
+ background:#00252F!important;background-color:#00252F!important;color:#D8DEDF!important;
+}
+html body[class] header nav .navlinks .drop>.dropdown:not(.service-mega)>a:hover{
+ background:#0A4A4D!important;background-color:#0A4A4D!important;color:#E8B83E!important;
+}
+/* Bring the whole site to the exact dark-teal base from the SHAMS 2027 artwork */
+html body{background-color:#00252F!important}
+@media(max-width:900px){
+ html body[class] header nav.mobile-open .navlinks .drop>.dropdown.service-mega,
+ html body[class] header nav.mobile-open .navlinks .drop>.dropdown.service-mega .service-group,
+ html body[class] header nav.mobile-open .navlinks .drop>.dropdown.service-mega .service-group h4,
+ html body[class] header nav.mobile-open .navlinks .drop>.dropdown.service-mega .service-group>a{
+  background:#00252F!important;background-color:#00252F!important;
+ }
+ html body[class] header nav.mobile-open .navlinks .drop>.dropdown.service-mega .service-group>a{
+  color:#D8DEDF!important;
+ }
+}
