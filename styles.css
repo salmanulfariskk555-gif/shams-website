@@ -4436,3 +4436,32 @@ html body header nav .navlinks .drop.click-closed:hover>.dropdown,
 html body header nav .navlinks .drop.click-closed:focus-within>.dropdown{display:none!important}
 html body header nav .navlinks .drop.open>.dropdown{display:grid}
 html body header nav .navlinks .drop.open>.dropdown:not(.service-mega){display:block}
+
+/* NAVIGATION FINAL STATE CONTROL — dropdowns open only when JS sets .open */
+html body header nav .navlinks .drop>.dropdown,
+html body header nav .navlinks .drop:hover>.dropdown,
+html body header nav .navlinks .drop:focus-within>.dropdown{
+ display:none!important;
+ visibility:hidden!important;
+ opacity:0!important;
+ pointer-events:none!important;
+}
+html body header nav .navlinks .drop.open>.dropdown{
+ display:block!important;
+ visibility:visible!important;
+ opacity:1!important;
+ pointer-events:auto!important;
+}
+html body header nav .navlinks .drop.open>.dropdown.service-mega{
+ display:grid!important;
+}
+html body header nav .navlinks .drop.click-closed>.dropdown{
+ display:none!important;
+ visibility:hidden!important;
+ opacity:0!important;
+ pointer-events:none!important;
+}
+@media(max-width:900px){
+ html body header nav.mobile-open .navlinks .drop.open>.dropdown{display:block!important}
+ html body header nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{display:grid!important}
+}
