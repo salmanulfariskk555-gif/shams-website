@@ -4414,3 +4414,11 @@ html body .page-hero{
  background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;
  min-height:320px!important;display:flex!important;align-items:center!important;
 }
+
+
+/* HOMEPAGE HERO IMAGE — explicit rule (homepage uses .hero, not .page-hero) */
+html body > .hero,
+html body .hero#home{
+ background-image:linear-gradient(90deg,rgba(0,31,36,.94) 0%,rgba(0,43,48,.78) 48%,rgba(0,43,48,.48) 100%),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90')!important;
+ background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;
+}
