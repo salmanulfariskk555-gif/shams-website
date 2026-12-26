@@ -38,9 +38,10 @@
         mobileLogoImage.style.setProperty("background", "#fff", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
-      mobileLogo.style.setProperty("background", "#fff", "important");
+      mobileLogo.style.setProperty("background", "transparent", "important");
       mobileLogo.style.setProperty("background-image", "none", "important");
-      mobileLogo.style.setProperty("border", "1px solid rgba(215,180,90,.6)", "important");
+      mobileLogo.style.setProperty("border", "0", "important");
+      mobileLogo.style.setProperty("box-shadow", "none", "important");
       mobileLogo.prepend(document.createTextNode(""));
       nav.prepend(mobileLogo);
     }
