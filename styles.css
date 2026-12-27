@@ -6087,3 +6087,43 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .call,
   body > header > .head > .refer-cta { font-size: 10px !important; }
 }
+
+
+/* FINAL: the duplicated mobile-menu logo must never occupy desktop navigation space. */
+@media (min-width: 901px) {
+  body > nav > .mobile-menu-brand,
+  body > nav > .mobile-menu-close { display: none !important; }
+  body > nav {
+    height: 68px !important;
+    min-height: 68px !important;
+    overflow: visible !important;
+    background: #07194E !important;
+  }
+  body > nav > .navlinks {
+    height: 68px !important;
+    min-height: 68px !important;
+    margin: 0 !important;
+    padding: 0 18px !important;
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
+    background: #07194E !important;
+  }
+  body > nav > .navlinks > a,
+  body > nav > .navlinks .drop > button {
+    height: 68px !important;
+    min-height: 68px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 16px !important;
+    white-space: nowrap !important;
+    color: #fff !important;
+  }
+}
+@media (max-width: 900px) {
+  body > nav > .mobile-menu-brand,
+  body > nav > .mobile-menu-close { display: none !important; }
+  body > nav.mobile-open > .mobile-menu-brand { display: flex !important; }
+  body > nav.mobile-open > .mobile-menu-close { display: flex !important; }
+}
