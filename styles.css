@@ -6557,3 +6557,30 @@ body > nav > .mobile-menu-brand img {
     border-radius: 10px !important;
   }
 }
+
+
+/* SHAMS logo: remove the light plate; preserve the original transparent artwork */
+body > header > .head > .logo-brand,
+body > nav > .mobile-menu-brand {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+body > header > .head > .logo-brand img,
+body > nav > .mobile-menu-brand img {
+  background: transparent !important;
+  filter: drop-shadow(0 0 2px rgba(42, 197, 190, .42))
+          drop-shadow(0 1px 2px rgba(255, 204, 75, .22)) !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  object-fit: contain !important;
+}
+@media (min-width: 1351px) {
+  body > header > .head > .logo-brand { height: 128px !important; }
+}
+@media (max-width: 900px) {
+  body > header > .head > .logo-brand { height: 82px !important; }
+}
