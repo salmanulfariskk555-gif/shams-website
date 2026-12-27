@@ -4790,3 +4790,44 @@ header nav .mobile-menu-brand{display:none!important}
  header .head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important}
  header nav{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:100%!important;margin:0!important}
 }
+
+
+/* Reference-scale desktop header: full-size logo, labelled contact blocks and compact nav */
+@media(min-width:901px){
+ body>.topbar{top:0!important;height:154px!important;z-index:40!important}
+ body>.topbar .topflex{
+  width:85%!important;max-width:1540px!important;height:154px!important;
+  padding:0 0 0 410px!important;gap:30px!important;justify-content:flex-start!important;
+  align-items:center!important;font-size:14px!important;
+ }
+ body>.topbar .topflex .contact-item{
+  display:flex!important;align-items:flex-start!important;gap:10px!important;
+  white-space:nowrap!important;line-height:1.2!important;font-size:14px!important;
+ }
+ body>.topbar .topflex .contact-item>b{font-size:20px!important;color:#fff!important}
+ body>.topbar .topflex .contact-item>span{display:flex!important;flex-direction:column!important;gap:4px!important}
+ body>.topbar .topflex .contact-item a{font-size:14px!important;color:#fff!important}
+ body>.topbar .topflex .contact-item small{display:block!important;font-size:13px!important;color:#fff!important;font-weight:500!important}
+ header{top:0!important;height:248px!important;margin:0!important}
+ header .head{
+  top:24px!important;width:85%!important;max-width:1540px!important;height:112px!important;
+  gap:18px!important;justify-content:space-between!important;
+ }
+ header .head>.logo-brand{
+  flex:0 0 330px!important;width:330px!important;max-width:330px!important;height:112px!important;
+ }
+ header .head>.logo-brand img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:left center!important}
+ header .head>.call{
+  flex:0 0 330px!important;width:330px!important;min-width:330px!important;
+  height:50px!important;padding:0 22px!important;border-radius:8px!important;
+  background:#ffdf3d!important;color:#07172e!important;font-size:15px!important;
+ }
+ header .head>.refer-cta{display:none!important}
+ header nav{top:170px!important;height:78px!important;width:88%!important;max-width:1600px!important}
+ header nav .navlinks{height:78px!important}
+ header nav .navlinks .navcta{margin-left:auto!important;margin-right:28px!important}
+}
+@media(max-width:900px){
+ body>.topbar .topflex .contact-item{display:inline-flex!important;align-items:center!important;gap:5px!important}
+ body>.topbar .topflex .contact-item small{display:none!important}
+}
