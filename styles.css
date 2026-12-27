@@ -6805,3 +6805,17 @@ main > .setup-types#company-setup > .setup-type > .setup-copy {
   body > header > .head > .logo-brand img { background:transparent!important;filter:none!important;mix-blend-mode:normal!important; }
   body > header .topbar,body > header .topbar .contact-item,body > header .topbar .contact-item a,body > header .topbar .contact-item small,body > header .topbar .contact-item b { color:#092B48!important; }
 }
+
+/* FINAL FIX: contrast behind the original navy SHAMS logo */
+@media (min-width:901px){
+ body > header, body > header > .wrap.head, body > header .head {
+   background:#D7EAE5!important;
+   background-image:linear-gradient(110deg,#E1EFEB 0%,#C8E2DC 100%)!important;
+ }
+ body > header > .wrap.head {border:0!important;box-shadow:none!important;}
+ body > header > .head > .logo-brand {background:transparent!important;}
+ body > header > .head > .topbar .contact-item,
+ body > header > .head > .topbar .contact-item a,
+ body > header > .head > .topbar .contact-item small,
+ body > header > .head > .topbar .contact-item b {color:#082B49!important;}
+}
