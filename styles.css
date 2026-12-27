@@ -4926,3 +4926,17 @@ header nav .mobile-menu-brand{display:none!important}
  header .head>.logo-brand{flex-basis:260px!important;width:260px!important}
  header .head>.call,header .head>.refer-cta{flex-basis:175px!important;width:175px!important;min-width:175px!important}
 }
+
+
+/* Separate contact row from action buttons: no vertical overlap */
+@media(min-width:901px){
+ header .head>.call,
+ header .head>.refer-cta{
+  transform:translateY(28px)!important;
+  position:relative!important;
+  z-index:42!important;
+ }
+ body>.topbar{z-index:41!important}
+ body>.topbar .topflex{z-index:41!important}
+ .hero .herotext{padding-top:28px!important}
+}
