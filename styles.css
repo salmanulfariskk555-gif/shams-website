@@ -4691,3 +4691,36 @@ header nav .mobile-menu-brand{display:none!important}
  header .head>.logo-brand{width:min(220px,52vw)!important;height:84px!important;flex:0 1 min(220px,52vw)!important}
  header nav.mobile-open .mobile-menu-brand{display:block!important;width:210px!important;height:84px!important;margin:18px auto!important}
 }
+
+
+/* SHAMS homepage header layout — reference structure, SHAMS brand palette */
+@media(min-width:901px){
+ body>.topbar{position:absolute!important;z-index:31!important;top:25px!important;left:50%!important;transform:translateX(-50%)!important;width:min(1160px,calc(100% - 42px))!important;background:transparent!important;color:#fff!important}
+ body>.topbar .topflex{height:88px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:24px!important;padding-left:320px!important;padding-right:420px!important;white-space:nowrap!important;font-size:12px!important}
+ body>.topbar .topflex span{color:#fff!important;font-weight:700!important;text-shadow:0 1px 5px #0008!important}
+ body>.topbar .topflex a{color:#fff!important}
+ body>.topbar .topflex>a:last-child{display:none!important}
+ header{top:132px!important}
+ header .head{top:-104px!important;height:100px!important;width:min(1160px,calc(100% - 42px))!important;display:flex!important;align-items:center!important;justify-content:space-between!important}
+ header .head>.logo-brand{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:300px!important;max-width:300px!important;height:112px!important;flex:0 0 300px!important;background:none!important;overflow:hidden!important}
+ header .head>.logo-brand img{display:block!important;width:100%!important;height:100%!important;max-height:112px!important;object-fit:contain!important;object-position:left center!important}
+ header .head>.call,header .head>.refer-cta{position:relative!important;top:auto!important;right:auto!important;left:auto!important;min-width:205px!important;margin:0 0 0 14px!important;padding:15px 22px!important;border-radius:11px!important;text-align:center!important;font-size:13px!important;font-weight:800!important;background:#10A7A1!important;color:#fff!important;box-shadow:none!important}
+ header nav{width:min(1480px,calc(100% - 80px))!important;margin:0 auto!important;background:#061747!important;box-shadow:0 5px 25px #0003!important}
+ header nav .navlinks{height:68px!important;align-items:stretch!important}
+ header nav .navlinks>a,header nav .navlinks>.drop>button{color:#fff!important;font-size:13px!important;font-weight:800!important;letter-spacing:.35px!important;text-transform:uppercase!important;padding:0 19px!important}
+ header nav .navlinks>a:hover,header nav .navlinks>.drop>button:hover{color:#E8B83E!important}
+ header nav .navlinks .navcta{display:flex!important;margin:auto 14px auto auto!important;background:#10A7A1!important;color:#fff!important;border-radius:5px!important;padding:14px 22px!important}
+}
+@media(max-width:900px){
+ body>.topbar{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:100%!important;background:#00242D!important}
+ body>.topbar .topflex{height:34px!important;justify-content:center!important;gap:12px!important;padding:0 10px!important;font-size:9px!important}
+ header{position:relative!important;top:auto!important;left:auto!important;width:100%!important;background:#00242D!important}
+ header .head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important;display:flex!important;align-items:center!important}
+ header .head>.logo-brand{width:min(220px,52vw)!important;height:76px!important;flex:0 1 min(220px,52vw)!important}
+ header .head>.logo-brand img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
+ header .head>.call,header .head>.refer-cta{display:none!important}
+ header nav{display:none!important;width:100%!important;margin:0!important;background:#061747!important}
+ header nav.mobile-open{display:block!important}
+ header nav .navlinks{height:auto!important;width:100%!important;padding:8px 16px 18px!important;display:flex!important;flex-direction:column!important}
+ header nav .navlinks>a,header nav .navlinks>.drop>button{min-height:48px!important;color:#fff!important}
+}
