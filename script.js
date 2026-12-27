@@ -12,43 +12,8 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
-  // Shared SHAMS footer: one consistent layout on every page.
-  const canonicalFooter = `<footer class="shams-site-footer">
-    <div class="shams-footer-main">
-      <div class="wrap shams-footer-grid">
-        <section class="shams-footer-brand">
-          <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
-            <img src="SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9" alt="SHAMS Business Services">
-          </a>
-          <p>Your trusted partner in business setup, visa services and document clearance in Dubai.</p>
-          <div class="shams-footer-social">
-            <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
-          </div>
-        </section>
-        <section class="shams-footer-useful">
-          <h3>Useful Links</h3>
-          <div class="shams-footer-link-columns">
-            <div><a href="about.html">About Us</a><a href="business-setup.html">Business Setup</a><a href="freezone-setup.html">Free Zone</a><a href="mainland-setup.html">Mainland</a></div>
-            <div><a href="all-services.html">Services</a><a href="resources.html">Resources &amp; Blogs</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a></div>
-          </div>
-        </section>
-        <section class="shams-footer-contact">
-          <div class="shams-contact-card">
-            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">⌖</span><div><h3>Visit Us</h3><p>Dubai, United Arab Emirates</p></div></div>
-            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">☎</span><div><h3>Call Us</h3><a href="tel:+971588853354">+971 58 885 3354</a></div></div>
-            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">✉</span><div><h3>Mail Us</h3><a href="mailto:info@shamsbiz.com">info@shamsbiz.com</a></div></div>
-          </div>
-        </section>
-      </div>
-    </div>
-    <div class="shams-footer-bottom"><div class="wrap shams-footer-bottom-inner">
-      <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
-      <div class="shams-footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact</a></div>
-      <a class="shams-footer-top" href="#top" aria-label="Back to top">Back to top ↑</a>
-    </div></div>
-  </footer>`;
-  const existingFooter = document.querySelector("footer");
-  if (existingFooter) existingFooter.outerHTML = canonicalFooter;
+  // Footer markup is maintained in each page's HTML. Do not overwrite it here.
+
   // SHAMS official logo favicon (use the supplied WebP logo asset).
   ["icon", "shortcut icon", "apple-touch-icon"].forEach(rel => {
     const link = document.createElement("link");
@@ -257,61 +222,7 @@
     });
   });
 
-  // Consistent, reference-inspired SHAMS footer across every page.
-  const siteFooter = document.querySelector("footer");
-  if (siteFooter) {
-    siteFooter.innerHTML = `
-      <div class="shams-footer-main">
-        <div class="shams-footer-inner">
-          <div class="shams-footer-brand">
-            <a class="shams-footer-logo" href="index.html" aria-label="SHAMS Business Services">
-              <img src="SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9" alt="SHAMS Business Services" width="600" height="200">
-            </a>
-            <div class="shams-socials">
-              <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
-            </div>
-            <h3>Useful Links</h3>
-            <div class="shams-useful-links">
-              <a href="about.html">About Us</a>
-              <a href="careers.html">Careers</a>
-              <a href="business-setup.html">Business Setup</a>
-              <a href="resources.html">Resources</a>
-              <a href="mainland-setup.html">Mainland</a>
-              <a href="contact.html">Contact Us</a>
-              <a href="freezone-setup.html">Free Zone</a>
-              <a href="news.html">News &amp; Updates</a>
-            </div>
-          </div>
-          <div class="shams-contact-card">
-            <section class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">⌖</span>
-              <h3>Visit Us</h3>
-              <p>Dubai, United Arab Emirates</p>
-            </section>
-            <section class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">☎</span>
-              <h3>Call Us</h3>
-              <a href="tel:+971588853354">+971 58 885 3354</a>
-            </section>
-            <section class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">✉</span>
-              <h3>Mail Us</h3>
-              <a href="mailto:info@shamsbiz.com">info@shamsbiz.com</a>
-            </section>
-          </div>
-        </div>
-      </div>
-      <div class="shams-footer-bottom">
-        <div class="shams-footer-bottom-inner">
-          <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
-          <div class="shams-footer-legal">
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="terms.html">Terms &amp; Conditions</a>
-            <a href="contact.html">Contact Us</a>
-          </div>
-        </div>
-      </div>`;
-  }
+  // Keep the HTML footer intact so the shared footer CSS and social links remain active.
 
   document.querySelectorAll(".year").forEach(node => node.textContent = new Date().getFullYear());
   const year = document.getElementById("year");
