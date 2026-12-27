@@ -256,3 +256,28 @@ document.addEventListener("DOMContentLoaded", function () {
     logo.style.imageRendering = "auto";
   });
 });
+
+
+/* Keep the header in its original layout on page load; pin only the menu after scrolling. */
+(function(){
+ function setupScrollNavigation(){
+  var nav=document.querySelector("header nav");
+  if(!nav || nav.dataset.scrollPinReady==="1") return;
+  nav.dataset.scrollPinReady="1";
+  var threshold=nav.getBoundingClientRect().top+window.pageYOffset;
+  var update=function(){
+   var shouldPin=window.pageYOffset>threshold;
+   nav.classList.toggle("nav-scroll-fixed",shouldPin);
+  };
+  window.addEventListener("scroll",update,{passive:true});
+  window.addEventListener("resize",function(){
+   if(!nav.classList.contains("nav-scroll-fixed")){
+    threshold=nav.getBoundingClientRect().top+window.pageYOffset;
+   }
+   update();
+  });
+  update();
+ }
+ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",setupScrollNavigation);
+ else setupScrollNavigation();
+})();
