@@ -5334,3 +5334,89 @@ header nav .mobile-menu-brand{display:none!important}
  body>.topbar>.topflex>.contact-item a{font-size:11px!important}
  body>.topbar>.topflex>.contact-item small{font-size:11px!important}
 }
+
+
+/* COMPANY SETUP CARDS — match the supplied teal reference layout */
+body .setup-types{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ gap:42px!important;
+ padding:74px 22px!important;
+ background:linear-gradient(135deg,#087b77 0%,#005b5a 48%,#003f45 100%)!important;
+ align-items:stretch!important;
+}
+body .setup-type{
+ min-width:0!important;
+ min-height:360px!important;
+ height:100%!important;
+ padding:0!important;
+ display:flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ text-align:center!important;
+ background-image:none!important;
+ background:transparent!important;
+ border:0!important;
+ overflow:visible!important;
+}
+body .setup-type:before{display:none!important;content:none!important}
+body .setup-copy{
+ width:100%!important;
+ max-width:none!important;
+ min-height:258px!important;
+ height:100%!important;
+ padding:34px 24px!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ background:rgba(0,39,44,.48)!important;
+ border:1px solid rgba(16,167,161,.22)!important;
+ box-shadow:0 12px 28px rgba(0,20,25,.12)!important;
+}
+body .setup-copy>span{
+ color:#E8B83E!important;
+ font-size:11px!important;
+ letter-spacing:2px!important;
+ font-weight:800!important;
+ margin-bottom:8px!important;
+}
+body .setup-copy h2{
+ color:#F4F7F6!important;
+ font:800 clamp(25px,2.35vw,34px)/1.22 Manrope,sans-serif!important;
+ letter-spacing:-.5px!important;
+ margin:8px 0 18px!important;
+}
+body .setup-copy p{
+ color:#E1ECEA!important;
+ font-size:15px!important;
+ line-height:1.85!important;
+ max-width:440px!important;
+ margin:0 auto 18px!important;
+}
+body .setup-copy>a{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ margin-top:8px!important;
+ padding:13px 23px!important;
+ min-height:48px!important;
+ border:1px solid #10A7A1!important;
+ border-radius:4px!important;
+ color:#E8B83E!important;
+ background:transparent!important;
+ font-size:12px!important;
+ font-weight:800!important;
+ letter-spacing:.2px!important;
+}
+body .setup-copy>a:hover{
+ color:#002B30!important;
+ background:#E8B83E!important;
+ border-color:#E8B83E!important;
+}
+@media(max-width:900px){
+ body .setup-types{grid-template-columns:1fr!important;gap:22px!important;padding:48px 18px!important}
+ body .setup-type{min-height:0!important}
+ body .setup-copy{min-height:250px!important;padding:30px 22px!important}
+ body .setup-copy h2{font-size:28px!important}
+}
