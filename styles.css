@@ -7836,3 +7836,76 @@ html body>header>.head>.logo-brand{
     height:62px!important;
   }
 }
+
+
+/* SHAMS DESIGN SYSTEM V80 — consistent premium, readable typography and spacing */
+:root{
+  --shams-font-body:"DM Sans",Arial,sans-serif;
+  --shams-font-heading:"Manrope","DM Sans",Arial,sans-serif;
+  --shams-ink:#102b32;
+  --shams-muted:#53666b;
+  --shams-gold:#d9ad52;
+}
+html{scroll-behavior:smooth;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--shams-font-body)!important;
+  font-size:16px!important;
+  line-height:1.72!important;
+  letter-spacing:.005em;
+  color:var(--shams-ink);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body p,main p{
+  font-family:var(--shams-font-body)!important;
+  font-size:clamp(15px,1.05vw,17px)!important;
+  line-height:1.75!important;
+  color:var(--shams-muted);
+  max-width:72ch;
+}
+main h1,main h2,main h3,main h4,
+.page-hero h1,.page-content h2,.page-content h3{
+  font-family:var(--shams-font-heading)!important;
+  letter-spacing:-.035em!important;
+  line-height:1.16!important;
+  font-weight:800!important;
+  text-wrap:balance;
+}
+main h1,.page-hero h1{font-size:clamp(34px,4.3vw,58px)!important}
+main h2,.page-content h2{font-size:clamp(27px,3vw,40px)!important}
+main h3,.page-content h3{font-size:clamp(19px,1.65vw,23px)!important}
+main p + p{margin-top:12px}
+main a,main button,main input,main select,main textarea{
+  font-family:var(--shams-font-body)!important;
+}
+main a:not(.goldbtn):not(.outlinebtn):not(.call):not(.refer-cta){
+  text-underline-offset:3px;
+}
+main :is(input,select,textarea){
+  font-size:16px!important;
+  line-height:1.5!important;
+}
+main :is(input,select,textarea):focus-visible,
+main a:focus-visible,main button:focus-visible{
+  outline:3px solid rgba(217,173,82,.75)!important;
+  outline-offset:3px!important;
+}
+main :is(article,.card,.service-card,.offer-panel){
+  overflow-wrap:anywhere;
+}
+main .wrap{width:min(1180px,calc(100% - 48px))}
+main .page-content{padding-block:clamp(42px,5vw,72px)!important}
+main .page-hero{padding-block:clamp(48px,6vw,82px)!important}
+main .cta-band{padding-block:clamp(28px,3.5vw,48px)!important}
+main :is(.detail-list,.directory-grid,.cards,.offer-grid,.ref-offer-grid,.popular-grid){
+  row-gap:20px!important;
+}
+@media(max-width:640px){
+  body{font-size:15px!important;line-height:1.68!important}
+  main .wrap{width:calc(100% - 36px)!important}
+  main .page-content{padding-block:38px!important}
+  main .page-hero{padding-block:42px!important}
+  main h1,.page-hero h1{font-size:clamp(30px,9vw,42px)!important}
+  main h2,.page-content h2{font-size:clamp(25px,7vw,32px)!important}
+  main p{font-size:15px!important;line-height:1.7!important}
+}
