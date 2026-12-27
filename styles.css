@@ -5208,3 +5208,22 @@ header nav .mobile-menu-brand{display:none!important}
  body .hero>.herotext.wrap{padding-top:72px!important;padding-bottom:60px!important}
  body .hero>.herotext.wrap>h1{font-size:clamp(38px,9vw,54px)!important;line-height:1.08!important}
 }
+
+
+/* Screenshot-specific final corrections */
+@media(min-width:901px){
+ html body>.topbar .topflex{padding-left:405px!important;padding-right:550px!important;gap:12px!important;justify-content:space-between!important}
+ html body>.topbar .topflex .contact-item{flex:0 1 auto!important;min-width:0!important;transform:none!important}
+ html body>.topbar .topflex .contact-item>span{white-space:nowrap!important}
+ html body header .head>.call{flex:0 0 205px!important;width:205px!important;min-width:205px!important;margin-left:auto!important}
+ html body header .head>.refer-cta{flex:0 0 225px!important;width:225px!important;min-width:225px!important}
+ html body main section#home.hero>div.wrap.herotext{padding-top:36px!important;padding-bottom:64px!important;margin-top:0!important;top:0!important}
+ html body main section#home.hero>div.wrap.herotext>label{margin-bottom:8px!important}
+ html body main section#home.hero>div.wrap.herotext>h1{margin-top:8px!important;margin-bottom:16px!important;font-size:clamp(54px,4.6vw,72px)!important;line-height:1.06!important}
+ html body main section#home.hero>div.wrap.herotext>p{margin-top:0!important;margin-bottom:18px!important;font-size:18px!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ html body>.topbar .topflex{padding-left:285px!important;padding-right:455px!important}
+ html body header .head>.call{flex-basis:180px!important;width:180px!important;min-width:180px!important}
+ html body header .head>.refer-cta{flex-basis:200px!important;width:200px!important;min-width:200px!important}
+}
