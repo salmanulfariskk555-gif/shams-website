@@ -22,51 +22,30 @@
           </a>
           <p>Your trusted partner in business setup, visa services and document clearance in Dubai.</p>
           <div class="shams-footer-social">
-            <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
+            <a href="https://www.instagram.com/alshamsdoc/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
           </div>
         </section>
         <section class="shams-footer-useful">
           <h3>Useful Links</h3>
           <div class="shams-footer-link-columns">
-            <div>
-              <a href="about.html">About Us</a>
-              <a href="business-setup.html">Business Setup</a>
-              <a href="freezone-setup.html">Free Zone</a>
-              <a href="mainland-setup.html">Mainland</a>
-            </div>
-            <div>
-              <a href="all-services.html">Services</a>
-              <a href="resources.html">Resources &amp; Blogs</a>
-              <a href="careers.html">Careers</a>
-              <a href="contact.html">Contact Us</a>
-            </div>
+            <div><a href="about.html">About Us</a><a href="business-setup.html">Business Setup</a><a href="freezone-setup.html">Free Zone</a><a href="mainland-setup.html">Mainland</a></div>
+            <div><a href="all-services.html">Services</a><a href="resources.html">Resources &amp; Blogs</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a></div>
           </div>
         </section>
         <section class="shams-footer-contact">
           <div class="shams-contact-card">
-            <div class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">⌖</span>
-              <div><h3>Visit Us</h3><p>Dubai, United Arab Emirates</p></div>
-            </div>
-            <div class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">☎</span>
-              <div><h3>Call Us</h3><a href="tel:+971588853354">+971 58 885 3354</a></div>
-            </div>
-            <div class="shams-contact-item">
-              <span class="shams-contact-icon" aria-hidden="true">✉</span>
-              <div><h3>Mail Us</h3><a href="mailto:info@shamsbiz.com">info@shamsbiz.com</a></div>
-            </div>
+            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">⌖</span><div><h3>Visit Us</h3><p>Dubai, United Arab Emirates</p></div></div>
+            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">☎</span><div><h3>Call Us</h3><a href="tel:+971588853354">+971 58 885 3354</a></div></div>
+            <div class="shams-contact-item"><span class="shams-contact-icon" aria-hidden="true">✉</span><div><h3>Mail Us</h3><a href="mailto:info@shamsbiz.com">info@shamsbiz.com</a></div></div>
           </div>
         </section>
       </div>
     </div>
-    <div class="shams-footer-bottom">
-      <div class="wrap shams-footer-bottom-inner">
-        <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
-        <div class="shams-footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact</a></div>
-        <a class="shams-footer-top" href="#top" aria-label="Back to top">Back to top ↑</a>
-      </div>
-    </div>
+    <div class="shams-footer-bottom"><div class="wrap shams-footer-bottom-inner">
+      <p>© <span id="year"></span> SHAMS Business Services. All rights reserved.</p>
+      <div class="shams-footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="contact.html">Contact</a></div>
+      <a class="shams-footer-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+    </div></div>
   </footer>`;
   const existingFooter = document.querySelector("footer");
   if (existingFooter) existingFooter.outerHTML = canonicalFooter;
