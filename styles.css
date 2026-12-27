@@ -7596,3 +7596,39 @@ iframe{max-width:100%}
   footer.shams-site-footer .shams-footer-social{flex-wrap:wrap!important;gap:10px!important}
   footer.shams-site-footer .shams-footer-social a{flex-basis:40px!important;width:40px!important;height:40px!important;min-width:40px!important;max-width:40px!important;min-height:40px!important}
 }
+
+/* SHAMS QUALITY PASS V75 — restore useful hero copy and premium typography */
+:root{
+  --shams-font-body:"DM Sans", "Segoe UI", Arial, sans-serif;
+  --shams-font-heading:"Manrope", "DM Sans", "Segoe UI", sans-serif;
+}
+html,body{font-family:var(--shams-font-body)}
+h1,h2,h3,h4,h5,h6,.eyebrow,.hero-kicker,.crumb,
+button,.goldbtn,.outlinebtn,.call,.refer-cta{
+  font-family:var(--shams-font-heading);
+}
+body>main>.hero>.herotext.wrap>.hero-kicker,
+body>main .hero .hero-kicker{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#e8c46a!important;
+  font-size:clamp(12px,1.1vw,15px)!important;
+  line-height:1.5!important;
+  letter-spacing:.14em!important;
+  font-weight:800!important;
+  margin:0 0 12px!important;
+}
+.shams-css-title{
+  color:#09265b!important;
+  -webkit-text-fill-color:currentColor!important;
+  background:none!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:900px){
+  body>main>.hero>.herotext.wrap>.hero-kicker,
+  body>main .hero .hero-kicker{font-size:12px!important;letter-spacing:.1em!important}
+  body>main h1,body>main h2,body>main h3{overflow-wrap:anywhere!important;word-break:normal!important}
+  body>main .hero>.herotext.wrap{padding-top:54px!important;padding-bottom:44px!important}
+}
