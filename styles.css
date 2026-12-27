@@ -7003,3 +7003,65 @@ body > header > .head > .topbar .contact-item a {
   #about.intro .photo > b { min-width: 190px !important; padding: 13px 18px !important; font-size: 20px !important; }
   #about.intro .photo > b small { font-size: 11px !important; }
 }
+
+
+/* SHAMS GLOBAL READABILITY PASS — 2026-12-27 */
+:root{
+ --shams-card-bg:#F3F7F6;
+ --shams-card-ink:#12343A;
+ --shams-card-copy:#40585C;
+ --shams-card-link:#087E7A;
+}
+html body .cards>*,html body .directory-grid>*,html body .offer-grid>*,
+html body .resources-grid>*,html body .popular-grid>*,
+html body .points>*,html body .steps>*,
+html body .detail-list>*{
+ background:var(--shams-card-bg)!important;
+ background-color:var(--shams-card-bg)!important;
+ color:var(--shams-card-ink)!important;
+ border:1px solid rgba(8,126,122,.24)!important;
+ border-top:3px solid #10A7A1!important;
+ border-radius:8px!important;
+ box-shadow:0 10px 26px rgba(0,20,28,.12)!important;
+}
+html body .cards> * :is(h2,h3,h4,strong),
+html body .directory-grid> * :is(h2,h3,h4,strong),
+html body .offer-grid> * :is(h2,h3,h4,strong),
+html body .resources-grid> * :is(h2,h3,h4,strong),
+html body .popular-grid> * :is(h2,h3,h4,strong),
+html body .points> * :is(h2,h3,h4,strong),
+html body .steps> * :is(h2,h3,h4,strong),
+html body .detail-list> * :is(h2,h3,h4,strong){
+ color:var(--shams-card-ink)!important;
+}
+html body .cards> * :is(p,li,small,span),
+html body .directory-grid> * :is(p,li,small,span),
+html body .offer-grid> * :is(p,li,small,span),
+html body .resources-grid> * :is(p,li,small,span),
+html body .popular-grid> * :is(p,li,small,span),
+html body .points> * :is(p,li,small,span),
+html body .steps> * :is(p,li,small,span),
+html body .detail-list> * :is(p,li,small,span){
+ color:var(--shams-card-copy)!important;
+}
+html body .cards> * a,html body .directory-grid> * a,
+html body .offer-grid> * a,html body .resources-grid> * a,
+html body .popular-grid> * a,html body .points> * a,
+html body .steps> * a,html body .detail-list> * a{
+ color:var(--shams-card-link)!important;
+ font-weight:700!important;
+ text-decoration-color:rgba(8,126,122,.35);
+ text-underline-offset:4px;
+}
+html body .cards> * a:hover,html body .directory-grid> * a:hover,
+html body .offer-grid> * a:hover,html body .resources-grid> * a:hover,
+html body .popular-grid> * a:hover,html body .points> * a:hover,
+html body .steps> * a:hover,html body .detail-list> * a:hover{
+ color:#946A12!important;
+}
+html body .cards> * a:focus-visible,html body .directory-grid> * a:focus-visible,
+html body .offer-grid> * a:focus-visible,html body .resources-grid> * a:focus-visible,
+html body .popular-grid> * a:focus-visible,html body .points> * a:focus-visible,
+html body .steps> * a:focus-visible,html body .detail-list> * a:focus-visible{
+ outline:3px solid #C9A85F!important;outline-offset:3px!important;
+}
