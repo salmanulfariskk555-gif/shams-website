@@ -5544,3 +5544,105 @@ body>main>.hero>.herotext{padding-top:105px!important}
  body>header>.head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important;margin:0 auto!important}
  body>nav{position:sticky!important;top:0!important;width:100%!important;left:auto!important;transform:none!important;background:#004B4B!important}
 }
+
+
+/* SHAMS brand lockup: retain the supplied original logo artwork, sized as a
+   horizontal symbol + wordmark, with clean header spacing at desktop widths. */
+@media (min-width: 901px) {
+  body > .topbar {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 136px !important;
+    z-index: 32 !important;
+    pointer-events: none !important;
+    background: transparent !important;
+  }
+  body > .topbar > .topflex {
+    position: absolute !important;
+    top: 0 !important;
+    left: max(calc((100% - 1160px) / 2 + 340px), 340px) !important;
+    right: max(calc((100% - 1160px) / 2 + 470px), 470px) !important;
+    width: auto !important;
+    height: 136px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: clamp(10px, 1.5vw, 24px) !important;
+    pointer-events: auto !important;
+  }
+  body > .topbar > .topflex > .contact-item {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    white-space: nowrap !important;
+    gap: 7px !important;
+  }
+  body > .topbar > .topflex > .contact-item a {
+    font-size: clamp(11px, .9vw, 13px) !important;
+  }
+  body > .topbar > .topflex > .contact-item small {
+    font-size: 12px !important;
+  }
+  body > header {
+    height: 160px !important;
+    min-height: 160px !important;
+  }
+  body > header > .head {
+    top: 18px !important;
+    width: min(1160px, calc(100% - 42px)) !important;
+    height: 100px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+  }
+  body > header > .head > .logo-brand {
+    flex: 0 0 300px !important;
+    width: 300px !important;
+    max-width: 300px !important;
+    height: 100px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+  body > header > .head > .logo-brand img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+    filter: none !important;
+    mix-blend-mode: normal !important;
+    opacity: 1 !important;
+  }
+  body > header > .head > .call,
+  body > header > .head > .refer-cta {
+    flex: 0 0 205px !important;
+    width: 205px !important;
+    min-width: 205px !important;
+    height: 54px !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    font-size: 13px !important;
+  }
+}
+@media (max-width: 900px) {
+  body > header > .head > .logo-brand img {
+    filter: none !important;
+    mix-blend-mode: normal !important;
+    object-fit: contain !important;
+    opacity: 1 !important;
+  }
+}
