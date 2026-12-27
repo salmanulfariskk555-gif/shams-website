@@ -6691,3 +6691,38 @@ body > nav > .mobile-menu-brand img {
     border: 1px solid rgba(16,167,161,.28) !important;
   }
 }
+
+
+/* HOMEPAGE: reduce the empty gap above the three company-setup cards */
+body > main > .setup-types#company-setup,
+main > section.setup-types#company-setup {
+  margin-top: 0 !important;
+  padding-top: 24px !important;
+  padding-bottom: 42px !important;
+  gap: 24px !important;
+  align-items: stretch !important;
+}
+main > .setup-types#company-setup > .setup-type {
+  min-height: 310px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 34px 24px !important;
+  align-self: stretch !important;
+}
+main > .setup-types#company-setup > .setup-type > .setup-copy {
+  width: 100% !important;
+  max-width: 520px !important;
+  margin: 0 auto !important;
+}
+@media (max-width: 900px) {
+  body > main > .setup-types#company-setup,
+  main > section.setup-types#company-setup {
+    padding-top: 18px !important;
+    padding-bottom: 30px !important;
+    gap: 16px !important;
+  }
+  main > .setup-types#company-setup > .setup-type {
+    min-height: 270px !important;
+    padding: 30px 20px !important;
+  }
+}
