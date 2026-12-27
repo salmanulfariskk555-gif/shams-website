@@ -4987,3 +4987,36 @@ header nav .mobile-menu-brand{display:none!important}
  .hero .herotext{padding-top:82px!important}
  .hero h1{font-family:"DM Sans",Arial,sans-serif!important;font-weight:700!important;letter-spacing:-.8px!important}
 }
+
+
+/* FINAL OVERRIDE: the earlier 270px hero padding was still winning on desktop */
+@media(min-width:901px){
+ body .hero>.herotext.wrap{
+  padding-top:28px!important;
+  padding-bottom:48px!important;
+  margin-top:0!important;
+  position:relative!important;
+ }
+ body .hero>.herotext.wrap>label{
+  display:block!important;
+  margin:0 0 8px!important;
+  font-size:12px!important;
+  line-height:1.35!important;
+  letter-spacing:2px!important;
+ }
+ body .hero>.herotext.wrap>.hero-kicker{display:none!important}
+ body .hero>.herotext.wrap>h1{
+  margin:8px 0 16px!important;
+  font-size:clamp(58px,4.2vw,68px)!important;
+  line-height:1.08!important;
+  letter-spacing:-1.5px!important;
+  max-width:900px!important;
+ }
+ body .hero>.herotext.wrap>p{
+  margin:0 0 16px!important;
+  max-width:720px!important;
+  font-size:17px!important;
+  line-height:1.55!important;
+ }
+ body .hero>.herotext.wrap>.actions{margin-top:12px!important}
+}
