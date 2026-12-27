@@ -7301,3 +7301,33 @@ footer.shams-site-footer .shams-footer-social a[aria-label="LinkedIn"]{color:#0a
 footer.shams-site-footer .shams-footer-social a[aria-label="YouTube"]{color:#e62117!important}
 footer.shams-site-footer .shams-footer-social a[aria-label="TikTok"]{color:#111!important}
 @media(max-width:640px){footer.shams-site-footer .shams-footer-social{gap:10px!important;max-width:100%!important}footer.shams-site-footer .shams-footer-social a{width:44px!important;height:44px!important;min-width:44px!important;max-width:44px!important;flex-basis:44px!important}}
+
+
+/* SHAMS FOOTER V71 — compact desktop proportions */
+@media (min-width:1101px){
+  footer.shams-site-footer .shams-footer-main{padding:64px 0 42px!important}
+  footer.shams-site-footer .shams-footer-logo{width:min(100%,300px)!important;height:88px!important;margin-bottom:18px!important}
+  footer.shams-site-footer .shams-footer-logo img{height:88px!important;max-height:88px!important}
+  footer.shams-site-footer .shams-footer-social{gap:10px!important;max-width:300px!important}
+  footer.shams-site-footer .shams-footer-social a{flex-basis:40px!important;width:40px!important;height:40px!important;min-width:40px!important;max-width:40px!important;min-height:40px!important}
+  footer.shams-site-footer .shams-footer-social a svg{width:20px!important;height:20px!important;min-width:20px!important;max-width:20px!important}
+  footer.shams-site-footer .shams-footer-useful>h3{font-size:20px!important;margin-bottom:17px!important}
+  footer.shams-site-footer .shams-footer-link-columns{gap:18px!important}
+  footer.shams-site-footer .shams-footer-link-columns>div{gap:12px!important}
+  footer.shams-site-footer .shams-footer-link-columns a{font-size:14px!important;line-height:1.35!important}
+  footer.shams-site-footer .shams-footer-contact{transform:translateY(-82px)!important;margin-bottom:-82px!important}
+  footer.shams-site-footer .shams-contact-card{min-height:350px!important;padding:26px 30px!important}
+  footer.shams-site-footer .shams-contact-item{grid-template-columns:42px minmax(0,1fr)!important;column-gap:16px!important;padding:15px 0!important}
+  footer.shams-site-footer .shams-contact-icon{flex-basis:42px!important;width:42px!important;height:42px!important;min-width:42px!important;max-width:42px!important}
+  footer.shams-site-footer .shams-contact-icon svg{width:19px!important;height:19px!important;min-width:19px!important;max-width:19px!important}
+  footer.shams-site-footer .shams-contact-item h3{font-size:17px!important;margin-bottom:3px!important}
+  footer.shams-site-footer .shams-contact-item p,footer.shams-site-footer .shams-contact-item a{font-size:13px!important;line-height:1.45!important}
+  footer.shams-site-footer .shams-footer-bottom,footer.shams-site-footer .wrap.shams-footer-bottom-inner{min-height:58px!important}
+  footer.shams-site-footer .wrap.shams-footer-bottom-inner{padding:12px 0!important}
+}
+@media (min-width:641px) and (max-width:1100px){
+  footer.shams-site-footer .shams-footer-main{padding:54px 0 42px!important}
+  footer.shams-site-footer .shams-contact-card{padding:28px 30px!important}
+  footer.shams-site-footer .shams-footer-logo{height:92px!important;margin-bottom:18px!important}
+  footer.shams-site-footer .shams-footer-logo img{height:92px!important;max-height:92px!important}
+}
