@@ -4876,3 +4876,36 @@ header nav .mobile-menu-brand{display:none!important}
  }
  header nav .navlinks .navcta{display:none!important}
 }
+
+
+/* Final requested refinements: two top CTAs, stronger Refer & Earn, raise hero copy */
+@media(min-width:901px){
+ header .head{gap:16px!important}
+ header .head>.call,
+ header .head>.refer-cta{
+  display:flex!important;position:relative!important;top:auto!important;right:auto!important;left:auto!important;
+  flex:0 0 225px!important;width:225px!important;min-width:225px!important;height:54px!important;
+  align-items:center!important;justify-content:center!important;margin:0!important;
+  padding:0 14px!important;border-radius:9px!important;white-space:nowrap!important;
+  font-size:14px!important;font-weight:800!important;text-align:center!important;
+ }
+ header .head>.call{background:#ffdf3d!important;color:#07172e!important}
+ header .head>.refer-cta{background:#10A7A1!important;color:#fff!important}
+ header nav .navlinks .nav-refer{
+  font-size:16px!important;font-weight:900!important;letter-spacing:.9px!important;
+  padding:0 18px!important;margin-right:16px!important;
+ }
+ .hero .herotext{padding-top:105px!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ header .head>.logo-brand{flex-basis:260px!important;width:260px!important;max-width:260px!important}
+ header .head>.call,header .head>.refer-cta{flex-basis:190px!important;width:190px!important;min-width:190px!important;font-size:12px!important}
+ body>.topbar .topflex{padding-left:300px!important;gap:18px!important}
+}
+@media(max-width:900px){
+ header .head>.refer-cta{display:flex!important;position:absolute!important;right:54px!important;top:50%!important;transform:translateY(-50%)!important;
+  width:auto!important;min-width:0!important;padding:9px 11px!important;font-size:9px!important;
+  background:#10A7A1!important;color:#fff!important;border-radius:6px!important}
+ header .head>.call{display:none!important}
+ .hero .herotext{padding-top:90px!important}
+}
