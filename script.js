@@ -95,6 +95,40 @@
     }
   });
 
+  // Desktop navigation follows the supplied reference: open menus on pointer hover.
+  document.querySelectorAll(":is(body > nav, header > nav) .drop").forEach(drop => {
+    drop.addEventListener("mouseenter", () => {
+      if (window.innerWidth <= 900) return;
+      document.querySelectorAll(":is(body > nav, header > nav) .drop").forEach(other => {
+        if (other !== drop) {
+          other.classList.remove("open", "click-closed");
+          other.dataset.menuOpen = "false";
+          other.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+        }
+      });
+      drop.classList.add("open");
+      drop.classList.remove("click-closed");
+      drop.dataset.menuOpen = "true";
+      drop.querySelector(":scope > button")?.setAttribute("aria-expanded", "true");
+      drop.querySelector(":scope > .dropdown")?.style.removeProperty("display");
+    });
+    drop.addEventListener("mouseleave", () => {
+      if (window.innerWidth <= 900) return;
+      drop.classList.remove("open", "click-closed");
+      drop.dataset.menuOpen = "false";
+      drop.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  document.querySelectorAll(":is(body > nav, header > nav) .subdrop").forEach(subdrop => {
+    subdrop.addEventListener("mouseenter", () => {
+      if (window.innerWidth > 900) subdrop.classList.add("open");
+    });
+    subdrop.addEventListener("mouseleave", () => {
+      if (window.innerWidth > 900) subdrop.classList.remove("open");
+    });
+  });
+
   document.querySelectorAll(":is(body > nav, header > nav) .drop > button").forEach(button => {
     button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", event => {
