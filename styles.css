@@ -7667,3 +7667,124 @@ html body main h1,html body main h2,html body main h3{
     font-size:12px!important;letter-spacing:.1em!important;
   }
 }
+
+
+/* SHAMS HOMEPAGE SPACING PASS — 2026-12-27
+   Scoped to the homepage so service-page layouts remain unchanged. */
+body:has(> main > .hero#home) main > .hero#home{
+  min-height:680px!important;
+  height:auto!important;
+  padding-block:0!important;
+  background-position:center 42%!important;
+}
+body:has(> main > .hero#home) main > .hero#home .herotext{
+  padding-top:clamp(145px,16vh,185px)!important;
+  padding-bottom:72px!important;
+}
+body:has(> main > .hero#home) main > .hero#home .hero h1{
+  margin:14px 0 18px!important;
+}
+body:has(> main > .hero#home) main > section:not(.hero){
+  padding-top:clamp(46px,5.2vw,68px)!important;
+  padding-bottom:clamp(46px,5.2vw,68px)!important;
+}
+body:has(> main > .hero#home) main > .ref-offers,
+body:has(> main > .hero#home) main > .popular-licenses{
+  padding-top:48px!important;
+  padding-bottom:48px!important;
+}
+body:has(> main > .hero#home) .sectionhead{
+  margin-bottom:24px!important;
+  gap:18px!important;
+}
+body:has(> main > .hero#home) .twocol{
+  column-gap:clamp(32px,5vw,64px)!important;
+  row-gap:32px!important;
+}
+body:has(> main > .hero#home) .setup-types{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:0!important;
+}
+body:has(> main > .hero#home) .setup-type{
+  min-height:270px!important;
+  padding:30px 24px!important;
+}
+body:has(> main > .hero#home) .services .cards,
+body:has(> main > .hero#home) .cards{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:18px!important;
+}
+body:has(> main > .hero#home) .cards article{
+  min-height:215px!important;
+  padding:22px!important;
+}
+body:has(> main > .hero#home) .directory-grid,
+body:has(> main > .hero#home) .popular-grid{
+  gap:16px!important;
+}
+body:has(> main > .hero#home) .offer-grid,
+body:has(> main > .hero#home) .resources-grid,
+body:has(> main > .hero#home) .ref-offer-grid{
+  gap:16px!important;
+}
+body:has(> main > .hero#home) .ref-section-title{
+  margin-bottom:24px!important;
+}
+body:has(> main > .hero#home) .partner-section .steps{
+  gap:12px!important;
+}
+body:has(> main > .hero#home) .contact form,
+body:has(> main > .hero#home) .calculator form{
+  padding:26px!important;
+}
+@media (max-width: 1000px){
+  body:has(> main > .hero#home) .setup-types{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  body:has(> main > .hero#home) .services .cards,
+  body:has(> main > .hero#home) .cards{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+}
+@media (max-width: 640px){
+  body:has(> main > .hero#home) main > .hero#home{
+    min-height:0!important;
+    height:auto!important;
+    padding-block:0!important;
+  }
+  body:has(> main > .hero#home) main > .hero#home .herotext{
+    padding-top:64px!important;
+    padding-bottom:54px!important;
+  }
+  body:has(> main > .hero#home) main > section:not(.hero){
+    padding-top:42px!important;
+    padding-bottom:42px!important;
+  }
+  body:has(> main > .hero#home) main > .ref-offers,
+  body:has(> main > .hero#home) main > .popular-licenses{
+    padding-top:38px!important;
+    padding-bottom:38px!important;
+  }
+  body:has(> main > .hero#home) .setup-types,
+  body:has(> main > .hero#home) .services .cards,
+  body:has(> main > .hero#home) .cards,
+  body:has(> main > .hero#home) .offer-grid,
+  body:has(> main > .hero#home) .resources-grid,
+  body:has(> main > .hero#home) .ref-offer-grid,
+  body:has(> main > .hero#home) .directory-grid,
+  body:has(> main > .hero#home) .popular-grid{
+    grid-template-columns:1fr!important;
+  }
+  body:has(> main > .hero#home) .setup-type{
+    min-height:220px!important;
+    padding:28px 20px!important;
+  }
+  body:has(> main > .hero#home) .sectionhead{
+    margin-bottom:20px!important;
+  }
+  body:has(> main > .hero#home) .contact form,
+  body:has(> main > .hero#home) .calculator form{
+    padding:20px 16px!important;
+  }
+}
