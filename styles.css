@@ -6768,3 +6768,40 @@ main > .setup-types#company-setup > .setup-type > .setup-copy {
     opacity:1 !important;
   }
 }
+
+
+/* SHAMS HEADER BRAND CONTRAST — transparent logo, no logo tile. */
+@media (min-width: 901px) {
+  body > header {
+    background:linear-gradient(105deg,#DCEBE7 0%,#C9E2DD 52%,#B8D8D2 100%) !important;
+    border-bottom:1px solid rgba(5,47,63,.14) !important;
+  }
+  body > header > .head > .logo-brand {
+    background:transparent !important;
+    border:0 !important;
+    border-radius:0 !important;
+    box-shadow:none !important;
+    padding:0 !important;
+  }
+  body > header > .head > .logo-brand img {
+    background:transparent !important;
+    filter:none !important;
+    mix-blend-mode:normal !important;
+    opacity:1 !important;
+    object-fit:contain !important;
+  }
+  body > header .topbar,
+  body > header .topbar .contact-item,
+  body > header .topbar .contact-item a,
+  body > header .topbar .contact-item small,
+  body > header .topbar .contact-item b {
+    color:#092B48 !important;
+  }
+  body > header .topbar .contact-item a { font-weight:800 !important; }
+}
+@media (max-width: 900px) {
+  body > header { background:linear-gradient(105deg,#DCEBE7 0%,#C9E2DD 100%) !important; }
+  body > header > .head > .logo-brand { background:transparent !important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important; }
+  body > header > .head > .logo-brand img { background:transparent!important;filter:none!important;mix-blend-mode:normal!important; }
+  body > header .topbar,body > header .topbar .contact-item,body > header .topbar .contact-item a,body > header .topbar .contact-item small,body > header .topbar .contact-item b { color:#092B48!important; }
+}
