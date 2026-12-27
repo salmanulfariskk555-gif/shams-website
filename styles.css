@@ -8385,3 +8385,71 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
   body>nav .service-mega .mega-panel a:hover{background:#12464C!important;color:#F1D16C!important}
   body>nav>.mobile-menu-brand,body>nav>.mobile-menu-close{display:none!important}
 }
+
+
+/* V85 SERVICES MEGA MENU — click category, show matching links immediately beside it */
+@media(min-width:901px){
+  body>nav>.navlinks>.drop>.dropdown.service-mega{
+    display:none!important;
+    position:absolute!important;top:100%!important;left:0!important;
+    grid-template-columns:210px minmax(270px,1fr)!important;
+    width:570px!important;min-width:570px!important;max-width:min(680px,90vw)!important;
+    min-height:190px!important;height:auto!important;max-height:min(72vh,640px)!important;
+    overflow:visible!important;padding:0!important;margin:0!important;
+    background:#07164F!important;border:1px solid rgba(217,173,82,.28)!important;
+    border-top:2px solid #D9AD52!important;border-radius:0 0 8px 8px!important;
+    box-shadow:0 18px 36px rgba(0,0,0,.32)!important;
+    transform:none!important;gap:0!important;
+  }
+  body>nav>.navlinks>.drop.open>.dropdown.service-mega{
+    display:grid!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega>.mega-cats{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    min-width:0!important;width:100%!important;height:100%!important;
+    padding:0!important;margin:0!important;gap:0!important;
+    background:#07164F!important;border:0!important;
+    border-right:1px solid rgba(255,255,255,.13)!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-height:48px!important;height:auto!important;
+    padding:13px 16px!important;margin:0!important;text-align:left!important;
+    color:#E8EEF9!important;background:#07164F!important;
+    border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;
+    border-radius:0!important;font:600 14px/1.35 "DM Sans",Arial,sans-serif!important;
+    white-space:normal!important;cursor:pointer!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat::after{
+    content:"›";font-size:22px;line-height:1;color:#F1D16C;margin-left:12px;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat.active,
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
+    color:#F1D16C!important;background:#10285C!important;
+    box-shadow:inset 3px 0 0 #D9AD52!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega>.mega-panels{
+    display:block!important;position:relative!important;
+    width:100%!important;min-width:0!important;min-height:100%!important;
+    max-height:min(72vh,640px)!important;overflow-y:auto!important;
+    padding:0!important;margin:0!important;background:#0D3940!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel{
+    display:none!important;width:100%!important;min-height:100%!important;
+    padding:0!important;margin:0!important;background:#0D3940!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel.active{
+    display:flex!important;flex-direction:column!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a{
+    display:flex!important;align-items:center!important;width:100%!important;
+    min-height:48px!important;height:auto!important;padding:13px 18px!important;
+    margin:0!important;color:#E8EEF9!important;background:#0D3940!important;
+    border:0!important;border-bottom:1px solid rgba(255,255,255,.11)!important;
+    font:500 14px/1.4 "DM Sans",Arial,sans-serif!important;
+    text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
+  }
+  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
+    color:#F1D16C!important;background:#12464C!important;
+  }
+}
