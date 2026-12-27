@@ -5227,3 +5227,42 @@ header nav .mobile-menu-brand{display:none!important}
  html body header .head>.call{flex-basis:180px!important;width:180px!important;min-width:180px!important}
  html body header .head>.refer-cta{flex-basis:200px!important;width:200px!important;min-width:200px!important}
 }
+
+
+/* FINAL HEADER CONTACT GRID — fixed non-overlapping columns */
+@media(min-width:901px){
+ body>.topbar .topflex{
+  width:85%!important;max-width:1540px!important;
+  margin:0 auto!important;
+  padding:0 470px 0 405px!important;
+  height:154px!important;
+  display:grid!important;
+  grid-template-columns:165px 190px 130px!important;
+  column-gap:20px!important;
+  align-items:center!important;
+  justify-content:start!important;
+  box-sizing:border-box!important;
+ }
+ body>.topbar .topflex>.contact-item{
+  width:auto!important;min-width:0!important;max-width:none!important;
+  display:flex!important;align-items:flex-start!important;
+  gap:9px!important;white-space:nowrap!important;
+  transform:none!important;margin:0!important;
+ }
+ body>.topbar .topflex>.contact-item> b{flex:0 0 22px!important;width:22px!important;text-align:center!important}
+ body>.topbar .topflex>.contact-item>span{
+  display:flex!important;flex-direction:column!important;
+  min-width:0!important;white-space:nowrap!important;
+  line-height:1.25!important;gap:4px!important;
+ }
+ body>.topbar .topflex>.contact-item a{white-space:nowrap!important;font-size:13px!important}
+ body>.topbar .topflex>.contact-item small{white-space:nowrap!important;font-size:12px!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ body>.topbar .topflex{
+  padding-left:285px!important;padding-right:385px!important;
+  grid-template-columns:145px 170px 115px!important;column-gap:12px!important;
+ }
+ body>.topbar .topflex>.contact-item a{font-size:11px!important}
+ body>.topbar .topflex>.contact-item small{font-size:11px!important}
+}
