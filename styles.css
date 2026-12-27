@@ -6127,3 +6127,163 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > nav.mobile-open > .mobile-menu-brand { display: flex !important; }
   body > nav.mobile-open > .mobile-menu-close { display: flex !important; }
 }
+
+
+/* SHAMS FINAL LAYOUT CLEANUP — one authoritative desktop header and sticky menu */
+@media (min-width: 1101px) {
+  body > header {
+    position:absolute!important; top:0!important; left:0!important; right:0!important;
+    height:145px!important; min-height:145px!important; padding:0!important;
+    background:transparent!important; z-index:1001!important; pointer-events:none!important;
+  }
+  body > header > .head {
+    position:relative!important; inset:auto!important; transform:none!important;
+    width:min(1480px,calc(100% - 80px))!important; height:145px!important;
+    margin:0 auto!important; padding:14px 0 0!important;
+    display:grid!important;
+    grid-template-columns:minmax(235px,270px) minmax(360px,1fr) 185px 225px!important;
+    column-gap:clamp(12px,1.25vw,22px)!important;
+    align-items:start!important; justify-content:stretch!important;
+    pointer-events:none!important;
+  }
+  body > header > .head > * { pointer-events:auto!important; }
+  body > header > .head > .logo-brand {
+    grid-column:1!important; grid-row:1!important; width:100%!important;
+    height:112px!important; max-width:none!important; margin:0!important;
+    display:flex!important; align-items:center!important; justify-content:flex-start!important;
+    background:transparent!important; border:0!important; box-shadow:none!important;
+  }
+  body > header > .head > .logo-brand img {
+    display:block!important; width:100%!important; height:100%!important;
+    object-fit:contain!important; object-position:left center!important;
+    filter:none!important; opacity:1!important; mix-blend-mode:normal!important;
+  }
+  body > header > .head > .topbar {
+    grid-column:2!important; grid-row:1!important; display:block!important;
+    position:static!important; width:100%!important; min-width:0!important;
+    height:100px!important; margin:0!important; padding:0!important;
+    background:transparent!important; color:#f5f8f7!important;
+  }
+  body > header > .head > .topbar > .topflex {
+    height:100px!important; width:100%!important; margin:0!important; padding:0!important;
+    display:grid!important;
+    grid-template-columns:minmax(112px,1fr) minmax(145px,1.15fr) minmax(95px,.8fr)!important;
+    gap:clamp(7px,.8vw,14px)!important; align-items:center!important;
+    justify-content:stretch!important;
+  }
+  body > header > .head > .topbar .contact-item {
+    position:static!important; inset:auto!important; transform:none!important;
+    display:flex!important; align-items:center!important; gap:7px!important;
+    width:auto!important; min-width:0!important; max-width:none!important;
+    margin:0!important; padding:0!important; white-space:nowrap!important;
+    overflow:visible!important; color:#f5f8f7!important;
+    font-size:clamp(10px,.85vw,13px)!important;
+  }
+  body > header > .head > .topbar .contact-item > b { flex:0 0 auto!important; width:auto!important; }
+  body > header > .head > .topbar .contact-item > span {
+    display:flex!important; flex-direction:column!important; gap:3px!important;
+    min-width:0!important; white-space:nowrap!important; line-height:1.25!important;
+  }
+  body > header > .head > .topbar .contact-item a {
+    color:#f5f8f7!important; font-size:inherit!important; font-weight:700!important;
+  }
+  body > header > .head > .topbar .contact-item small {
+    display:block!important; color:#d1e0dd!important; font-size:11px!important;
+  }
+  body > header > .head > .call,
+  body > header > .head > .refer-cta {
+    position:static!important; inset:auto!important; grid-row:1!important;
+    display:flex!important; align-items:center!important; justify-content:center!important;
+    width:100%!important; min-width:0!important; height:54px!important;
+    margin:25px 0 0!important; padding:0 10px!important;
+    white-space:nowrap!important; font-size:clamp(10px,.82vw,12px)!important;
+    border-radius:10px!important; text-align:center!important;
+  }
+  body > header > .head > .call { grid-column:3!important; }
+  body > header > .head > .refer-cta { grid-column:4!important; }
+  body > header > .head > .hamb,
+  body > nav > .mobile-menu-brand,
+  body > nav > .mobile-menu-close { display:none!important; }
+
+  body > nav {
+    position:absolute!important; top:145px!important; left:50%!important;
+    right:auto!important; transform:translateX(-50%)!important;
+    width:min(1480px,calc(100% - 80px))!important; height:68px!important;
+    margin:0!important; z-index:1002!important; background:#07194E!important;
+    box-shadow:0 5px 22px rgba(0,0,0,.2)!important;
+  }
+  body > nav > .navlinks {
+    height:68px!important; min-height:68px!important; padding:0 18px!important;
+    display:flex!important; align-items:stretch!important; justify-content:space-between!important;
+  }
+  body > nav > .navlinks > a,
+  body > nav > .navlinks .drop > button {
+    height:68px!important; min-height:68px!important; padding:0 clamp(10px,1.2vw,18px)!important;
+    display:flex!important; align-items:center!important; justify-content:center!important;
+    color:#fff!important; background:transparent!important; white-space:nowrap!important;
+    font-size:clamp(10px,.9vw,13px)!important;
+  }
+  body > nav > .navlinks .nav-refer { color:#E8B83E!important; }
+  body > nav.nav-scroll-fixed {
+    position:fixed!important; top:0!important; left:0!important; right:0!important;
+    transform:none!important; width:100%!important; max-width:none!important;
+    margin:0!important; border-radius:0!important;
+  }
+}
+@media (min-width:901px) and (max-width:1100px) {
+  body > header { position:relative!important; top:auto!important; height:auto!important; min-height:0!important; background:#00242D!important; }
+  body > header > .head {
+    position:relative!important; inset:auto!important; transform:none!important;
+    width:calc(100% - 36px)!important; height:auto!important; min-height:132px!important;
+    margin:0 auto!important; padding:12px 0!important; display:grid!important;
+    grid-template-columns:190px minmax(0,1fr) 145px 160px!important;
+    gap:10px!important; align-items:center!important;
+  }
+  body > header > .head > .logo-brand { grid-column:1!important; width:190px!important; height:95px!important; }
+  body > header > .head > .topbar { grid-column:2!important; position:static!important; display:block!important; width:auto!important; min-width:0!important; background:transparent!important; }
+  body > header > .head > .topbar > .topflex { height:auto!important; display:flex!important; flex-wrap:wrap!important; justify-content:center!important; gap:8px 12px!important; }
+  body > header > .head > .topbar .contact-item { position:static!important; width:auto!important; font-size:10px!important; }
+  body > header > .head > .call { grid-column:3!important; position:static!important; width:100%!important; min-width:0!important; margin:0!important; font-size:10px!important; }
+  body > header > .head > .refer-cta { grid-column:4!important; position:static!important; width:100%!important; min-width:0!important; margin:0!important; font-size:10px!important; }
+  body > nav { position:sticky!important; top:0!important; left:auto!important; transform:none!important; width:100%!important; margin:0!important; z-index:9999!important; }
+  body > nav > .mobile-menu-brand, body > nav > .mobile-menu-close { display:none!important; }
+}
+@media (max-width:900px) {
+  body > header { position:relative!important; top:auto!important; left:auto!important; height:auto!important; min-height:0!important; padding:8px 0 10px!important; background:#00242D!important; }
+  body > header > .head {
+    position:relative!important; inset:auto!important; transform:none!important;
+    width:calc(100% - 28px)!important; height:auto!important; min-height:76px!important;
+    margin:0 auto!important; padding:4px 0!important; display:grid!important;
+    grid-template-columns:minmax(0,1fr) 46px!important; gap:8px!important; align-items:center!important;
+  }
+  body > header > .head > .logo-brand { width:min(245px,100%)!important; height:76px!important; }
+  body > header > .head > .logo-brand img { width:100%!important; height:100%!important; object-fit:contain!important; object-position:left center!important; }
+  body > header > .head > .topbar,
+  body > header > .head > .call,
+  body > header > .head > .refer-cta { display:none!important; }
+  body > header > .head > .hamb { display:flex!important; grid-column:2!important; grid-row:1!important; align-items:center!important; justify-content:center!important; }
+  body > nav {
+    position:sticky!important; top:0!important; left:auto!important; right:auto!important;
+    transform:none!important; width:100%!important; margin:0!important;
+    z-index:9999!important; background:#07194E!important;
+  }
+  body > nav > .mobile-menu-brand,
+  body > nav > .mobile-menu-close { display:none!important; }
+  body > nav.mobile-open > .mobile-menu-brand { display:flex!important; }
+  body > nav.mobile-open > .mobile-menu-close { display:flex!important; }
+  body > nav:not(.mobile-open) > .navlinks { display:none!important; }
+  body > nav.mobile-open > .navlinks { display:flex!important; }
+  body > nav > .navlinks {
+    height:auto!important; min-height:0!important; padding:8px 0 16px!important;
+    display:flex!important; flex-direction:column!important; align-items:stretch!important;
+  }
+  body > nav > .navlinks > a,
+  body > nav > .navlinks .drop > button {
+    min-height:44px!important; height:auto!important; width:100%!important;
+    padding:10px 18px!important; justify-content:flex-start!important;
+    color:#fff!important; font-size:13px!important;
+  }
+  body > nav .dropdown,
+  body > nav .service-mega { position:static!important; width:100%!important; max-width:100%!important; box-shadow:none!important; }
+  body > main > .hero#home { margin-top:0!important; }
+}
