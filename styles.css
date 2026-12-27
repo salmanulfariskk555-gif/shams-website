@@ -5095,3 +5095,116 @@ header nav .mobile-menu-brand{display:none!important}
  body .hero>.herotext.wrap>label{display:block!important}
  body .hero>.herotext.wrap>h1{margin-top:10px!important;line-height:1.08!important}
 }
+
+
+/* REFERENCE MATCH — clean SHAMS desktop header and hero rhythm */
+@media(min-width:901px){
+ body>.topbar{
+  position:absolute!important;top:0!important;left:0!important;right:0!important;
+  height:154px!important;min-height:154px!important;background:transparent!important;
+  z-index:44!important;border-bottom:1px solid rgba(255,255,255,.10)!important;
+ }
+ body>.topbar .topflex{
+  width:85%!important;max-width:1540px!important;height:154px!important;
+  margin:0 auto!important;padding:0 470px 0 405px!important;box-sizing:border-box!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:18px!important;
+ }
+ body>.topbar .topflex .contact-item{
+  display:flex!important;align-items:flex-start!important;gap:10px!important;
+  white-space:nowrap!important;transform:translateY(0)!important;
+  font-size:14px!important;line-height:1.25!important;
+ }
+ body>.topbar .topflex .contact-item>b{font-size:21px!important;color:#fff!important}
+ body>.topbar .topflex .contact-item>span{display:flex!important;flex-direction:column!important;gap:4px!important}
+ body>.topbar .topflex .contact-item a{font-size:14px!important;color:#fff!important;font-weight:700!important}
+ body>.topbar .topflex .contact-item small{display:block!important;color:#fff!important;font-size:13px!important;font-weight:500!important}
+ header{
+  position:relative!important;top:auto!important;height:248px!important;min-height:248px!important;
+  margin:0!important;padding:0!important;background:#00242D!important;
+ }
+ header .head{
+  position:absolute!important;top:0!important;left:50%!important;transform:translateX(-50%)!important;
+  width:85%!important;max-width:1540px!important;height:154px!important;margin:0!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:18px!important;padding:0!important;box-sizing:border-box!important;z-index:45!important;
+ }
+ header .head>.logo-brand{
+  flex:0 0 330px!important;width:330px!important;max-width:330px!important;
+  height:112px!important;max-height:112px!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;overflow:visible!important;transform:none!important;
+ }
+ header .head>.logo-brand img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:contain!important;object-position:left center!important;
+ }
+ header .head>.call,header .head>.refer-cta{
+  position:relative!important;top:auto!important;right:auto!important;left:auto!important;
+  transform:none!important;flex:0 0 225px!important;width:225px!important;min-width:225px!important;
+  height:50px!important;margin:0!important;padding:0 14px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  border-radius:8px!important;white-space:nowrap!important;font-size:14px!important;font-weight:800!important;
+  z-index:46!important;
+ }
+ header .head>.call{margin-left:auto!important;background:#ffdf3d!important;color:#07172e!important}
+ header .head>.refer-cta{background:#10A7A1!important;color:#fff!important}
+ header nav{
+  position:absolute!important;top:154px!important;left:50%!important;transform:translateX(-50%)!important;
+  width:88%!important;max-width:1600px!important;height:78px!important;margin:0!important;
+  background:#061747!important;z-index:43!important;box-shadow:none!important;
+ }
+ header nav .navlinks{
+  width:100%!important;height:78px!important;min-height:78px!important;
+  display:flex!important;align-items:stretch!important;flex-wrap:nowrap!important;
+  justify-content:flex-start!important;gap:0!important;padding:0 18px!important;box-sizing:border-box!important;
+ }
+ header nav .navlinks>a:not(.nav-refer),header nav .navlinks>.drop>button{
+  display:flex!important;align-items:center!important;white-space:nowrap!important;
+  padding:0 clamp(12px,1.4vw,24px)!important;font-size:13px!important;font-weight:800!important;
+  letter-spacing:.35px!important;text-transform:uppercase!important;color:#fff!important;
+ }
+ header nav .navlinks .nav-refer{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  margin:0 14px 0 auto!important;padding:0 18px!important;white-space:nowrap!important;
+  font-size:16px!important;font-weight:900!important;letter-spacing:.7px!important;
+  color:#ffdf3d!important;
+ }
+ .hero{min-height:calc(100vh - 248px)!important;height:auto!important;background-position:center!important;background-size:cover!important}
+ body .hero>.herotext.wrap{
+  width:85%!important;max-width:1540px!important;margin:0 auto!important;
+  padding-top:34px!important;padding-bottom:70px!important;position:relative!important;
+ }
+ body .hero>.herotext.wrap>label{
+  display:block!important;margin:0 0 10px!important;
+  font-size:12px!important;line-height:1.4!important;letter-spacing:2px!important;font-weight:800!important;
+ }
+ body .hero>.herotext.wrap>.hero-kicker{display:none!important}
+ body .hero>.herotext.wrap>h1{
+  max-width:780px!important;margin:8px 0 18px!important;
+  font-size:clamp(54px,4.8vw,76px)!important;line-height:1.06!important;
+  letter-spacing:-1.8px!important;font-weight:700!important;
+ }
+ body .hero>.herotext.wrap>p{
+  max-width:760px!important;margin:0 0 20px!important;
+  font-size:18px!important;line-height:1.5!important;font-weight:600!important;
+ }
+ body .hero>.herotext.wrap>.actions{display:flex!important;gap:18px!important;margin-top:16px!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ body>.topbar .topflex{padding-left:285px!important;padding-right:385px!important;gap:12px!important}
+ header .head>.logo-brand{flex-basis:250px!important;width:250px!important}
+ header .head>.call,header .head>.refer-cta{flex-basis:185px!important;width:185px!important;min-width:185px!important;font-size:12px!important}
+ header nav .navlinks>a:not(.nav-refer),header nav .navlinks>.drop>button{padding-left:10px!important;padding-right:10px!important;font-size:11px!important}
+ header nav .navlinks .nav-refer{font-size:13px!important;padding:0 10px!important}
+}
+@media(max-width:900px){
+ body>.topbar{position:relative!important;height:auto!important;min-height:34px!important}
+ body>.topbar .topflex{height:34px!important;padding:0 10px!important;justify-content:center!important}
+ header{height:auto!important;min-height:0!important}
+ header .head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important;margin:0 auto!important}
+ header .head>.logo-brand{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+ header nav{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:100%!important}
+ body .hero>.herotext.wrap{padding-top:72px!important;padding-bottom:60px!important}
+ body .hero>.herotext.wrap>h1{font-size:clamp(38px,9vw,54px)!important;line-height:1.08!important}
+}
