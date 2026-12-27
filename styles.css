@@ -8674,3 +8674,20 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     background:#12464C!important;color:#E8C979!important;
   }
 }
+
+
+/* V94 — Anchor Services mega menu to the Services nav item, not the page edge */
+@media(min-width:901px){
+  body>nav>.navlinks{
+    position:relative!important;
+  }
+  body>nav>.navlinks>.drop:has(> .dropdown.service-mega){
+    position:relative!important;isolation:isolate!important;
+  }
+  body>nav>.navlinks>.drop:has(> .dropdown.service-mega)>.dropdown.service-mega{
+    position:absolute!important;left:0!important;right:auto!important;
+    top:100%!important;margin:0!important;
+    transform:none!important;translate:none!important;
+    z-index:30000!important;
+  }
+}
