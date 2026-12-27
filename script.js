@@ -12,7 +12,7 @@
   const pageName = (window.location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "").toLowerCase();
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
 
-  const nav = document.querySelector("body > nav");
+  const nav = document.querySelector("body > nav, header > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Declare before wiring the close button (avoids initialization error).
@@ -69,18 +69,18 @@
   document.addEventListener("click", event => {
     if (window.innerWidth <= 900 && nav?.classList.contains("mobile-open")) {
       const target = event.target;
-      if (target instanceof Element && !target.closest("header, body > nav")) closeMobileMenu();
+      if (target instanceof Element && !target.closest("header, body > nav, header > nav")) closeMobileMenu();
     }
   });
 
-  document.querySelectorAll("body > nav .drop > button").forEach(button => {
+  document.querySelectorAll("body > nav, header > nav .drop > button").forEach(button => {
     button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", event => {
       event.preventDefault();
       event.stopPropagation();
       const parent = button.parentElement;
       const wasOpen = parent.classList.contains("open") && parent.dataset.menuOpen === "true";
-      document.querySelectorAll("body > nav .drop").forEach(item => {
+      document.querySelectorAll("body > nav, header > nav .drop").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.dataset.menuOpen = "false";
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
@@ -101,8 +101,8 @@
   });
 
   document.addEventListener("click", event => {
-    if (event.target instanceof Element && !event.target.closest("body > nav .drop")) {
-      document.querySelectorAll("body > nav .drop.open").forEach(item => {
+    if (event.target instanceof Element && !event.target.closest("body > nav, header > nav .drop")) {
+      document.querySelectorAll("body > nav, header > nav .drop.open").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
       });
@@ -147,7 +147,7 @@
   });
 
 
-  document.querySelectorAll("body > nav .subdrop-trigger").forEach(link => {
+  document.querySelectorAll("body > nav, header > nav .subdrop-trigger").forEach(link => {
     link.addEventListener("click", event => {
       if (window.innerWidth <= 900) {
         const parent = link.parentElement;
@@ -160,7 +160,7 @@
   });
   // Keep the selected service highlighted after navigation.
   const currentPath = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
-  document.querySelectorAll("body > nav a[href]").forEach(link => {
+  document.querySelectorAll("body > nav, header > nav a[href]").forEach(link => {
     const rawHref = link.getAttribute("href") || "";
     const linkPath = rawHref.split("#")[0].split("?")[0].split("/").pop().toLowerCase();
     if (linkPath && linkPath === currentPath) {
@@ -169,7 +169,7 @@
     }
   });
 
-  document.querySelectorAll("body > nav a").forEach(link => {
+  document.querySelectorAll("body > nav, header > nav a").forEach(link => {
     link.addEventListener("click", () => {
       if (window.innerWidth <= 900 && (!link.classList.contains("subdrop-trigger") || link.parentElement?.classList.contains("open"))) {
         nav?.classList.remove("mobile-open");
@@ -287,7 +287,7 @@ document.addEventListener("DOMContentLoaded", function () {
 /* Keep the header in its original layout on page load; pin only the menu after scrolling. */
 (function(){
  function setupScrollNavigation(){
-  var nav=document.querySelector("body > nav");
+  var nav=document.querySelector("body > nav, header > nav");
   if(!nav || nav.dataset.scrollPinReady==="1") return;
   nav.dataset.scrollPinReady="1";
   var threshold=nav.getBoundingClientRect().top+window.pageYOffset;
