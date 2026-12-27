@@ -6519,3 +6519,41 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > nav.nav-scroll-fixed { position: sticky !important; top: 0 !important; transform: none !important; }
 }
 /* END HOME HEADER ALIGNMENT */
+
+
+/* SHAMS LOGO CONTRAST: light brand plate for clear visibility on dark header */
+body > header > .head > .logo-brand,
+body > nav > .mobile-menu-brand {
+  background: #F7F8F4 !important;
+  border: 1px solid rgba(232,184,62,.72) !important;
+  border-radius: 12px !important;
+  padding: 7px 10px !important;
+  box-shadow: 0 3px 14px rgba(0,0,0,.18) !important;
+  overflow: hidden !important;
+}
+body > header > .head > .logo-brand img,
+body > nav > .mobile-menu-brand img {
+  background: transparent !important;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  object-fit: contain !important;
+}
+@media (min-width: 1351px) {
+  body > header > .head > .logo-brand {
+    height: 128px !important;
+    padding: 7px 10px !important;
+  }
+}
+@media (min-width: 901px) and (max-width: 1350px) {
+  body > header > .head > .logo-brand {
+    padding: 7px 10px !important;
+  }
+}
+@media (max-width: 900px) {
+  body > header > .head > .logo-brand {
+    height: 82px !important;
+    padding: 5px 8px !important;
+    border-radius: 10px !important;
+  }
+}
