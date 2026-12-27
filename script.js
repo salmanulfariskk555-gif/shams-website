@@ -165,15 +165,25 @@
       panels.forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
     };
     if (window.innerWidth > 900 && cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
-    cats.forEach(button => button.addEventListener("click", () => {
-      if (window.innerWidth <= 900 && button.classList.contains("active")) {
-        button.classList.remove("active");
-        button.setAttribute("aria-expanded", "false");
-        panels.forEach(panel => panel.classList.remove("active"));
-      } else {
-        activate(button);
-      }
-    }));
+    // Desktop: moving over a category switches the adjacent service list.
+    // Touch/mobile: category selection remains click/tap based.
+    cats.forEach(button => {
+      button.addEventListener("mouseenter", () => {
+        if (window.innerWidth > 900) activate(button);
+      });
+      button.addEventListener("focus", () => {
+        if (window.innerWidth > 900) activate(button);
+      });
+      button.addEventListener("click", () => {
+        if (window.innerWidth <= 900 && button.classList.contains("active")) {
+          button.classList.remove("active");
+          button.setAttribute("aria-expanded", "false");
+          panels.forEach(panel => panel.classList.remove("active"));
+        } else {
+          activate(button);
+        }
+      });
+    });
   });
 
 
