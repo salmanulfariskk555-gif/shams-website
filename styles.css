@@ -7632,3 +7632,38 @@ body>main .hero .hero-kicker{
   body>main h1,body>main h2,body>main h3{overflow-wrap:anywhere!important;word-break:normal!important}
   body>main .hero>.herotext.wrap{padding-top:54px!important;padding-bottom:44px!important}
 }
+
+/* SHAMS CONTENT VISIBILITY V76 — override legacy high-specificity hero-kicker hide rules */
+html body .hero>.herotext.wrap>.hero-kicker,
+html body main .hero .hero-kicker,
+html body main .page-hero .hero-kicker{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  position:relative!important;
+  clip:auto!important;
+  clip-path:none!important;
+  width:auto!important;
+  height:auto!important;
+  overflow:visible!important;
+  color:#e8c46a!important;
+  -webkit-text-fill-color:#e8c46a!important;
+  font-family:"Manrope","DM Sans",sans-serif!important;
+  font-size:clamp(12px,1.1vw,15px)!important;
+  font-weight:800!important;
+  line-height:1.5!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+  margin:0 0 12px!important;
+}
+html body main h1,html body main h2,html body main h3{
+  font-family:"Manrope","DM Sans",sans-serif!important;
+  text-wrap:pretty;
+}
+@media(max-width:900px){
+  html body .hero>.herotext.wrap>.hero-kicker,
+  html body main .hero .hero-kicker,
+  html body main .page-hero .hero-kicker{
+    font-size:12px!important;letter-spacing:.1em!important;
+  }
+}
