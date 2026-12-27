@@ -6889,3 +6889,117 @@ body > header > .head > .topbar .contact-item a {
   body > header > .head > .topbar .contact-item small,
   body > header > .head > .topbar .contact-item b { color:#F4F2EC !important; }
 }
+
+
+/* ABOUT / WHO WE ARE — refined typography and editorial layout */
+#about.intro {
+  padding: clamp(56px, 6vw, 82px) 0 !important;
+  background: linear-gradient(135deg, #EEF2F0 0%, #E6ECE9 100%) !important;
+}
+#about.intro > .wrap.twocol {
+  width: min(1320px, calc(100% - 72px)) !important;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr) !important;
+  gap: clamp(38px, 5vw, 76px) !important;
+  align-items: center !important;
+}
+#about.intro .photo {
+  height: clamp(360px, 37vw, 500px) !important;
+  min-width: 0 !important;
+  border-radius: 3px !important;
+  overflow: visible !important;
+  isolation: isolate !important;
+}
+#about.intro .photo::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 12px -12px -12px 12px !important;
+  border: 1px solid rgba(16,167,161,.5) !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+}
+#about.intro .photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 3px !important;
+  box-shadow: 0 22px 55px rgba(0,43,48,.16) !important;
+}
+#about.intro .photo > b {
+  left: -22px !important;
+  bottom: 24px !important;
+  padding: 17px 26px !important;
+  min-width: 220px !important;
+  background: #002B30 !important;
+  border-left: 4px solid #E8B83E !important;
+  border-radius: 0 3px 3px 0 !important;
+  box-shadow: 0 12px 28px rgba(0,20,24,.22) !important;
+  color: #F4F5F2 !important;
+  font: 800 23px/1.15 Manrope, sans-serif !important;
+  letter-spacing: -.5px !important;
+}
+#about.intro .photo > b small {
+  margin-top: 5px !important;
+  color: #D8DEDF !important;
+  font: 500 12px/1.5 "DM Sans", sans-serif !important;
+  letter-spacing: .1px !important;
+}
+#about.intro .eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  color: #087F7A !important;
+  font: 800 11px/1.4 "DM Sans", sans-serif !important;
+  letter-spacing: 2.1px !important;
+  margin-bottom: 4px !important;
+}
+#about.intro h2 {
+  max-width: 610px !important;
+  margin: 16px 0 22px !important;
+  color: #002B30 !important;
+  font: 800 clamp(38px, 4.1vw, 56px)/1.12 Manrope, sans-serif !important;
+  letter-spacing: -1.9px !important;
+  text-wrap: balance !important;
+}
+#about.intro h2 em {
+  color: #B58A25 !important;
+  font-style: normal !important;
+}
+#about.intro .twocol > div:last-child > p {
+  max-width: 610px !important;
+  margin: 0 0 16px !important;
+  color: #53666A !important;
+  font: 400 15px/1.9 "DM Sans", sans-serif !important;
+  letter-spacing: .05px !important;
+}
+#about.intro .textlink {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 12px !important;
+  padding: 0 0 5px !important;
+  color: #078F89 !important;
+  border-bottom: 1px solid #10A7A1 !important;
+  font: 700 14px/1.5 "DM Sans", sans-serif !important;
+  letter-spacing: .1px !important;
+  transition: color .2s ease, gap .2s ease !important;
+}
+#about.intro .textlink:hover { color: #A77D20 !important; gap: 13px !important; }
+@media (max-width: 900px) {
+  #about.intro { padding: 54px 0 !important; }
+  #about.intro > .wrap.twocol {
+    width: min(100% - 40px, 650px) !important;
+    grid-template-columns: 1fr !important;
+    gap: 38px !important;
+  }
+  #about.intro .photo { height: clamp(270px, 65vw, 410px) !important; }
+  #about.intro .photo > b { left: -8px !important; bottom: 16px !important; }
+  #about.intro h2 { font-size: clamp(35px, 8vw, 46px) !important; letter-spacing: -1.3px !important; }
+  #about.intro .twocol > div:last-child > p { font-size: 14px !important; line-height: 1.85 !important; }
+}
+@media (max-width: 480px) {
+  #about.intro > .wrap.twocol { width: calc(100% - 32px) !important; }
+  #about.intro .photo { height: 260px !important; }
+  #about.intro .photo::after { inset: 8px -7px -8px 7px !important; }
+  #about.intro .photo > b { min-width: 190px !important; padding: 13px 18px !important; font-size: 20px !important; }
+  #about.intro .photo > b small { font-size: 11px !important; }
+}
