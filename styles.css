@@ -4909,3 +4909,20 @@ header nav .mobile-menu-brand{display:none!important}
  header .head>.call{display:none!important}
  .hero .herotext{padding-top:90px!important}
 }
+
+
+/* Live screenshot alignment fix */
+@media(min-width:901px){
+ body>.topbar .topflex{width:85%!important;max-width:1540px!important;margin:0 auto!important;box-sizing:border-box!important;padding-left:410px!important;padding-right:480px!important;display:flex!important;justify-content:space-between!important;gap:12px!important;height:82px!important;align-items:center!important}
+ body>.topbar .topflex .contact-item{flex:0 0 auto!important}
+ header .head{width:85%!important;max-width:1540px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important}
+ header .head>.logo-brand{flex:0 0 330px!important;width:330px!important}
+ header .head>.call,header .head>.refer-cta{flex:0 0 210px!important;width:210px!important;min-width:210px!important}
+ .hero .herotext{padding-top:55px!important}
+ .hero .herotext>label,.hero .hero-kicker{margin-top:0!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ body>.topbar .topflex{padding-left:300px!important;padding-right:410px!important}
+ header .head>.logo-brand{flex-basis:260px!important;width:260px!important}
+ header .head>.call,header .head>.refer-cta{flex-basis:175px!important;width:175px!important;min-width:175px!important}
+}
