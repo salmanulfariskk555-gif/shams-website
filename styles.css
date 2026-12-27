@@ -4831,3 +4831,24 @@ header nav .mobile-menu-brand{display:none!important}
  body>.topbar .topflex .contact-item{display:inline-flex!important;align-items:center!important;gap:5px!important}
  body>.topbar .topflex .contact-item small{display:none!important}
 }
+
+
+/* Visible Refer & Earn navigation item, inspired by reference but branded for SHAMS */
+@media(min-width:901px){
+ header nav .navlinks{display:flex!important;align-items:stretch!important}
+ header nav .navlinks .navcta{margin-left:auto!important;margin-right:20px!important;white-space:nowrap!important}
+ header nav .navlinks .nav-refer{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 auto!important;margin:0 26px 0 0!important;padding:0 8px!important;
+  color:#E8B83E!important;font-size:13px!important;font-weight:900!important;
+  letter-spacing:.65px!important;text-transform:uppercase!important;white-space:nowrap!important;
+ }
+ header nav .navlinks .nav-refer:hover{color:#fff!important}
+}
+@media(max-width:900px){
+ header nav .navlinks .nav-refer{
+  display:flex!important;align-items:center!important;min-height:48px!important;
+  color:#E8B83E!important;font-weight:800!important;text-transform:uppercase!important;
+  padding:0 18px!important;
+ }
+}
