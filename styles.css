@@ -5266,3 +5266,34 @@ header nav .mobile-menu-brand{display:none!important}
  body>.topbar .topflex>.contact-item a{font-size:11px!important}
  body>.topbar .topflex>.contact-item small{font-size:11px!important}
 }
+
+
+/* Topbar contacts: independent centered strip between logo and action buttons */
+@media(min-width:901px){
+ body>.topbar{position:absolute!important;inset:0 0 auto 0!important;width:100%!important;height:154px!important;z-index:44!important;pointer-events:none!important}
+ body>.topbar>.topflex{
+  position:absolute!important;left:35%!important;right:36%!important;top:0!important;
+  width:auto!important;height:154px!important;margin:0!important;padding:0!important;
+  display:grid!important;grid-template-columns:145px 170px 110px!important;
+  column-gap:12px!important;align-items:center!important;justify-content:stretch!important;
+  box-sizing:border-box!important;pointer-events:auto!important;
+ }
+ body>.topbar>.topflex>.contact-item{
+  display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;
+  gap:8px!important;width:auto!important;min-width:0!important;max-width:none!important;
+  margin:0!important;padding:0!important;white-space:nowrap!important;transform:none!important;
+  font-size:13px!important;line-height:1.25!important;
+ }
+ body>.topbar>.topflex>.contact-item>b{display:block!important;flex:0 0 20px!important;width:20px!important;text-align:center!important}
+ body>.topbar>.topflex>.contact-item>span{
+  display:flex!important;flex-direction:column!important;gap:4px!important;
+  min-width:0!important;white-space:nowrap!important;line-height:1.25!important;
+ }
+ body>.topbar>.topflex>.contact-item a{display:block!important;font-size:13px!important;white-space:nowrap!important}
+ body>.topbar>.topflex>.contact-item small{display:block!important;font-size:12px!important;white-space:nowrap!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ body>.topbar>.topflex{left:31%!important;right:36%!important;grid-template-columns:125px 145px 95px!important;column-gap:8px!important}
+ body>.topbar>.topflex>.contact-item a{font-size:11px!important}
+ body>.topbar>.topflex>.contact-item small{font-size:11px!important}
+}
