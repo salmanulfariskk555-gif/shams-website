@@ -12,7 +12,7 @@
   const pageName = (window.location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "").toLowerCase();
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
 
-  const nav = document.querySelector("header nav");
+  const nav = document.querySelector("body > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Declare before wiring the close button (avoids initialization error).
@@ -261,7 +261,7 @@ document.addEventListener("DOMContentLoaded", function () {
 /* Keep the header in its original layout on page load; pin only the menu after scrolling. */
 (function(){
  function setupScrollNavigation(){
-  var nav=document.querySelector("header nav");
+  var nav=document.querySelector("body > nav");
   if(!nav || nav.dataset.scrollPinReady==="1") return;
   nav.dataset.scrollPinReady="1";
   var threshold=nav.getBoundingClientRect().top+window.pageYOffset;
