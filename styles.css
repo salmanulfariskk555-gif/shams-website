@@ -5454,3 +5454,30 @@ body .setup-type:nth-child(3) .setup-copy:before{
 body .setup-copy h2{color:#F7FAF9!important}
 body .setup-copy p{color:rgba(242,248,246,.9)!important}
 body .setup-copy>a{border-color:rgba(232,184,62,.78)!important;color:#F2C75A!important}
+
+
+/* STICKY PRIMARY NAV — keep the menu accessible while the page scrolls */
+@media (min-width:901px){
+ html body header nav{
+  position:sticky!important;
+  top:0!important;
+  left:auto!important;
+  right:auto!important;
+  transform:none!important;
+  width:88%!important;
+  max-width:1600px!important;
+  margin:0 auto!important;
+  z-index:9999!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.22)!important;
+ }
+ html body header nav .navlinks{position:relative!important}
+}
+@media (max-width:900px){
+ html body header nav{
+  position:sticky!important;
+  top:0!important;
+  z-index:9999!important;
+  width:100%!important;
+  margin:0!important;
+ }
+}
