@@ -7909,3 +7909,209 @@ main :is(.detail-list,.directory-grid,.cards,.offer-grid,.ref-offer-grid,.popula
   main h2,.page-content h2{font-size:clamp(25px,7vw,32px)!important}
   main p{font-size:15px!important;line-height:1.7!important}
 }
+
+
+/* SHAMS COHESIVE COLOUR SYSTEM V81 — unified section, text and card palette */
+:root{
+  --shams-navy:#071A32;
+  --shams-navy-soft:#0A2238;
+  --shams-teal:#0D3940;
+  --shams-teal-soft:#12464C;
+  --shams-gold:#D9AD52;
+  --shams-gold-soft:#E8C979;
+  --shams-text:#C3D0D2;
+  --shams-heading:#F1E2BD;
+  --shams-border:rgba(217,173,82,.24);
+  --shams-card:linear-gradient(145deg,#103943 0%,#0B2D39 100%);
+}
+html{background:var(--shams-navy)!important}
+body{background:var(--shams-navy)!important;color:var(--shams-text)!important}
+body>main{background:var(--shams-navy)!important;color:var(--shams-text)!important}
+
+/* Shared readable text colours — remove accidental multi-colour lettering. */
+body>main p,body>main li,body>main small,
+body>main .page-content p,body>main .page-content li,
+body>main .sectionhead>p,body>main .intro p,
+body>main .steps p,body>main .cards p{
+  color:var(--shams-text)!important;
+}
+body>main h1,body>main h2,body>main h3,
+body>main h4,body>main h5,body>main h6,
+body>main .page-content h2,body>main .page-content h3,
+body>main .sectionhead h2,body>main .ref-section-title h2{
+  color:var(--shams-heading)!important;
+}
+body>main h1 em,body>main h2 em,body>main h3 em,
+body>main .page-hero h1 em{
+  color:var(--shams-gold-soft)!important;
+  -webkit-text-fill-color:var(--shams-gold-soft)!important;
+}
+body>main .eyebrow,body>main .hero-kicker,
+body>main .ref-section-title>span,body>main .offer-tag,
+body>main .offer-grid article>span,body>main .resources-grid small{
+  color:var(--shams-gold-soft)!important;
+}
+body>main a:not(.goldbtn):not(.outlinebtn):not(.call):not(.refer-cta){
+  color:#78D1C8;
+}
+body>main a:not(.goldbtn):not(.outlinebtn):not(.call):not(.refer-cta):hover{
+  color:var(--shams-gold-soft)!important;
+}
+
+/* Homepage: alternating deep navy and teal sections, never stark white. */
+body>main>.intro.section,
+body>main>.service-directory,
+body>main>.resources,
+body>main>.faq{
+  background:linear-gradient(135deg,#092638 0%,#0A3039 100%)!important;
+}
+body>main>.services,
+body>main>.offers,
+body>main>.partner-section,
+body>main>.contact,
+body>main>.ref-offers{
+  background:linear-gradient(135deg,#0D3940 0%,#0A2B38 100%)!important;
+}
+body>main>.why,
+body>main>.calculator{
+  background:linear-gradient(135deg,#071A32 0%,#0A2938 100%)!important;
+  color:var(--shams-text)!important;
+}
+body>main>.setup-types{background:var(--shams-navy)!important}
+body>main>.page-content{
+  background:linear-gradient(135deg,#092638 0%,#0D3940 100%)!important;
+  color:var(--shams-text)!important;
+}
+body>main>.page-hero{
+  color:#F5F7FA!important;
+  background-color:var(--shams-navy)!important;
+}
+body>main>.page-hero h1{color:#F5F7FA!important}
+body>main>.page-hero p,body>main>.page-hero .crumb{color:#D5E0E2!important}
+body>main>.cta-band{
+  background:linear-gradient(110deg,#071A32,#0D3940)!important;
+  color:#F5F7FA!important;
+}
+body>main>.cta-band h2{color:var(--shams-heading)!important}
+
+/* Cards, directory panels, sidebars and FAQ panels. */
+body>main :is(.cards article,.directory-grid article,.offer-grid article,
+.resources-grid article,.ref-offer-grid article,.detail-list article,
+.sidebox,.offer-panel,.faq-list details,.partner-section .steps article,
+.catalog-list a,.plain-form){
+  background:var(--shams-card)!important;
+  color:var(--shams-text)!important;
+  border:1px solid var(--shams-border)!important;
+  border-top:2px solid var(--shams-gold)!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.14)!important;
+}
+body>main :is(.cards article h3,.directory-grid h3,
+.offer-grid h3,.resources-grid h3,.ref-offer-grid h3,
+.detail-list h3,.sidebox h3,.faq-list summary,
+.partner-section .steps h3,.catalog-list a){
+  color:var(--shams-heading)!important;
+}
+body>main :is(.cards article>b,.steps article>b,.points p>b){
+  color:var(--shams-gold-soft)!important;
+}
+body>main :is(.cards article i,.details>a,.details>p,.textlink,
+.directory-grid a,.offer-grid a,.resources-grid a,.sidebox a){
+  color:var(--shams-gold-soft)!important;
+}
+body>main :is(.cards article,.directory-grid article,.offer-grid article,
+.resources-grid article,.ref-offer-grid article,.detail-list article,
+.sidebox,.faq-list details) p{
+  color:var(--shams-text)!important;
+}
+
+/* Forms: consistent dark surfaces with clear field boundaries and focus. */
+body>main form:not(.plain-form){
+  background:linear-gradient(145deg,#103943,#0A2D39)!important;
+  color:var(--shams-text)!important;
+  border:1px solid var(--shams-border)!important;
+  box-shadow:0 16px 36px rgba(0,0,0,.18)!important;
+}
+body>main form h3{color:var(--shams-heading)!important}
+body>main form label{color:#E2E9E8!important}
+body>main :is(input,select,textarea){
+  background:#071F30!important;
+  color:#F3F6F5!important;
+  border:1px solid rgba(195,208,210,.30)!important;
+  border-radius:5px;
+}
+body>main :is(input,select,textarea)::placeholder{color:#91A5A8!important;opacity:1}
+body>main :is(input,select,textarea):focus{
+  border-color:var(--shams-gold)!important;
+  box-shadow:0 0 0 3px rgba(217,173,82,.13)!important;
+}
+body>main select option{background:#0B2938!important;color:#F3F6F5!important}
+body>main .goldbtn{
+  background:linear-gradient(135deg,#E8C979,#D9AD52)!important;
+  color:#102334!important;
+  border:1px solid #E8C979!important;
+  font-weight:800!important;
+}
+body>main .goldbtn:hover{background:#F0D58F!important;color:#071A32!important}
+body>main .outlinebtn{
+  color:#F3F6F5!important;
+  border-color:rgba(232,201,121,.75)!important;
+}
+
+/* Header dropdowns and nested navigation use the same dark SHAMS palette. */
+body>nav,body>header nav{background:#071A32!important}
+body>nav .dropdown,body>header nav .dropdown,
+body>nav .sub,body>header nav .sub,
+body>nav .subdropdown,body>header nav .subdropdown{
+  background:#0A2938!important;
+  border-color:var(--shams-gold)!important;
+  box-shadow:0 18px 38px rgba(0,0,0,.34)!important;
+}
+body>nav .dropdown a,body>header nav .dropdown a,
+body>nav .nested>button,body>header nav .nested>button,
+body>nav .subdropdown a,body>header nav .subdropdown a{
+  background:transparent!important;
+  color:#E0E9E8!important;
+}
+body>nav .dropdown a:hover,body>header nav .dropdown a:hover,
+body>nav .nested>button:hover,body>header nav .nested>button:hover,
+body>nav .subdropdown a:hover,body>header nav .subdropdown a:hover{
+  background:#12464C!important;color:var(--shams-gold-soft)!important;
+}
+body>nav .service-mega,body>header nav .service-mega,
+body>nav .mega-cats,body>header nav .mega-cats,
+body>nav .mega-panels,body>header nav .mega-panels{
+  background:#071A32!important;
+}
+body>nav .mega-cat,body>header nav .mega-cat,
+body>nav .mega-panel a,body>header nav .mega-panel a{
+  color:#E0E9E8!important;
+}
+body>nav .mega-cat:hover,body>nav .mega-cat.active,
+body>header nav .mega-cat:hover,body>header nav .mega-cat.active,
+body>nav .mega-panel a:hover,body>header nav .mega-panel a:hover{
+  background:#12464C!important;color:var(--shams-gold-soft)!important;
+}
+body>nav .mega-panel a,body>header nav .mega-panel a{
+  border-bottom-color:rgba(217,173,82,.16)!important;
+}
+
+/* Keep the existing SHAMS logo artwork untouched and preserve footer branding. */
+footer.shams-site-footer{background:#061629!important;color:#C3D0D2!important}
+footer.shams-site-footer :is(h3,strong){color:var(--shams-heading)!important}
+footer.shams-site-footer p,footer.shams-site-footer a{color:#C3D0D2}
+footer.shams-site-footer a:hover{color:var(--shams-gold-soft)!important}
+footer.shams-site-footer .shams-contact-card{
+  background:linear-gradient(145deg,#103943,#0A2938)!important;
+  border:1px solid var(--shams-border)!important;
+}
+footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
+@media(max-width:900px){
+  body>main>.setup-types{grid-template-columns:1fr!important}
+  body>main :is(.cards,.directory-grid,.offer-grid,.resources-grid,.ref-offer-grid,.detail-list){grid-template-columns:1fr!important}
+  body>main>.intro.section,body>main>.services,body>main>.service-directory,
+  body>main>.ref-offers,body>main>.partner-section,body>main>.why,
+  body>main>.contact,body>main>.offers,body>main>.calculator,
+  body>main>.resources,body>main>.faq,body>main>.page-content{
+    color:var(--shams-text)!important;
+  }
+}
