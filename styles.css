@@ -5020,3 +5020,78 @@ header nav .mobile-menu-brand{display:none!important}
  }
  body .hero>.herotext.wrap>.actions{margin-top:12px!important}
 }
+
+
+/* HOMEPAGE FINAL LAYOUT — align the header to one visual row and lift hero copy */
+@media(min-width:901px){
+ body>.topbar{
+  height:154px!important;
+  min-height:154px!important;
+ }
+ body>.topbar .topflex{
+  height:154px!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  padding-left:410px!important;
+  padding-right:480px!important;
+ }
+ body>.topbar .topflex .contact-item{
+  transform:translateY(34px)!important;
+ }
+ header .head>.call,
+ header .head>.refer-cta{
+  transform:translateY(-24px)!important;
+  z-index:45!important;
+ }
+ header .head>.logo-brand{
+  align-self:center!important;
+  transform:translateY(-5px)!important;
+ }
+ header nav{
+  top:170px!important;
+  height:78px!important;
+ }
+ header nav .navlinks{
+  min-height:78px!important;
+  height:78px!important;
+  align-items:stretch!important;
+ }
+ body .hero>.herotext.wrap{
+  padding-top:34px!important;
+  padding-bottom:54px!important;
+  margin-top:0!important;
+ }
+ body .hero>.herotext.wrap>label{
+  display:block!important;
+  margin:0 0 9px!important;
+  font-size:12px!important;
+  line-height:1.4!important;
+  letter-spacing:2px!important;
+ }
+ body .hero>.herotext.wrap>.hero-kicker{display:none!important}
+ body .hero>.herotext.wrap>h1{
+  max-width:820px!important;
+  margin:8px 0 16px!important;
+  font-size:clamp(54px,4.5vw,70px)!important;
+  line-height:1.07!important;
+  letter-spacing:-1.6px!important;
+ }
+ body .hero>.herotext.wrap>p{
+  max-width:700px!important;
+  margin:0 0 18px!important;
+  font-size:17px!important;
+  line-height:1.55!important;
+ }
+ body .hero>.herotext.wrap>.actions{margin-top:12px!important}
+}
+@media(min-width:901px) and (max-width:1250px){
+ body>.topbar .topflex{padding-left:300px!important;padding-right:410px!important}
+ body>.topbar .topflex .contact-item{transform:translateY(30px)!important}
+ header .head>.call,header .head>.refer-cta{transform:translateY(-18px)!important}
+}
+@media(max-width:900px){
+ body .hero>.herotext.wrap{padding-top:90px!important;padding-bottom:60px!important}
+ body .hero>.herotext.wrap>.hero-kicker{display:none!important}
+ body .hero>.herotext.wrap>label{display:block!important}
+ body .hero>.herotext.wrap>h1{margin-top:10px!important;line-height:1.08!important}
+}
