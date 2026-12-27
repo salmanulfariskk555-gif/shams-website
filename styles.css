@@ -7500,3 +7500,99 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
   body>nav.mobile-open>.navlinks>a,
   body>nav.mobile-open>.navlinks>.drop>button{min-height:50px!important;padding:12px 14px!important;font-size:14px!important}
 }
+
+
+/* SHAMS RESPONSIVE PASS V74 — shared mobile rules for every page */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;scroll-padding-top:76px}
+body{width:100%;max-width:100%;margin:0;overflow-x:clip}
+img,svg,video,canvas{max-width:100%;height:auto}
+iframe{max-width:100%}
+@media(max-width:900px){
+  body>main{width:100%!important;max-width:100%!important;overflow-x:clip!important}
+  body>main>section,body>main>article,body>main>.section{
+    width:100%!important;max-width:100%!important;
+    padding-left:20px!important;padding-right:20px!important;
+  }
+  body>main .wrap,body>main .container,body>main .inner{
+    width:100%!important;max-width:720px!important;
+    margin-left:auto!important;margin-right:auto!important;
+  }
+  body>main .twocol,body>main .threecol,body>main .fourcol,
+  body>main .cards,body>main .directory-grid,body>main .offer-grid,
+  body>main .resources-grid,body>main .popular-grid,body>main .points,
+  body>main .steps,body>main .detail-list,body>main .setup-types,
+  body>main .service-grid,body>main .feature-grid,body>main .benefit-grid,
+  body>main .pricing-grid,body>main .process-grid,body>main .why-grid{
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+    width:100%!important;max-width:100%!important;
+    gap:18px!important;align-items:stretch!important;
+  }
+  body>main .twocol>*,body>main .threecol>*,body>main .fourcol>*,
+  body>main .cards>*,body>main .directory-grid>*,body>main .offer-grid>*,
+  body>main .resources-grid>*,body>main .popular-grid>*,body>main .points>*,
+  body>main .steps>*,body>main .detail-list>*,body>main .setup-types>*{
+    width:100%!important;max-width:100%!important;min-width:0!important;
+    margin-left:0!important;margin-right:0!important;
+  }
+  body>main h1{font-size:clamp(30px,8vw,44px)!important;line-height:1.12!important;overflow-wrap:anywhere}
+  body>main h2{font-size:clamp(25px,6.5vw,35px)!important;line-height:1.2!important;overflow-wrap:anywhere}
+  body>main h3{font-size:clamp(19px,5vw,25px)!important;line-height:1.25!important}
+  body>main p,body>main li{overflow-wrap:anywhere}
+  body>main img{max-width:100%!important}
+  body>main .hero,body>main .page-hero,body>main .inner-hero{
+    min-height:0!important;height:auto!important;
+    padding-top:56px!important;padding-bottom:52px!important;
+    background-position:center!important;
+  }
+  body>main .hero .herotext,body>main .hero-content,body>main .hero-inner{
+    width:100%!important;max-width:100%!important;margin:0 auto!important;
+    padding-left:0!important;padding-right:0!important;
+  }
+  body>main .hero .actions,body>main .actions,body>main .button-row{
+    display:flex!important;flex-wrap:wrap!important;gap:12px!important;
+  }
+  body>main .actions>a,body>main .button-row>a{
+    max-width:100%!important;white-space:normal!important;text-align:center!important;
+  }
+  body>main form{width:100%!important;max-width:100%!important}
+  body>main form input,body>main form select,body>main form textarea,
+  body>main form button{max-width:100%!important;min-width:0!important}
+  body>main form .form-row,body>main form .form-grid{
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;
+  }
+  body>main table{width:100%!important;max-width:100%!important}
+  body>main :where(.table-wrap,.table-responsive,.overflow-table){max-width:100%!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch!important}
+  body>main .map,body>main iframe{width:100%!important}
+  footer.shams-site-footer .wrap.shams-footer-grid{
+    grid-template-columns:minmax(0,1fr)!important;width:calc(100% - 40px)!important;
+    gap:30px!important;
+  }
+  footer.shams-site-footer .shams-footer-contact{
+    grid-column:auto!important;transform:none!important;margin:0!important;width:100%!important;
+  }
+  footer.shams-site-footer .shams-contact-card{min-height:0!important;padding:24px 20px!important}
+  footer.shams-site-footer .wrap.shams-footer-bottom-inner{
+    width:calc(100% - 40px)!important;flex-direction:column!important;
+    align-items:flex-start!important;gap:12px!important;
+  }
+  footer.shams-site-footer .shams-footer-legal{justify-content:flex-start!important;gap:10px 16px!important}
+}
+@media(max-width:560px){
+  body>main>section,body>main>article,body>main>.section{
+    padding-left:16px!important;padding-right:16px!important;
+  }
+  body>main .wrap,body>main .container,body>main .inner{width:100%!important}
+  body>main .hero,body>main .page-hero,body>main .inner-hero{
+    padding-top:44px!important;padding-bottom:40px!important;
+  }
+  body>main .hero .actions,body>main .actions,body>main .button-row{flex-direction:column!important;align-items:stretch!important}
+  body>main .hero .actions>a,body>main .actions>a,body>main .button-row>a{
+    width:100%!important;max-width:100%!important;
+  }
+  body>main .setup-type{min-height:0!important;padding:24px 18px!important}
+  footer.shams-site-footer .shams-footer-logo{width:min(100%,280px)!important;height:86px!important}
+  footer.shams-site-footer .shams-footer-logo img{height:86px!important}
+  footer.shams-site-footer .shams-footer-social{flex-wrap:wrap!important;gap:10px!important}
+  footer.shams-site-footer .shams-footer-social a{flex-basis:40px!important;width:40px!important;height:40px!important;min-width:40px!important;max-width:40px!important;min-height:40px!important}
+}
