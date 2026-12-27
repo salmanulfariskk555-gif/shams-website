@@ -4724,3 +4724,69 @@ header nav .mobile-menu-brand{display:none!important}
  header nav .navlinks{height:auto!important;width:100%!important;padding:8px 16px 18px!important;display:flex!important;flex-direction:column!important}
  header nav .navlinks>a,header nav .navlinks>.drop>button{min-height:48px!important;color:#fff!important}
 }
+
+
+/* Final alignment correction after visual comparison with the reference screenshot */
+@media(min-width:901px){
+ body>.topbar{
+  position:absolute!important;z-index:35!important;top:22px!important;left:0!important;
+  transform:none!important;width:100%!important;background:transparent!important;
+ }
+ body>.topbar .topflex{
+  width:85%!important;max-width:1540px!important;margin:0 auto!important;
+  height:92px!important;padding:0 0 0 440px!important;
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  gap:34px!important;white-space:nowrap!important;font-size:13px!important;
+ }
+ body>.topbar .topflex span{display:block!important;color:#fff!important;font-weight:700!important;text-shadow:0 1px 5px #000!important}
+ body>.topbar .topflex span a{color:#fff!important}
+ body>.topbar .topflex>a:last-child{display:none!important}
+ header{
+  position:relative!important;top:auto!important;left:auto!important;width:100%!important;
+  height:248px!important;z-index:32!important;margin:0!important;
+  background:linear-gradient(90deg,rgba(0,25,31,.88),rgba(0,25,31,.52)),url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=90") center 43%/cover!important;
+ }
+ header .head{
+  position:absolute!important;top:22px!important;left:50%!important;transform:translateX(-50%)!important;
+  width:85%!important;max-width:1540px!important;height:110px!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:20px!important;
+ }
+ header .head>.logo-brand{
+  position:relative!important;left:auto!important;top:auto!important;transform:none!important;
+  display:flex!important;flex:0 0 330px!important;width:330px!important;max-width:330px!important;
+  height:112px!important;overflow:hidden!important;background:transparent!important;
+ }
+ header .head>.logo-brand img{
+  display:block!important;width:100%!important;height:100%!important;max-height:112px!important;
+  object-fit:contain!important;object-position:left center!important;filter:none!important;
+ }
+ header .head>.call,header .head>.refer-cta{
+  position:relative!important;top:auto!important;right:auto!important;left:auto!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 205px!important;min-width:205px!important;margin:0!important;
+  padding:15px 18px!important;border-radius:11px!important;
+  background:#10A7A1!important;color:#fff!important;font-size:13px!important;
+  font-weight:800!important;text-align:center!important;box-shadow:none!important;
+ }
+ header nav{
+  position:absolute!important;top:170px!important;left:50%!important;transform:translateX(-50%)!important;
+  width:88%!important;max-width:1600px!important;margin:0!important;
+  background:#061747!important;box-shadow:0 5px 25px #0003!important;z-index:36!important;
+ }
+ header nav .navlinks{height:78px!important;align-items:stretch!important;justify-content:flex-start!important}
+ header nav .navlinks>a,header nav .navlinks>.drop>button{
+  color:#fff!important;font-size:13px!important;font-weight:800!important;
+  letter-spacing:.45px!important;text-transform:uppercase!important;padding:0 22px!important;
+ }
+ header nav .navlinks>a:hover,header nav .navlinks>.drop>button:hover{color:#E8B83E!important}
+ header nav .navlinks .navcta{display:flex!important;margin:auto 20px auto auto!important;
+  background:#10A7A1!important;color:#fff!important;border-radius:5px!important;padding:14px 22px!important}
+}
+@media(max-width:900px){
+ header{height:auto!important;min-height:0!important;background:#00242D!important}
+ body>.topbar{position:relative!important;top:auto!important;left:auto!important;width:100%!important;background:#00242D!important}
+ body>.topbar .topflex{width:100%!important;height:34px!important;padding:0 10px!important;justify-content:center!important;gap:12px!important}
+ header .head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important}
+ header nav{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:100%!important;margin:0!important}
+}
