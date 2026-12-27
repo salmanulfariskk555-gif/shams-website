@@ -110,10 +110,36 @@
   });
 
   document.querySelectorAll(".service-mega").forEach(root => {
+    // Convert the service directory into an interactive category/detail menu.
+    const legacyGroups = [...root.querySelectorAll(":scope > .service-group")];
+    if (legacyGroups.length && !root.querySelector(":scope > .mega-cats")) {
+      const categories = document.createElement("div");
+      categories.className = "mega-cats";
+      const panelsWrap = document.createElement("div");
+      panelsWrap.className = "mega-panels";
+      legacyGroups.forEach((group, index) => {
+        const heading = group.querySelector("h4");
+        const label = heading?.textContent.trim() || "SERVICES";
+        const panelId = "service-panel-" + index;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "mega-cat";
+        button.dataset.panel = panelId;
+        button.setAttribute("aria-expanded", index === 0 ? "true" : "false");
+        button.textContent = label;
+        const panel = document.createElement("div");
+        panel.className = "mega-panel";
+        panel.id = panelId;
+        [...group.querySelectorAll("a")].forEach(link => panel.appendChild(link));
+        categories.appendChild(button);
+        panelsWrap.appendChild(panel);
+      });
+      root.replaceChildren(categories, panelsWrap);
+    }
     const cats = [...root.querySelectorAll(".mega-cat")];
     const panels = [...root.querySelectorAll(".mega-panel")];
     const activate = (button) => {
-      cats.forEach(item => item.classList.toggle("active", item === button));
+      cats.forEach(item => { item.classList.toggle("active", item === button); item.setAttribute("aria-expanded", String(item === button)); });
       panels.forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
     };
     if (cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
