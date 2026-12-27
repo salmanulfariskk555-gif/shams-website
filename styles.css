@@ -4852,3 +4852,27 @@ header nav .mobile-menu-brand{display:none!important}
   padding:0 18px!important;
  }
 }
+
+
+/* Desktop nav repair: remove crowding and place Refer & Earn at far right */
+@media(min-width:901px){
+ header nav{width:88%!important;max-width:1600px!important;left:50%!important;transform:translateX(-50%)!important}
+ header nav .navlinks{
+  width:100%!important;height:78px!important;min-width:0!important;
+  display:flex!important;flex-wrap:nowrap!important;align-items:stretch!important;
+  justify-content:flex-start!important;gap:0!important;padding:0 18px!important;
+ }
+ header nav .navlinks>a:not(.nav-refer),
+ header nav .navlinks>.drop>button{
+  flex:0 1 auto!important;min-width:0!important;white-space:nowrap!important;
+  padding-left:clamp(10px,1.15vw,20px)!important;
+  padding-right:clamp(10px,1.15vw,20px)!important;
+  font-size:clamp(11px,.82vw,13px)!important;
+ }
+ header nav .navlinks .nav-refer{
+  display:flex!important;flex:0 0 auto!important;margin-left:auto!important;
+  margin-right:10px!important;padding:0 12px!important;white-space:nowrap!important;
+  align-items:center!important;justify-content:center!important;
+ }
+ header nav .navlinks .navcta{display:none!important}
+}
