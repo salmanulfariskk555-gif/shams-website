@@ -147,8 +147,16 @@
       cats.forEach(item => { item.classList.toggle("active", item === button); item.setAttribute("aria-expanded", String(item === button)); });
       panels.forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
     };
-    if (cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
-    cats.forEach(button => button.addEventListener("click", () => activate(button)));
+    if (window.innerWidth > 900 && cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
+    cats.forEach(button => button.addEventListener("click", () => {
+      if (window.innerWidth <= 900 && button.classList.contains("active")) {
+        button.classList.remove("active");
+        button.setAttribute("aria-expanded", "false");
+        panels.forEach(panel => panel.classList.remove("active"));
+      } else {
+        activate(button);
+      }
+    }));
   });
 
 
