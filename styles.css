@@ -8583,3 +8583,94 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     color:#f1cf62!important;background:#0b3154!important;
   }
 }
+
+
+/* V93 — Stable two-column hover flyouts matching the supplied reference video */
+@media(min-width:901px){
+  body>nav .navlinks>.drop{position:relative!important}
+  body>nav .navlinks>.drop>.dropdown.company-menu{
+    position:absolute!important;top:100%!important;left:0!important;
+    display:none!important;overflow:visible!important;z-index:20000!important;
+    min-width:280px!important;
+  }
+  body>nav .navlinks>.drop.open>.dropdown.company-menu,
+  body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.company-menu,
+  body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.company-menu{
+    display:block!important;visibility:visible!important;opacity:1!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop{
+    position:relative!important;display:block!important;width:100%!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown{
+    display:none!important;position:absolute!important;left:calc(100% - 1px)!important;top:0!important;
+    width:360px!important;min-width:360px!important;max-width:420px!important;
+    max-height:70vh!important;overflow-y:auto!important;overflow-x:hidden!important;
+    margin:0!important;padding:0!important;background:#071b51!important;
+    border:0!important;border-top:3px solid #D9AD52!important;
+    box-shadow:0 12px 30px rgba(0,0,0,.3)!important;z-index:20010!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown,
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop.open>.subdropdown{
+    display:block!important;visibility:visible!important;opacity:1!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a{
+    display:block!important;padding:13px 18px!important;width:100%!important;
+    color:#F1E2BD!important;background:#071b51!important;
+    border-bottom:1px solid rgba(255,255,255,.12)!important;
+    font-size:14px!important;line-height:1.4!important;white-space:normal!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a:hover{
+    background:#0D3940!important;color:#E8C979!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega{
+    display:none!important;position:absolute!important;top:100%!important;left:0!important;
+    width:460px!important;min-width:460px!important;max-width:90vw!important;
+    grid-template-columns:235px 225px!important;align-items:stretch!important;
+    padding:0!important;margin:0!important;overflow:visible!important;z-index:20000!important;
+    background:#071b51!important;border:0!important;border-radius:0!important;
+    box-shadow:0 12px 30px rgba(0,0,0,.3)!important;
+  }
+  body>nav .navlinks>.drop.open>.dropdown.service-mega,
+  body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
+  body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{
+    display:grid!important;visibility:visible!important;opacity:1!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega>.mega-cats{
+    display:flex!important;flex-direction:column!important;width:235px!important;
+    background:#071b51!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-height:57px!important;padding:0 20px!important;margin:0!important;
+    color:#fff!important;background:#071b51!important;border:0!important;
+    border-bottom:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;
+    text-align:left!important;font:600 15px/1.35 "DM Sans",Arial,sans-serif!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:after{content:"›";font-size:24px;margin-left:12px}
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat.active,
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
+    background:#0D3940!important;color:#E8C979!important;box-shadow:inset 3px 0 #D9AD52!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega>.mega-panels{
+    display:block!important;width:225px!important;min-width:225px!important;
+    min-height:228px!important;padding:0!important;margin:0!important;
+    background:#0A2238!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel{
+    display:none!important;flex-direction:column!important;width:100%!important;
+    padding:0!important;margin:0!important;background:#0A2238!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel.active{display:flex!important}
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a{
+    display:flex!important;align-items:center!important;min-height:57px!important;
+    width:100%!important;padding:12px 18px!important;color:#fff!important;
+    background:#0A2238!important;border:0!important;
+    border-bottom:1px solid rgba(255,255,255,.12)!important;
+    font:600 14px/1.4 "DM Sans",Arial,sans-serif!important;
+    text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
+  }
+  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
+    background:#12464C!important;color:#E8C979!important;
+  }
+}
