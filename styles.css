@@ -8497,3 +8497,18 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
  }
  body>nav .company-menu>.subdrop>.subdropdown>a:hover{background:#0d3940!important;color:#f1d16c!important}
 }
+
+
+/* V89 — Reliable click + hover opening for top-level navigation dropdowns */
+@media(min-width:901px){
+ body>nav .navlinks>.drop>.dropdown{pointer-events:auto!important}
+ body>nav .navlinks>.drop.open>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
+ body>nav .navlinks>.drop.open>.dropdown.service-mega{display:grid!important}
+ body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown,
+ body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
+ body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
+ body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{display:grid!important}
+ body>nav .navlinks>.drop>.dropdown{z-index:10050!important}
+ body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
+ body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown{display:block!important;visibility:visible!important;opacity:1!important}
+}
