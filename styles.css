@@ -7331,3 +7331,50 @@ footer.shams-site-footer .shams-footer-social a[aria-label="TikTok"]{color:#111!
   footer.shams-site-footer .shams-footer-logo{height:92px!important;margin-bottom:18px!important}
   footer.shams-site-footer .shams-footer-logo img{height:92px!important;max-height:92px!important}
 }
+
+
+/* HOMEPAGE ALIGNMENT V72 — prevent desktop header and hero overflow */
+@media (min-width:901px) and (max-width:1450px){
+  html body>header{height:150px!important;min-height:150px!important}
+  html body>header>.head{
+    width:calc(100% - 64px)!important;max-width:1386px!important;
+    height:150px!important;min-height:150px!important;
+    grid-template-columns:minmax(205px,230px) minmax(250px,1fr) minmax(170px,190px) minmax(190px,215px)!important;
+    column-gap:12px!important;
+  }
+  html body>header>.head>.logo-brand{
+    width:100%!important;max-width:none!important;height:104px!important;
+  }
+  html body>header>.head>.topbar>.topflex{
+    grid-template-columns:1fr 1.1fr .8fr!important;gap:8px!important;
+  }
+  html body>header>.head>.topbar .contact-item{
+    gap:6px!important;font-size:12px!important;white-space:normal!important;
+  }
+  html body>header>.head>.topbar .contact-item a{font-size:12px!important}
+  html body>header>.head>.call,html body>header>.head>.refer-cta{
+    height:60px!important;padding:10px 12px!important;font-size:11px!important;
+    white-space:normal!important;text-align:center!important;line-height:1.25!important;
+  }
+  html body>main>.hero>.herotext{
+    width:calc(100% - 128px)!important;max-width:1240px!important;
+  }
+  html body>main>.hero>.herotext h1{font-size:clamp(48px,4.3vw,66px)!important}
+  html body>main>.hero>.herotext>p{max-width:720px!important;font-size:17px!important}
+}
+@media (min-width:901px) and (max-width:1100px){
+  html body>header>.head{grid-template-columns:190px minmax(220px,1fr) 155px 175px!important;column-gap:9px!important}
+  html body>header>.head>.logo-brand{height:88px!important}
+  html body>header>.head>.topbar>.topflex{grid-template-columns:1fr!important;gap:5px!important}
+  html body>header>.head>.topbar .contact-item:nth-child(3){display:none!important}
+  html body>nav>.navlinks{width:calc(100% - 32px)!important}
+  html body>nav>.navlinks>a,html body>nav>.navlinks>.drop>button{padding:0 9px!important;font-size:12px!important}
+  html body>main>.hero>.herotext{width:calc(100% - 80px)!important}
+}
+@media (min-width:1451px){
+  html body>main>.hero>.herotext{width:min(1500px,calc(100% - 160px))!important}
+}
+
+/* Keep footer brand mark visible and neatly scaled on every screen. */
+footer.shams-site-footer .shams-footer-logo{display:flex!important;align-items:center!important;justify-content:flex-start!important}
+footer.shams-site-footer .shams-footer-logo img{display:block!important;object-fit:contain!important;opacity:1!important;visibility:visible!important}
