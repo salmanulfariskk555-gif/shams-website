@@ -7788,3 +7788,51 @@ body:has(> main > .hero#home) .calculator form{
     padding:20px 16px!important;
   }
 }
+
+
+/* SHAMS LOGO CLARITY PASS — transparent artwork, crisp on dark header */
+html body>header>.head>.logo-brand,
+html body>nav>.mobile-menu-brand{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  overflow:visible!important;
+}
+html body>header>.head>.logo-brand img,
+html body>nav>.mobile-menu-brand img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:transparent!important;
+  filter:drop-shadow(0 2px 5px rgba(0,0,0,.32))!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html body>header>.head>.logo-brand{
+  width:clamp(210px,22vw,285px)!important;
+  max-width:285px!important;
+  height:92px!important;
+  min-width:0!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+@media(max-width:900px){
+  html body>header>.head>.logo-brand{
+    width:clamp(170px,42vw,230px)!important;
+    max-width:230px!important;
+    height:72px!important;
+  }
+}
+@media(max-width:520px){
+  html body>header>.head>.logo-brand{
+    width:clamp(150px,44vw,190px)!important;
+    max-width:190px!important;
+    height:62px!important;
+  }
+}
