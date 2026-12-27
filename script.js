@@ -283,3 +283,23 @@ document.addEventListener("DOMContentLoaded", function () {
  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",setupScrollNavigation);
  else setupScrollNavigation();
 })();
+
+/* SHAMS QUALITY PASS V75 — load premium typefaces where absent and avoid placeholder social destinations. */
+(function(){
+  if(!document.querySelector('link[href*="fonts.googleapis.com/css2?family=DM+Sans"]')){
+    const fontLink=document.createElement("link");
+    fontLink.rel="stylesheet";
+    fontLink.href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap";
+    document.head.appendChild(fontLink);
+  }
+  function cleanPlaceholderSocialLinks(){
+    document.querySelectorAll("footer .shams-footer-social a").forEach(function(link){
+      const url=(link.getAttribute("href")||"").replace(/\/$/,"");
+      if(["https://www.facebook.com","https://www.linkedin.com","https://www.youtube.com","https://www.tiktok.com"].includes(url)){
+        link.remove();
+      }
+    });
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",cleanPlaceholderSocialLinks,{once:true});
+  else cleanPlaceholderSocialLinks();
+})();
