@@ -34,7 +34,7 @@
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9";
+        mobileLogoImage.src = "SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
         mobileLogoImage.style.setProperty("background", "transparent", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
@@ -69,18 +69,18 @@
   document.addEventListener("click", event => {
     if (window.innerWidth <= 900 && nav?.classList.contains("mobile-open")) {
       const target = event.target;
-      if (target instanceof Element && !target.closest("header")) closeMobileMenu();
+      if (target instanceof Element && !target.closest("header, body > nav")) closeMobileMenu();
     }
   });
 
-  document.querySelectorAll("header nav .drop > button").forEach(button => {
+  document.querySelectorAll("body > nav .drop > button").forEach(button => {
     button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", event => {
       event.preventDefault();
       event.stopPropagation();
       const parent = button.parentElement;
       const wasOpen = parent.classList.contains("open") && parent.dataset.menuOpen === "true";
-      document.querySelectorAll("header nav .drop").forEach(item => {
+      document.querySelectorAll("body > nav .drop").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.dataset.menuOpen = "false";
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
@@ -101,8 +101,8 @@
   });
 
   document.addEventListener("click", event => {
-    if (event.target instanceof Element && !event.target.closest("header nav .drop")) {
-      document.querySelectorAll("header nav .drop.open").forEach(item => {
+    if (event.target instanceof Element && !event.target.closest("body > nav .drop")) {
+      document.querySelectorAll("body > nav .drop.open").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
       });
@@ -121,7 +121,7 @@
   });
 
 
-  document.querySelectorAll("header nav .subdrop-trigger").forEach(link => {
+  document.querySelectorAll("body > nav .subdrop-trigger").forEach(link => {
     link.addEventListener("click", event => {
       if (window.innerWidth <= 900) {
         const parent = link.parentElement;
@@ -134,7 +134,7 @@
   });
   // Keep the selected service highlighted after navigation.
   const currentPath = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
-  document.querySelectorAll("header nav a[href]").forEach(link => {
+  document.querySelectorAll("body > nav a[href]").forEach(link => {
     const rawHref = link.getAttribute("href") || "";
     const linkPath = rawHref.split("#")[0].split("?")[0].split("/").pop().toLowerCase();
     if (linkPath && linkPath === currentPath) {
@@ -143,7 +143,7 @@
     }
   });
 
-  document.querySelectorAll("header nav a").forEach(link => {
+  document.querySelectorAll("body > nav a").forEach(link => {
     link.addEventListener("click", () => {
       if (window.innerWidth <= 900 && (!link.classList.contains("subdrop-trigger") || link.parentElement?.classList.contains("open"))) {
         nav?.classList.remove("mobile-open");
@@ -238,7 +238,7 @@
 /* Use the complete SHAMS brand logo, including service descriptors and tagline. */
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".logo-brand img").forEach(function (logo) {
-    logo.src = "SHAMS-original-logo-transparent-HD.png?v=full-brand-20261226";
+    logo.src = "SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
     logo.alt = "SHAMS Business Services — Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business & Visa Services.";
     logo.style.filter = "none";
     logo.style.mixBlendMode = "normal";
