@@ -8691,3 +8691,43 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     z-index:30000!important;
   }
 }
+
+
+/* SHAMS visual refinement — preserve the navy/gold identity and original transparent logo artwork. */
+html body>header>.head>.logo-brand,
+html body>nav>.mobile-menu-brand{
+  background:linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)!important;
+  border:1px solid rgba(217,173,82,.72)!important;
+  border-radius:12px!important;
+  box-shadow:0 4px 15px rgba(0,0,0,.18)!important;
+  padding:7px 10px!important;
+  overflow:hidden!important;
+}
+html body>header>.head>.logo-brand img,
+html body>nav>.mobile-menu-brand img{
+  background:transparent!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+  opacity:1!important;
+  object-fit:contain!important;
+}
+html body>nav>.mobile-menu-brand{
+  margin:10px 12px 14px!important;
+  width:min(210px,72%)!important;
+  height:66px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+@media(max-width:900px){
+  html body>header>.head>.logo-brand{padding:5px 7px!important;border-radius:10px!important}
+  html body>nav>.mobile-menu-brand{height:58px!important}
+}
+/* Keep the expanded license list readable inside the two-column service menu. */
+.service-mega .mega-panels{max-height:min(72vh,430px);overflow-y:auto;overscroll-behavior:contain}
+.service-mega .mega-panel a{min-height:42px;display:flex;align-items:center;transition:background-color .18s ease,color .18s ease}
+/* Consistent, restrained movement for cards and calls to action; no theme or layout replacement. */
+main :is(.card,.service-card,.directory-grid article,.popular-grid article,.offer-panel){transition:transform .2s ease,box-shadow .2s ease}
+@media(hover:hover) and (pointer:fine){
+  main :is(.card,.service-card,.directory-grid article,.popular-grid article,.offer-panel):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(8,25,54,.10)}
+}
