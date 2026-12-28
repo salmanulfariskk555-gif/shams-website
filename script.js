@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-logo-visible-v97");
+    url.searchParams.set("v", "20261228-nav-align-v98");
     link.href = url.href;
   });
 
@@ -85,35 +85,7 @@
     if (menuButton) menuButton.textContent = "☰";
   }
 
-  // Reference-style mobile panel: SHAMS logo on the left, menu on the right.
-  if (nav && !nav.querySelector(".mobile-menu-brand")) {
-    const sourceLogo = document.querySelector("header .head .logo-brand");
-    if (sourceLogo) {
-      const mobileLogo = sourceLogo.cloneNode(true);
-      mobileLogo.classList.add("mobile-menu-brand");
-      mobileLogo.setAttribute("href", "/");
-      // Keep the transparent logo artwork, but place it on a warm light tile
-      // so it remains fully visible against the navy navigation background.
-      const mobileLogoImage = mobileLogo.querySelector("img");
-      if (mobileLogoImage) {
-        mobileLogoImage.src = "/SHAMS-original-logo-transparent-HD.png?v=20261228-logo-visible-v97";
-        mobileLogoImage.style.setProperty("background", "transparent", "important");
-        mobileLogoImage.style.setProperty("filter", "none", "important");
-        mobileLogoImage.style.setProperty("mix-blend-mode", "normal", "important");
-        mobileLogoImage.style.setProperty("opacity", "1", "important");
-        mobileLogoImage.style.setProperty("object-fit", "contain", "important");
-      }
-      mobileLogo.style.setProperty("background", "linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)", "important");
-      mobileLogo.style.setProperty("background-image", "linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)", "important");
-      mobileLogo.style.setProperty("border", "1px solid rgba(217,173,82,.72)", "important");
-      mobileLogo.style.setProperty("border-radius", "12px", "important");
-      mobileLogo.style.setProperty("box-shadow", "0 4px 15px rgba(0,0,0,.18)", "important");
-      mobileLogo.style.setProperty("padding", "7px 10px", "important");
-      mobileLogo.style.setProperty("opacity", "1", "important");
-      mobileLogo.prepend(document.createTextNode(""));
-      nav.prepend(mobileLogo);
-    }
-  }
+  // The desktop navigation uses the header logo only. Do not clone a second logo into the nav bar.
   if (nav && !nav.querySelector(".mobile-menu-close")) {
     const closeButton = document.createElement("button");
     closeButton.className = "mobile-menu-close";
