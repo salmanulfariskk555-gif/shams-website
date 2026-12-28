@@ -9565,3 +9565,87 @@ body header > nav > .wrap.navlinks{
     width:100%!important;
   }
 }
+
+
+/* SHAMS MOBILE MENU RELIABILITY FIX — keep the existing menu design, restore tap access on phones and tablets. */
+@media (max-width:900px){
+  body header .head>.hamb{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    position:relative!important;
+    z-index:10030!important;
+    width:44px!important;
+    height:44px!important;
+    min-width:44px!important;
+    padding:0!important;
+    border:0!important;
+    background:transparent!important;
+    color:var(--shams-heading,#F1E2BD)!important;
+    font-size:28px!important;
+    line-height:1!important;
+    cursor:pointer!important;
+    pointer-events:auto!important;
+    touch-action:manipulation!important;
+  }
+  body header>nav:not(.mobile-open){display:none!important}
+  body header>nav.mobile-open{display:block!important}
+}
+@media (min-width:641px) and (max-width:900px){
+  body header>nav.mobile-open{
+    position:fixed!important;
+    inset:0!important;
+    z-index:10020!important;
+    width:100vw!important;
+    height:100dvh!important;
+    max-height:100dvh!important;
+    overflow-y:auto!important;
+    padding:72px 7vw 28px!important;
+    background:#07164f!important;
+  }
+  body header>nav.mobile-open>.navlinks{
+    position:relative!important;
+    inset:auto!important;
+    width:min(100%,560px)!important;
+    height:auto!important;
+    max-height:calc(100dvh - 100px)!important;
+    margin:0 auto!important;
+    padding:0 0 24px!important;
+    overflow-y:auto!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+  }
+  body header>nav.mobile-open>.navlinks>a,
+  body header>nav.mobile-open>.navlinks>.drop>button{
+    width:100%!important;
+    min-height:50px!important;
+    height:auto!important;
+    justify-content:space-between!important;
+    color:#f5f7ff!important;
+    border-bottom:1px solid rgba(255,255,255,.13)!important;
+    background:transparent!important;
+  }
+  body header>nav.mobile-open>.mobile-menu-close{
+    display:flex!important;
+    position:fixed!important;
+    top:18px!important;
+    right:22px!important;
+    z-index:10031!important;
+    width:44px!important;
+    height:44px!important;
+    align-items:center!important;
+    justify-content:center!important;
+    border:0!important;
+    background:transparent!important;
+    color:#fff!important;
+    font:400 38px/1 Arial,sans-serif!important;
+  }
+  body header>nav.mobile-open .navlinks .drop.open>.dropdown{
+    display:block!important;
+    position:static!important;
+    width:100%!important;
+    max-height:none!important;
+    overflow:visible!important;
+  }
+}
