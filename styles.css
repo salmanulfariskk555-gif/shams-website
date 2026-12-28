@@ -9230,3 +9230,32 @@ header .head{margin-top:82px!important;position:relative!important}
 .shams-newyear-countdown{top:8px!important;left:50%!important;transform:translateX(-50%)!important;z-index:100!important}
 @media(max-width:900px){header .head{margin-top:62px!important}.shams-newyear-countdown{top:5px!important}}
 @media(max-width:560px){header .head{margin-top:54px!important}.shams-newyear-countdown{top:4px!important}}
+
+
+/* NEW YEAR COUNTDOWN — compact header-safe sizing */
+.shams-newyear-countdown{
+ top:5px!important;gap:8px!important;padding:4px 10px!important;
+ min-height:40px!important;border-radius:0 0 10px 10px!important;
+}
+.shams-newyear-countdown .ny-label{font-size:11px!important;letter-spacing:1.8px!important}
+.shams-newyear-countdown .ny-year{font-size:13px!important;margin-right:2px!important}
+.shams-newyear-countdown .ny-units{gap:5px!important}
+.shams-newyear-countdown .ny-unit{min-width:42px!important;padding:3px 5px!important;border-radius:7px!important}
+.shams-newyear-countdown strong{font-size:17px!important;line-height:1.1!important}
+.shams-newyear-countdown small{font-size:7px!important;letter-spacing:0!important}
+@media(max-width:900px){
+ .shams-newyear-countdown{top:4px!important;gap:4px!important;padding:3px 7px!important;min-height:34px!important}
+ .shams-newyear-countdown .ny-label{font-size:9px!important;letter-spacing:1px!important}
+ .shams-newyear-countdown .ny-year{font-size:11px!important}
+ .shams-newyear-countdown .ny-unit{min-width:32px!important;padding:2px 3px!important}
+ .shams-newyear-countdown strong{font-size:13px!important}
+ .shams-newyear-countdown small{font-size:6px!important}
+}
+@media(max-width:560px){
+ .shams-newyear-countdown{top:3px!important;gap:3px!important;padding:3px 5px!important}
+ .shams-newyear-countdown .ny-label{font-size:7px!important;letter-spacing:.5px!important}
+ .shams-newyear-countdown .ny-year{font-size:9px!important}
+ .shams-newyear-countdown .ny-unit{min-width:27px!important;padding:2px!important}
+ .shams-newyear-countdown strong{font-size:11px!important}
+ .shams-newyear-countdown small{font-size:5px!important}
+}
