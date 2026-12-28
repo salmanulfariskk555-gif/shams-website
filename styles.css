@@ -9693,11 +9693,11 @@ body .page-hero p{
 }
 
 
-/* SHAMS reference alignment: restore the original deep-navy navigation and gold hero title. */
+/* SHAMS navigation: use the About-page teal shade consistently across all pages. */
 body header > nav,
 body > nav,
 body nav{
-  background:#07194e!important;
+  background:#003f45!important;
 }
 body .cost-hero h1{
   color:#f4e5b7!important;
