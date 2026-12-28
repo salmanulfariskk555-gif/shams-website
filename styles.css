@@ -9024,3 +9024,34 @@ body main section#calculator.calculator{
 .shams-footer{background:#061226;color:#dce4ed;padding:48px 0 18px}.footer-main{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:38px;padding-bottom:35px}.footer-main img{max-width:210px;height:auto;background:#fff;border-radius:8px;padding:8px}.footer-main p,.footer-main a,.footer-main span{display:block;color:#d1d9e3;font-size:13px;margin:8px 0}.footer-main h3{color:#e6c477;font:800 15px Manrope}.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:16px;display:flex;justify-content:space-between;gap:15px;font-size:11px;color:#aeb9c8}.footer-bottom a{color:#d8c18e}.page-cost-calculator .wa-float{position:fixed;right:22px;bottom:22px;z-index:99;background:#159b75;color:#fff;border-radius:50%;width:54px;height:54px;display:grid;place-items:center;font-weight:800;box-shadow:0 8px 25px rgba(0,0,0,.25)}
 @media(max-width:800px){.cost-hero-grid,.cost-form-grid{grid-template-columns:1fr}.cost-hero{padding:55px 0}.cost-hero-art{min-height:220px;order:-1}.cost-benefits{grid-template-columns:1fr}.cost-factor-grid{grid-template-columns:1fr}.footer-main{grid-template-columns:1fr 1fr}.footer-main>div:first-child{grid-column:1/-1}}
 @media(max-width:520px){.cost-form-row{grid-template-columns:1fr;gap:0}.cost-lead-form{padding:22px 17px}.cost-trust{gap:10px;display:grid}.footer-main{grid-template-columns:1fr}.footer-main>div:first-child{grid-column:auto}.footer-bottom{display:grid}}
+
+
+/* COST CALCULATOR READABILITY FIX — restore strong contrast on light sections */
+body.page-cost-calculator .cost-why,
+body.page-cost-calculator .cost-factors,
+body.page-cost-calculator .cost-partners,
+body.page-cost-calculator .cost-faq{opacity:1!important;filter:none!important;color:#17243a!important}
+body.page-cost-calculator .cost-why h2,
+body.page-cost-calculator .cost-factors h2,
+body.page-cost-calculator .cost-partners h2,
+body.page-cost-calculator .cost-faq h2{color:#0b1d38!important;opacity:1!important}
+body.page-cost-calculator .cost-why .eyebrow,
+body.page-cost-calculator .cost-factors .eyebrow,
+body.page-cost-calculator .cost-partners .eyebrow,
+body.page-cost-calculator .cost-faq .eyebrow{color:#98712c!important;opacity:1!important}
+body.page-cost-calculator .cost-why .section-lead,
+body.page-cost-calculator .cost-benefits p,
+body.page-cost-calculator .cost-factor-grid p,
+body.page-cost-calculator .cost-partners p,
+body.page-cost-calculator .cost-faq details p{color:#4b596b!important;opacity:1!important}
+body.page-cost-calculator .cost-benefits h3,
+body.page-cost-calculator .cost-factor-grid h3,
+body.page-cost-calculator .cost-faq summary{color:#102541!important;opacity:1!important}
+body.page-cost-calculator .cost-benefits article,
+body.page-cost-calculator .cost-factor-grid article,
+body.page-cost-calculator .cost-faq details{background:#fff!important;opacity:1!important}
+body.page-cost-calculator .cost-benefits b{color:#9a742f!important;opacity:1!important}
+body.page-cost-calculator .cost-why *,
+body.page-cost-calculator .cost-factors *,
+body.page-cost-calculator .cost-partners *,
+body.page-cost-calculator .cost-faq *{text-shadow:none!important}
