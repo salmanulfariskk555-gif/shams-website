@@ -125,7 +125,7 @@
     if (!link || !nav.contains(link)) return;
     const destination = new URL(link.getAttribute("href"), window.location.href);
     if (destination.origin !== window.location.origin) return;
-    if (destination.pathname === "/" || destination.pathname.replace(/\\/+$/, "") === "/about") {
+    if (destination.pathname === "/" || destination.pathname.replace(/\/+$/, "") === "/about") {
       event.stopImmediatePropagation();
       window.location.assign(destination.href);
     }
