@@ -8813,3 +8813,15 @@ body>nav>.navlinks>.drop>button{
  .page-hero.has-service-cta .service-hero-cta{grid-column:1!important;grid-row:auto!important}
  .page-hero.has-service-cta .service-hero-cta{max-width:560px!important;padding:20px!important}
 }
+
+
+/* WHATSAPP ICON v100 — official-style white WhatsApp mark inside the brand-green floating button. */
+a.wa-float{
+  display:grid!important;place-items:center!important;
+  background:#25D366!important;color:#fff!important;
+  border:3px solid rgba(255,255,255,.96)!important;
+  border-radius:50%!important;
+  box-shadow:0 5px 18px rgba(0,0,0,.24)!important;
+  text-decoration:none!important;
+}
+a.wa-float svg{display:block!important;width:72%!important;height:72%!important;fill:currentColor!important}
