@@ -9691,3 +9691,17 @@ body .page-hero p{
   body .page-hero h1{font-size:clamp(32px,9vw,44px)!important}
   body .page-hero p{font-size:14px!important}
 }
+
+
+/* SHAMS reference alignment: restore the original deep-navy navigation and gold hero title. */
+body header > nav,
+body > nav,
+body nav{
+  background:#07194e!important;
+}
+body .cost-hero h1{
+  color:#f4e5b7!important;
+}
+body .cost-hero h1 em{
+  color:#f0cf72!important;
+}
