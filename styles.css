@@ -8913,3 +8913,29 @@ body .ref-offer-grid>* .offer-price{
   text-shadow:0 1px 8px rgba(0,0,0,.22)!important;
   opacity:1!important;
 }
+
+
+/* FAQ CONTRAST FIX — expanded accordion answers must stay light on dark panels. */
+body>main .faq-list details p,
+body>main .faq-list details[open] p,
+body>main details.faq-item p,
+body>main .faq-answer{
+  color:#D8E4E5!important;
+  opacity:1!important;
+  font-size:15px!important;
+  line-height:1.8!important;
+  font-weight:400!important;
+  text-shadow:none!important;
+}
+body>main .faq-list details,
+body>main .faq-list details[open]{
+  background:linear-gradient(145deg,#103943 0%,#0B2D39 100%)!important;
+  border:1px solid rgba(217,173,82,.32)!important;
+  border-top:2px solid #D9AD52!important;
+  border-radius:7px!important;
+}
+body>main .faq-list details summary,
+body>main .faq-list details[open] summary{
+  color:#F1E2BD!important;
+  font-weight:800!important;
+}
