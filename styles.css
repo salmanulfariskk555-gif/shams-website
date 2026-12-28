@@ -9157,3 +9157,36 @@ header::after{content:"✦       ✧       ✿                              ✿ 
 header .topbar,header .topflex{overflow:visible!important}
 @media(max-width:900px){.shams-newyear-countdown{top:8px!important;right:10px!important}header::after{top:2px!important;height:95px!important;padding-top:10px!important}}
 @media(max-width:560px){.shams-newyear-countdown{top:8px!important;right:6px!important}}
+
+
+/* FINAL NEW YEAR COUNTDOWN POSITION — anchor to header, not the 38px topbar */
+header{position:relative!important;isolation:isolate!important}
+header .topflex{position:static!important}
+.shams-newyear-countdown{
+ position:absolute!important;left:50%!important;right:auto!important;top:5px!important;
+ transform:translateX(-50%)!important;z-index:100!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:3px 10px!important;border-radius:0 0 12px 12px!important;
+ background:linear-gradient(180deg,rgba(5,16,31,.96),rgba(5,16,31,.72))!important;
+ border:1px solid rgba(226,190,105,.52)!important;border-top:0!important;
+ box-shadow:0 5px 22px rgba(0,0,0,.24),0 0 18px rgba(235,187,84,.12)!important;
+}
+.shams-newyear-countdown .ny-label{font-size:10px!important}
+.shams-newyear-countdown .ny-year{font-size:12px!important}
+.shams-newyear-countdown .ny-unit{min-width:39px!important;padding:3px 5px!important}
+.shams-newyear-countdown strong{font-size:15px!important}
+header::after{top:-100px!important;pointer-events:none!important}
+@media(max-width:900px){
+ .shams-newyear-countdown{top:4px!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;gap:4px!important;padding:2px 6px!important}
+ .shams-newyear-countdown .ny-label{font-size:8px!important}
+ .shams-newyear-countdown .ny-year{font-size:9px!important}
+ .shams-newyear-countdown .ny-unit{min-width:29px!important}
+ .shams-newyear-countdown strong{font-size:12px!important}
+}
+@media(max-width:560px){
+ .shams-newyear-countdown{top:3px!important}
+ .shams-newyear-countdown .ny-label{display:inline!important}
+ .shams-newyear-countdown .ny-unit{min-width:25px!important}
+ .shams-newyear-countdown strong{font-size:10px!important}
+ .shams-newyear-countdown small{font-size:6px!important}
+}
