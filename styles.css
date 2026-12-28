@@ -9098,3 +9098,45 @@ body.page-cost-calculator .cost-lead-form{border-color:#e1e6ed!important;box-sha
 body.page-cost-calculator .cost-final-cta{background:linear-gradient(110deg,#091a33,#0b3344)!important}
 body.page-cost-calculator .cost-final-cta h2{color:#fff!important}
 body.page-cost-calculator .cost-submit{background:#c9a85f!important;color:#091a33!important}
+
+
+/* SHAMS NEW YEAR 2027 — elegant CSS-only festive header */
+header{isolation:isolate;overflow:visible}
+header::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-135px;height:270px;background:
+ radial-gradient(ellipse at 14% 18%,rgba(255,205,91,.20),transparent 19%),
+ radial-gradient(ellipse at 84% 22%,rgba(31,183,190,.13),transparent 20%),
+ radial-gradient(circle at 9% 28%,#f7d68a 0 1px,transparent 2px),
+ radial-gradient(circle at 18% 16%,#f7d68a 0 1px,transparent 2px),
+ radial-gradient(circle at 78% 18%,#f7d68a 0 1px,transparent 2px),
+ radial-gradient(circle at 92% 30%,#f7d68a 0 1px,transparent 2px),
+ linear-gradient(115deg,#071426 0%,#10243a 52%,#071426 100%);
+ border-bottom:1px solid rgba(218,179,92,.35);box-shadow:0 12px 34px rgba(0,0,0,.18)}
+header::after{content:"✦  ·  ✧      ✿                     ✧  ·  ✦";position:absolute;z-index:0;pointer-events:none;left:0;right:0;top:-118px;height:210px;overflow:hidden;text-align: center;padding-top:18px;box-sizing:border-box;color:rgba(241,199,111,.55);font-size:22px;letter-spacing:clamp(12px,4vw,70px);text-shadow:0 0 12px rgba(255,196,75,.65);animation:shamsNewYearGlow 4s ease-in-out infinite alternate}
+header .head{z-index:2}
+header .topbar{background:transparent!important}
+header .topflex{position:relative}
+.shams-newyear-countdown{position:absolute;z-index:4;left:50%;top:-17px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;white-space:nowrap;color:#fff;font-family:Manrope,sans-serif;text-shadow:0 2px 8px #0008}
+.shams-newyear-countdown .ny-label{font-size:11px;font-weight:800;letter-spacing:2px;color:#e8c36f;text-transform:uppercase}
+.shams-newyear-countdown .ny-year{font-size:12px;font-weight:800;color:#fff;margin-right:5px}
+.shams-newyear-countdown .ny-units{display:flex;gap:5px}
+.shams-newyear-countdown .ny-unit{min-width:43px;padding:4px 6px 3px;border:1px solid rgba(226,190,105,.72);border-radius:7px;background:rgba(4,15,30,.74);text-align:center;box-shadow:0 0 14px rgba(218,174,80,.12)}
+.shams-newyear-countdown strong{display:block;font-size:17px;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.shams-newyear-countdown small{display:block;font-size:8px;line-height:1.4;color:#e8d7b0}
+@keyframes shamsNewYearGlow{from{opacity:.45;filter:brightness(.8)}to{opacity:1;filter:brightness(1.4)}}
+@media(max-width:900px){
+ header::before{top:0;height:100%;border-radius:0}
+ header::after{top:4px;height:80px;padding-top:5px;font-size:15px;letter-spacing:16px}
+ .shams-newyear-countdown{top:-27px;left:auto;right:0;transform:none;gap:5px}
+ .shams-newyear-countdown .ny-label{font-size:8px;letter-spacing:1px}
+ .shams-newyear-countdown .ny-year{font-size:9px}
+ .shams-newyear-countdown .ny-unit{min-width:32px;padding:3px 4px}
+ .shams-newyear-countdown strong{font-size:12px}
+ .shams-newyear-countdown small{font-size:7px}
+}
+@media(max-width:560px){
+ .shams-newyear-countdown{top:-25px;right:0}
+ .shams-newyear-countdown .ny-label{display:none}
+ .shams-newyear-countdown .ny-year{font-size:8px;margin-right:1px}
+ .shams-newyear-countdown .ny-unit{min-width:29px}
+}
+@media(prefers-reduced-motion:reduce){header::after{animation:none}}
