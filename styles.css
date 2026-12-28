@@ -8870,3 +8870,31 @@ a.wa-float svg{display:block!important;width:72%!important;height:72%!important;
  .page-hero.has-service-cta>.wrap>.service-hero-copy{grid-column:1!important;grid-row:2!important;gap:18px!important}
  .page-hero.has-service-cta .service-hero-cta{grid-column:1!important;grid-row:3!important;align-self:start!important}
 }
+
+
+/* PREMIUM TYPOGRAPHY v104 — international corporate type system. */
+:root{
+  --shams-font-body:"Inter",Arial,sans-serif;
+  --shams-font-heading:"Plus Jakarta Sans","Inter",Arial,sans-serif;
+}
+html,body,body *{
+  font-family:var(--shams-font-body)!important;
+  font-optical-sizing:auto;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4,h5,h6,
+.hero-title,.section-title,.eyebrow,.hero-kicker,
+button,.goldbtn,.outlinebtn,.call,.refer-cta,
+.service-hero-cta h2{
+  font-family:var(--shams-font-heading)!important;
+  letter-spacing:-.025em;
+}
+body{font-weight:400;letter-spacing:-.008em}
+h1{font-weight:800!important;letter-spacing:-.045em!important}
+h2,h3{font-weight:700!important;letter-spacing:-.03em!important}
+nav a,nav button,.topbar,.service-quick-form label{
+  letter-spacing:0!important;
+}
+p,li,.service-quick-form input,.service-quick-form textarea{
+  line-height:1.7;
+}
