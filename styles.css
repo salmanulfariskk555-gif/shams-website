@@ -9525,3 +9525,25 @@ body header .shams-newyear-countdown{
     gap:6px 10px!important;
   }
 }
+
+
+/* MOBILE HOMEPAGE — remove inherited fixed hero minimum height and excess bottom space */
+@media screen and (max-width:560px){
+  body:has(> main > section#home.hero) > main > section#home.hero{
+    height:auto!important;
+    min-height:0!important;
+    padding-bottom:0!important;
+  }
+  body:has(> main > section#home.hero) > main > section#home.hero > .herotext.wrap{
+    padding-top:32px!important;
+    padding-bottom:8px!important;
+    margin-bottom:0!important;
+  }
+  body:has(> main > section#home.hero) > main > section#home.hero > .herotext.wrap > .hero-trust{
+    margin-top:10px!important;
+    padding-bottom:0!important;
+  }
+  body:has(> main > section#home.hero) > main > section#home.hero > .herofoot{
+    margin-top:0!important;
+  }
+}
