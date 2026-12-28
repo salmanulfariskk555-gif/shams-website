@@ -8898,3 +8898,18 @@ nav a,nav button,.topbar,.service-quick-form label{
 p,li,.service-quick-form input,.service-quick-form textarea{
   line-height:1.7;
 }
+
+
+/* CONTRAST FIX — make all Special Offers quote prices readable on dark cards. */
+body>main .ref-offer-grid .offer-price,
+body .ref-offer-grid .offer-price,
+body .ref-offer-grid>* .offer-price{
+  color:#F2C96D!important;
+  font-family:var(--shams-font-heading,"Plus Jakarta Sans",Arial,sans-serif)!important;
+  font-size:clamp(25px,2.2vw,32px)!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+  letter-spacing:-.035em!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.22)!important;
+  opacity:1!important;
+}
