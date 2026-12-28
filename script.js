@@ -14,6 +14,11 @@
   const oldHeader = document.querySelector("header");
   if (oldHeader) {
     oldHeader.outerHTML = canonicalHeader + canonicalNav;
+    // Keep one shared top bar. Older pages place a top bar outside the header;
+    // the canonical header already includes it, so remove those legacy duplicates.
+    document.querySelectorAll('.topbar').forEach(node => {
+      if (!node.closest('header')) node.remove();
+    });
     // Keep only the newly inserted canonical navigation; remove the page's old nav.
     const canonicalNavNode = document.querySelector("header + nav");
     document.querySelectorAll("body > nav").forEach(node => {
