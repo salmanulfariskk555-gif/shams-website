@@ -8731,3 +8731,30 @@ main :is(.card,.service-card,.directory-grid article,.popular-grid article,.offe
 @media(hover:hover) and (pointer:fine){
   main :is(.card,.service-card,.directory-grid article,.popular-grid article,.offer-panel):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(8,25,54,.10)}
 }
+
+
+/* NAV FIX v98 — one logo in the header; navigation links share one aligned row. */
+body>nav>.mobile-menu-brand{display:none!important}
+body>nav{
+  min-height:78px!important;
+  height:auto!important;
+  padding:0!important;
+}
+body>nav>.navlinks{
+  min-height:78px!important;
+  height:78px!important;
+  align-items:center!important;
+}
+body>nav>.navlinks>a,
+body>nav>.navlinks>.drop>button{
+  min-height:78px!important;
+  height:78px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+@media(max-width:900px){
+  body>nav>.navlinks{height:auto!important;min-height:58px!important;align-items:stretch!important}
+  body>nav>.navlinks>a,
+  body>nav>.navlinks>.drop>button{height:auto!important;min-height:48px!important}
+}
