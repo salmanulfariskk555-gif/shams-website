@@ -9343,3 +9343,35 @@ body .shams-newyear-countdown small{font-size:7px!important;color:#f0dba9!import
  body .shams-newyear-countdown strong{font-size:11px!important}
  body .shams-newyear-countdown small{font-size:5px!important}
 }
+
+
+/* SHAMS NEW YEAR COUNTDOWN — shared header placement, including mobile */
+body header{position:relative!important;isolation:isolate!important}
+body header .shams-newyear-countdown{
+  position:absolute!important;top:5px!important;left:50%!important;right:auto!important;
+  transform:translateX(-50%)!important;z-index:120!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:max-content!important;max-width:calc(100% - 16px)!important;
+  box-sizing:border-box!important;white-space:nowrap!important;
+}
+@media(max-width:900px){
+  body header .shams-newyear-countdown{
+    top:5px!important;left:50%!important;right:auto!important;
+    transform:translateX(-50%)!important;max-width:calc(100% - 16px)!important;
+    gap:4px!important;padding:4px 6px!important;min-height:34px!important;
+  }
+  body header .head{margin-top:62px!important}
+}
+@media(max-width:560px){
+  body header .shams-newyear-countdown{
+    top:4px!important;gap:3px!important;padding:3px 5px!important;
+    min-height:32px!important;max-width:calc(100% - 12px)!important;
+  }
+  body header .shams-newyear-countdown .ny-label{font-size:7px!important;letter-spacing:.25px!important}
+  body header .shams-newyear-countdown .ny-year{font-size:8px!important;margin-right:0!important}
+  body header .shams-newyear-countdown .ny-units{gap:2px!important}
+  body header .shams-newyear-countdown .ny-unit{min-width:25px!important;padding:2px!important}
+  body header .shams-newyear-countdown strong{font-size:11px!important}
+  body header .shams-newyear-countdown small{font-size:5px!important}
+  body header .head{margin-top:54px!important}
+}
