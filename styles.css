@@ -8758,3 +8758,58 @@ body>nav>.navlinks>.drop>button{
   body>nav>.navlinks>a,
   body>nav>.navlinks>.drop>button{height:auto!important;min-height:48px!important}
 }
+
+
+/* SERVICE CTA v99 — consistent right-side enquiry panel across SHAMS service pages. */
+.page-hero.has-service-cta>.wrap{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.45fr) minmax(310px,.8fr)!important;
+  align-items:center!important;
+  gap:clamp(28px,5vw,76px)!important;
+}
+.page-hero.has-service-cta>.wrap>.crumb{grid-column:1/-1!important}
+.page-hero.has-service-cta>.wrap>h1,
+.page-hero.has-service-cta>.wrap>p,
+.page-hero.has-service-cta>.wrap>.goldbtn{grid-column:1!important}
+.page-hero.has-service-cta .service-hero-cta{
+  grid-column:2!important;grid-row:2/span 3!important;
+  width:100%!important;box-sizing:border-box!important;
+  padding:25px!important;border-radius:16px!important;
+  background:rgba(5,20,48,.94)!important;
+  border:1px solid rgba(232,201,121,.42)!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.24)!important;
+  color:#fff!important;
+}
+.page-hero.has-service-cta .service-hero-cta h2{
+  margin:0 0 7px!important;color:#f1d16a!important;
+  font:800 24px/1.2 Manrope,"DM Sans",sans-serif!important;
+}
+.page-hero.has-service-cta .service-hero-cta>p{
+  margin:0 0 17px!important;color:#e8edf4!important;font-size:13px!important;
+}
+.service-quick-form{display:grid!important;gap:11px!important}
+.service-quick-form label{display:grid!important;gap:5px!important;color:#fff!important;font-size:12px!important;font-weight:700!important}
+.service-quick-form label span{font-weight:400!important;opacity:.75!important}
+.service-quick-form input:not([type=hidden]),
+.service-quick-form textarea{
+  width:100%!important;min-height:43px!important;box-sizing:border-box!important;
+  border:1px solid #d9dfe8!important;border-radius:8px!important;
+  background:#fff!important;color:#17233a!important;padding:10px 12px!important;
+  font:500 14px/1.35 "DM Sans",Arial,sans-serif!important;
+}
+.service-quick-form textarea{min-height:76px!important;resize:vertical!important}
+.service-quick-form button{
+  min-height:47px!important;width:100%!important;border:0!important;border-radius:9px!important;
+  background:#159f9b!important;color:#fff!important;cursor:pointer!important;
+  font:800 14px/1 Manrope,"DM Sans",sans-serif!important;
+}
+.service-quick-form button:hover{background:#0d8582!important}
+@media(max-width:900px){
+ .page-hero.has-service-cta>.wrap{grid-template-columns:1fr!important;gap:22px!important}
+ .page-hero.has-service-cta>.wrap>.crumb,
+ .page-hero.has-service-cta>.wrap>h1,
+ .page-hero.has-service-cta>.wrap>p,
+ .page-hero.has-service-cta>.wrap>.goldbtn,
+ .page-hero.has-service-cta .service-hero-cta{grid-column:1!important;grid-row:auto!important}
+ .page-hero.has-service-cta .service-hero-cta{max-width:560px!important;padding:20px!important}
+}
