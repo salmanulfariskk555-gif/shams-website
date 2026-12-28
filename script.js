@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-service-align-v102");
+    url.searchParams.set("v", "20261228-anchor-audit-v103");
     link.href = url.href;
   });
 
@@ -79,6 +79,7 @@
 
   const WA_NUMBER = "971588853354";
   const pageName = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index").replace(/\.html$/i, "").toLowerCase();
+  if (document.body && !document.body.id) document.body.id = "top";
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
 
   // Shared service-page CTA: show a consistent quick enquiry panel on every service landing page.
