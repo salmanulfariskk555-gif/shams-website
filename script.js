@@ -70,7 +70,7 @@
   });
 
   const WA_NUMBER = "971588853354";
-  const pageName = (window.location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "").toLowerCase();
+  const pageName = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index").replace(/\.html$/i, "").toLowerCase();
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
 
   const nav = document.querySelector(":is(body > nav, header > nav)");
