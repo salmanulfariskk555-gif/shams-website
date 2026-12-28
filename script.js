@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-whatsapp-icon-v100");
+    url.searchParams.set("v", "20261228-all-service-cta-v101");
     link.href = url.href;
   });
 
@@ -83,7 +83,7 @@
 
   // Shared service-page CTA: show a consistent quick enquiry panel on every service landing page.
   const servicePages = new Set([
-    "business-setup","freezone-setup","mainland-setup","offshore-setup",
+    "all-services","business-setup","freezone-setup","mainland-setup","offshore-setup",
     "license-services","license-renewal","license-modification","license-cancellation","license-freezing","uae-license","management-consultancy-license",
     "visa-services","family-visa","dependent-visa","freelance-visa","golden-visa","partner-visa","residence-visa","remote-work-visa","vip-medical-eid","uk-citizenship-program",
     "pro-services","document-clearing","bank-account-opening","corporate-tax","customs-registration","product-registration","office-spaces"
