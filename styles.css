@@ -9655,3 +9655,39 @@ body header > nav > .wrap.navlinks{
 body header > nav{position:relative!important;z-index:1000!important;pointer-events:auto!important}
 body header > nav > .navlinks{position:relative!important;z-index:1001!important;pointer-events:auto!important}
 body header > nav > .navlinks > a{position:relative!important;z-index:1002!important;pointer-events:auto!important;cursor:pointer!important}
+
+
+/* SHAMS shared page-hero consistency pass — preserve the existing brand palette and layout. */
+/* Match standard inner-page heroes to the established Cost Calculator hero treatment. */
+body .page-hero{
+  position:relative!important;
+  overflow:hidden!important;
+  background:
+    linear-gradient(110deg,rgba(5,20,39,.94),rgba(7,33,52,.78)),
+    url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=88") center 48%/cover no-repeat!important;
+  color:#fff!important;
+  padding:76px 0 70px!important;
+}
+body .page-hero .crumb{
+  color:#42c5bc!important;
+  margin-bottom:24px!important;
+  font-size:11px!important;
+  letter-spacing:.08em!important;
+}
+body .page-hero h1{
+  color:#f4e5b7!important;
+  font:800 clamp(36px,5vw,58px)/1.12 Manrope,"DM Sans",sans-serif!important;
+  margin:14px 0 18px!important;
+  max-width:760px!important;
+}
+body .page-hero p{
+  color:#e0e7ef!important;
+  max-width:700px!important;
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+@media(max-width:700px){
+  body .page-hero{padding:48px 0 44px!important}
+  body .page-hero h1{font-size:clamp(32px,9vw,44px)!important}
+  body .page-hero p{font-size:14px!important}
+}
