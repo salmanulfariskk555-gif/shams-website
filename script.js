@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-anchor-audit-v103");
+    url.searchParams.set("v", "20261228-premium-type-v104");
     link.href = url.href;
   });
 
@@ -397,7 +397,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if(!document.querySelector('link[href*="fonts.googleapis.com/css2?family=DM+Sans"]')){
     const fontLink=document.createElement("link");
     fontLink.rel="stylesheet";
-    fontLink.href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap";
+    fontLink.href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap";
     document.head.appendChild(fontLink);
   }
   function cleanPlaceholderSocialLinks(){
