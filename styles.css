@@ -5464,15 +5464,15 @@ body .setup-copy>a{border-color:rgba(232,184,62,.78)!important;color:#F2C75A!imp
 body>.topbar{position:absolute!important;top:22px!important;left:0!important;width:100%!important;z-index:30!important}
 body>header{position:relative!important;top:auto!important;left:auto!important;width:100%!important;height:135px!important;min-height:135px!important;z-index:25!important;background:transparent!important}
 body>header>.head{position:absolute!important;top:28px!important;left:50%!important;transform:translateX(-50%)!important;width:min(1160px,calc(100% - 42px))!important;height:92px!important;margin:0!important}
-body>nav{position:sticky!important;top:0!important;left:auto!important;transform:none!important;width:min(1480px,calc(100% - 80px))!important;margin:0 auto!important;z-index:9999!important;background:#07194e!important;box-shadow:0 5px 25px rgba(0,0,0,.22)!important}
-body>nav .navlinks{height:66px!important}
+body header > nav{position:sticky!important;top:0!important;left:auto!important;transform:none!important;width:min(1480px,calc(100% - 80px))!important;margin:0 auto!important;z-index:9999!important;background:#07194e!important;box-shadow:0 5px 25px rgba(0,0,0,.22)!important}
+body header > nav .navlinks{height:66px!important}
 body>main>.hero{height:820px!important;min-height:760px!important}
 body>main>.hero>.herotext{padding-top:105px!important}
 @media(max-width:900px){
  body>header{height:110px!important;min-height:110px!important}
  body>header>.head{top:12px!important;width:calc(100% - 28px)!important;height:82px!important}
- body>nav{width:100%!important}
- body>nav .navlinks{height:auto!important}
+ body header > nav{width:100%!important}
+ body header > nav .navlinks{height:auto!important}
  body>main>.hero>.herotext{padding-top:72px!important}
 }
 
@@ -5521,20 +5521,20 @@ body>main>.hero>.herotext{padding-top:105px!important}
   height:54px!important;display:flex!important;align-items:center!important;justify-content:center!important;
   margin:0!important;white-space:nowrap!important;
  }
- body>nav{
+ body header > nav{
   position:sticky!important;top:0!important;left:auto!important;transform:none!important;
   width:min(1480px,calc(100% - 80px))!important;height:68px!important;
   margin:0 auto!important;z-index:9999!important;background:#004B4B!important;
   border-top:1px solid rgba(16,167,161,.3)!important;
   box-shadow:0 7px 22px rgba(0,20,24,.22)!important;
  }
- body>nav .navlinks{height:68px!important;min-height:68px!important}
- body>nav .navlinks>a,body>nav .navlinks .drop>button{
+ body header > nav .navlinks{height:68px!important;min-height:68px!important}
+ body header > nav .navlinks>a,body header > nav .navlinks .drop>button{
   color:#F5F8F7!important;background:transparent!important;
   min-height:68px!important;font-size:13px!important;
  }
- body>nav .navlinks>a:hover,body>nav .navlinks .drop:hover>button{color:#E8B83E!important}
- body>nav .navlinks .nav-refer{color:#E8B83E!important}
+ body header > nav .navlinks>a:hover,body header > nav .navlinks .drop:hover>button{color:#E8B83E!important}
+ body header > nav .navlinks .nav-refer{color:#E8B83E!important}
 }
 @media(max-width:900px){
  body>.topbar{position:relative!important;top:auto!important;height:auto!important;background:#00242D!important}
@@ -5542,7 +5542,7 @@ body>main>.hero>.herotext{padding-top:105px!important}
  body>.topbar>.topflex>.contact-item{position:static!important;left:auto!important;top:auto!important;width:auto!important}
  body>header{height:auto!important;min-height:100px!important;background:#00242D!important}
  body>header>.head{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:calc(100% - 28px)!important;height:82px!important;margin:0 auto!important}
- body>nav{position:sticky!important;top:0!important;width:100%!important;left:auto!important;transform:none!important;background:#004B4B!important}
+ body header > nav{position:sticky!important;top:0!important;width:100%!important;left:auto!important;transform:none!important;background:#004B4B!important}
 }
 
 
@@ -5811,10 +5811,10 @@ body>main>.hero>.herotext{padding-top:105px!important}
   body > header > .head > .topbar { display: none !important; }
   body > header > .head > .call, body > header > .head > .refer-cta { display: none !important; }
   body > header > .head > .hamb { display: flex !important; grid-column: 2 !important; grid-row: 1 !important; align-items: center !important; justify-content: center !important; }
-  body > nav { position: sticky !important; top: 0 !important; z-index: 9999 !important; width: 100% !important; margin: 0 !important; }
+  body header > nav { position: sticky !important; top: 0 !important; z-index: 9999 !important; width: 100% !important; margin: 0 !important; }
 }
 /* Keep the menu in the SHAMS navy/teal palette and allow it to stick while scrolling. */
-body > nav {
+body header > nav {
   position: sticky !important;
   top: 0 !important;
   z-index: 9999 !important;
@@ -5823,17 +5823,17 @@ body > nav {
   background: #004B4B !important;
   box-shadow: 0 7px 22px rgba(0,20,24,.22) !important;
 }
-body > nav .navlinks { min-height: 68px !important; }
-body > nav .navlinks > a,
-body > nav .navlinks .drop > button {
+body header > nav .navlinks { min-height: 68px !important; }
+body header > nav .navlinks > a,
+body header > nav .navlinks .drop > button {
   min-height: 68px !important;
   color: #F5F8F7 !important;
   background: transparent !important;
 }
-body > nav .navlinks > a:hover,
-body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
+body header > nav .navlinks > a:hover,
+body header > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
 @media (max-width: 900px) {
-  body > nav { width: 100% !important; }
+  body header > nav { width: 100% !important; }
 }
 
 
@@ -5921,7 +5921,7 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   }
   body > header > .head > .hamb { display: none !important; }
 
-  body > nav {
+  body header > nav {
     position: absolute !important;
     top: 145px !important; left: 50% !important;
     transform: translateX(-50%) !important;
@@ -5931,16 +5931,16 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     background: #07194E !important;
     box-shadow: 0 5px 22px rgba(0,0,0,.20) !important;
   }
-  body > nav .navlinks { height: 68px !important; min-height: 68px !important; }
-  body > nav .navlinks > a,
-  body > nav .navlinks .drop > button {
+  body header > nav .navlinks { height: 68px !important; min-height: 68px !important; }
+  body header > nav .navlinks > a,
+  body header > nav .navlinks .drop > button {
     height: 68px !important; min-height: 68px !important;
     color: #fff !important; background: transparent !important;
   }
-  body > nav .navlinks > a:hover,
-  body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
-  body > nav .navlinks .nav-refer { color: #E8B83E !important; }
-  body > nav.nav-scroll-fixed {
+  body header > nav .navlinks > a:hover,
+  body header > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
+  body header > nav .navlinks .nav-refer { color: #E8B83E !important; }
+  body header > nav.nav-scroll-fixed {
     position: fixed !important; top: 0 !important; left: 0 !important;
     right: 0 !important; transform: none !important;
     width: 100% !important; max-width: none !important;
@@ -5967,7 +5967,7 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .call, body > header > .head > .refer-cta {
     flex-basis: 145px !important; width: 145px !important; font-size: 10px !important;
   }
-  body > nav { width: calc(100% - 40px) !important; }
+  body header > nav { width: calc(100% - 40px) !important; }
 }
 @media (max-width: 900px) {
   body > header {
@@ -5991,7 +5991,7 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     display: flex !important; grid-column: 2 !important; grid-row: 1 !important;
     align-items: center !important; justify-content: center !important;
   }
-  body > nav {
+  body header > nav {
     position: sticky !important; top: 0 !important; left: auto !important;
     transform: none !important; width: 100% !important; margin: 0 !important;
     z-index: 9999 !important; background: #07194E !important;
@@ -6066,12 +6066,12 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     width: 100% !important; min-width: 0 !important;
     flex: none !important; margin: 25px 0 0 !important;
   }
-  body > nav,
-  body > nav .navlinks {
+  body header > nav,
+  body header > nav .navlinks {
     background: #07194E !important;
   }
-  body > nav .navlinks > a,
-  body > nav .navlinks .drop > button {
+  body header > nav .navlinks > a,
+  body header > nav .navlinks .drop > button {
     background: transparent !important; color: #fff !important;
   }
 }
@@ -6091,15 +6091,15 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
 
 /* FINAL: the duplicated mobile-menu logo must never occupy desktop navigation space. */
 @media (min-width: 901px) {
-  body > nav > .mobile-menu-brand,
-  body > nav > .mobile-menu-close { display: none !important; }
-  body > nav {
+  body header > nav > .mobile-menu-brand,
+  body header > nav > .mobile-menu-close { display: none !important; }
+  body header > nav {
     height: 68px !important;
     min-height: 68px !important;
     overflow: visible !important;
     background: #07194E !important;
   }
-  body > nav > .navlinks {
+  body header > nav > .navlinks {
     height: 68px !important;
     min-height: 68px !important;
     margin: 0 !important;
@@ -6109,8 +6109,8 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     justify-content: space-between !important;
     background: #07194E !important;
   }
-  body > nav > .navlinks > a,
-  body > nav > .navlinks .drop > button {
+  body header > nav > .navlinks > a,
+  body header > nav > .navlinks .drop > button {
     height: 68px !important;
     min-height: 68px !important;
     display: flex !important;
@@ -6122,10 +6122,10 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   }
 }
 @media (max-width: 900px) {
-  body > nav > .mobile-menu-brand,
-  body > nav > .mobile-menu-close { display: none !important; }
-  body > nav.mobile-open > .mobile-menu-brand { display: flex !important; }
-  body > nav.mobile-open > .mobile-menu-close { display: flex !important; }
+  body header > nav > .mobile-menu-brand,
+  body header > nav > .mobile-menu-close { display: none !important; }
+  body header > nav.mobile-open > .mobile-menu-brand { display: flex !important; }
+  body header > nav.mobile-open > .mobile-menu-close { display: flex !important; }
 }
 
 
@@ -6202,29 +6202,29 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .call { grid-column:3!important; }
   body > header > .head > .refer-cta { grid-column:4!important; }
   body > header > .head > .hamb,
-  body > nav > .mobile-menu-brand,
-  body > nav > .mobile-menu-close { display:none!important; }
+  body header > nav > .mobile-menu-brand,
+  body header > nav > .mobile-menu-close { display:none!important; }
 
-  body > nav {
+  body header > nav {
     position:absolute!important; top:145px!important; left:50%!important;
     right:auto!important; transform:translateX(-50%)!important;
     width:min(1480px,calc(100% - 80px))!important; height:68px!important;
     margin:0!important; z-index:1002!important; background:#07194E!important;
     box-shadow:0 5px 22px rgba(0,0,0,.2)!important;
   }
-  body > nav > .navlinks {
+  body header > nav > .navlinks {
     height:68px!important; min-height:68px!important; padding:0 18px!important;
     display:flex!important; align-items:stretch!important; justify-content:space-between!important;
   }
-  body > nav > .navlinks > a,
-  body > nav > .navlinks .drop > button {
+  body header > nav > .navlinks > a,
+  body header > nav > .navlinks .drop > button {
     height:68px!important; min-height:68px!important; padding:0 clamp(10px,1.2vw,18px)!important;
     display:flex!important; align-items:center!important; justify-content:center!important;
     color:#fff!important; background:transparent!important; white-space:nowrap!important;
     font-size:clamp(10px,.9vw,13px)!important;
   }
-  body > nav > .navlinks .nav-refer { color:#E8B83E!important; }
-  body > nav.nav-scroll-fixed {
+  body header > nav > .navlinks .nav-refer { color:#E8B83E!important; }
+  body header > nav.nav-scroll-fixed {
     position:fixed!important; top:0!important; left:0!important; right:0!important;
     transform:none!important; width:100%!important; max-width:none!important;
     margin:0!important; border-radius:0!important;
@@ -6245,8 +6245,8 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .topbar .contact-item { position:static!important; width:auto!important; font-size:10px!important; }
   body > header > .head > .call { grid-column:3!important; position:static!important; width:100%!important; min-width:0!important; margin:0!important; font-size:10px!important; }
   body > header > .head > .refer-cta { grid-column:4!important; position:static!important; width:100%!important; min-width:0!important; margin:0!important; font-size:10px!important; }
-  body > nav { position:sticky!important; top:0!important; left:auto!important; transform:none!important; width:100%!important; margin:0!important; z-index:9999!important; }
-  body > nav > .mobile-menu-brand, body > nav > .mobile-menu-close { display:none!important; }
+  body header > nav { position:sticky!important; top:0!important; left:auto!important; transform:none!important; width:100%!important; margin:0!important; z-index:9999!important; }
+  body header > nav > .mobile-menu-brand, body header > nav > .mobile-menu-close { display:none!important; }
 }
 @media (max-width:900px) {
   body > header { position:relative!important; top:auto!important; left:auto!important; height:auto!important; min-height:0!important; padding:8px 0 10px!important; background:#00242D!important; }
@@ -6262,29 +6262,29 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .call,
   body > header > .head > .refer-cta { display:none!important; }
   body > header > .head > .hamb { display:flex!important; grid-column:2!important; grid-row:1!important; align-items:center!important; justify-content:center!important; }
-  body > nav {
+  body header > nav {
     position:sticky!important; top:0!important; left:auto!important; right:auto!important;
     transform:none!important; width:100%!important; margin:0!important;
     z-index:9999!important; background:#07194E!important;
   }
-  body > nav > .mobile-menu-brand,
-  body > nav > .mobile-menu-close { display:none!important; }
-  body > nav.mobile-open > .mobile-menu-brand { display:flex!important; }
-  body > nav.mobile-open > .mobile-menu-close { display:flex!important; }
-  body > nav:not(.mobile-open) > .navlinks { display:none!important; }
-  body > nav.mobile-open > .navlinks { display:flex!important; }
-  body > nav > .navlinks {
+  body header > nav > .mobile-menu-brand,
+  body header > nav > .mobile-menu-close { display:none!important; }
+  body header > nav.mobile-open > .mobile-menu-brand { display:flex!important; }
+  body header > nav.mobile-open > .mobile-menu-close { display:flex!important; }
+  body header > nav:not(.mobile-open) > .navlinks { display:none!important; }
+  body header > nav.mobile-open > .navlinks { display:flex!important; }
+  body header > nav > .navlinks {
     height:auto!important; min-height:0!important; padding:8px 0 16px!important;
     display:flex!important; flex-direction:column!important; align-items:stretch!important;
   }
-  body > nav > .navlinks > a,
-  body > nav > .navlinks .drop > button {
+  body header > nav > .navlinks > a,
+  body header > nav > .navlinks .drop > button {
     min-height:44px!important; height:auto!important; width:100%!important;
     padding:10px 18px!important; justify-content:flex-start!important;
     color:#fff!important; font-size:13px!important;
   }
-  body > nav .dropdown,
-  body > nav .service-mega { position:static!important; width:100%!important; max-width:100%!important; box-shadow:none!important; }
+  body header > nav .dropdown,
+  body header > nav .service-mega { position:static!important; width:100%!important; max-width:100%!important; box-shadow:none!important; }
   body > main > .hero#home { margin-top:0!important; }
 }
 
@@ -6424,7 +6424,7 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .call { grid-column: 5 !important; }
   body > header > .head > .refer-cta { grid-column: 6 !important; }
   body > header > .head > .hamb { display: none !important; }
-  body > nav {
+  body header > nav {
     position: sticky !important;
     top: 0 !important;
     left: auto !important;
@@ -6439,7 +6439,7 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     background: #07194E !important;
     box-shadow: 0 5px 18px rgba(0,0,0,.18) !important;
   }
-  body > nav > .navlinks {
+  body header > nav > .navlinks {
     width: min(1640px, calc(100% - 100px)) !important;
     max-width: none !important;
     height: 68px !important;
@@ -6452,8 +6452,8 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     gap: 8px !important;
     background: #07194E !important;
   }
-  body > nav > .navlinks > a,
-  body > nav > .navlinks .drop > button {
+  body header > nav > .navlinks > a,
+  body header > nav > .navlinks .drop > button {
     height: 68px !important;
     min-height: 68px !important;
     padding: 0 clamp(12px, 1.25vw, 22px) !important;
@@ -6465,8 +6465,8 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
     white-space: nowrap !important;
     font-size: 13px !important;
   }
-  body > nav > .navlinks .nav-refer { color: #E8B83E !important; }
-  body > nav.nav-scroll-fixed {
+  body header > nav > .navlinks .nav-refer { color: #E8B83E !important; }
+  body header > nav.nav-scroll-fixed {
     position: sticky !important;
     top: 0 !important;
     left: auto !important;
@@ -6505,9 +6505,9 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .topbar .contact-item { position: static !important; width: auto !important; min-width: 0 !important; font-size: 11px !important; }
   body > header > .head > .call { grid-column: 3 !important; position: static !important; width: 100% !important; min-width: 0 !important; height: 54px !important; margin: 0 !important; font-size: 11px !important; }
   body > header > .head > .refer-cta { grid-column: 4 !important; position: static !important; width: 100% !important; min-width: 0 !important; height: 54px !important; margin: 0 !important; font-size: 11px !important; }
-  body > nav { position: sticky !important; top: 0 !important; left: auto !important; transform: none !important; width: 100% !important; margin: 0 !important; z-index: 10020 !important; }
-  body > nav > .navlinks { width: calc(100% - 48px) !important; margin: 0 auto !important; display: flex !important; justify-content: space-between !important; gap: 4px !important; }
-  body > nav.nav-scroll-fixed { position: sticky !important; top: 0 !important; transform: none !important; width: 100% !important; }
+  body header > nav { position: sticky !important; top: 0 !important; left: auto !important; transform: none !important; width: 100% !important; margin: 0 !important; z-index: 10020 !important; }
+  body header > nav > .navlinks { width: calc(100% - 48px) !important; margin: 0 auto !important; display: flex !important; justify-content: space-between !important; gap: 4px !important; }
+  body header > nav.nav-scroll-fixed { position: sticky !important; top: 0 !important; transform: none !important; width: 100% !important; }
 }
 @media (max-width: 900px) {
   body > header { position: relative !important; height: auto !important; min-height: 0 !important; padding: 8px 0 !important; background: #00242D !important; }
@@ -6515,15 +6515,15 @@ body > nav .navlinks .drop:hover > button { color: #E8B83E !important; }
   body > header > .head > .logo-brand { width: min(245px,100%) !important; height: 76px !important; }
   body > header > .head > .topbar, body > header > .head > .call, body > header > .head > .refer-cta { display: none !important; }
   body > header > .head > .hamb { display: flex !important; grid-column: 2 !important; grid-row: 1 !important; align-items: center !important; justify-content: center !important; }
-  body > nav { position: sticky !important; top: 0 !important; left: auto !important; right: auto !important; transform: none !important; width: 100% !important; margin: 0 !important; z-index: 10020 !important; }
-  body > nav.nav-scroll-fixed { position: sticky !important; top: 0 !important; transform: none !important; }
+  body header > nav { position: sticky !important; top: 0 !important; left: auto !important; right: auto !important; transform: none !important; width: 100% !important; margin: 0 !important; z-index: 10020 !important; }
+  body header > nav.nav-scroll-fixed { position: sticky !important; top: 0 !important; transform: none !important; }
 }
 /* END HOME HEADER ALIGNMENT */
 
 
 /* SHAMS LOGO CONTRAST: light brand plate for clear visibility on dark header */
 body > header > .head > .logo-brand,
-body > nav > .mobile-menu-brand {
+body header > nav > .mobile-menu-brand {
   background: #F7F8F4 !important;
   border: 1px solid rgba(232,184,62,.72) !important;
   border-radius: 12px !important;
@@ -6532,7 +6532,7 @@ body > nav > .mobile-menu-brand {
   overflow: hidden !important;
 }
 body > header > .head > .logo-brand img,
-body > nav > .mobile-menu-brand img {
+body header > nav > .mobile-menu-brand img {
   background: transparent !important;
   filter: none !important;
   mix-blend-mode: normal !important;
@@ -6561,7 +6561,7 @@ body > nav > .mobile-menu-brand img {
 
 /* SHAMS logo: remove the light plate; preserve the original transparent artwork */
 body > header > .head > .logo-brand,
-body > nav > .mobile-menu-brand {
+body header > nav > .mobile-menu-brand {
   background: transparent !important;
   border: 0 !important;
   border-radius: 0 !important;
@@ -6570,7 +6570,7 @@ body > nav > .mobile-menu-brand {
   overflow: visible !important;
 }
 body > header > .head > .logo-brand img,
-body > nav > .mobile-menu-brand img {
+body header > nav > .mobile-menu-brand img {
   background: transparent !important;
   filter: drop-shadow(0 0 2px rgba(42, 197, 190, .42))
           drop-shadow(0 1px 2px rgba(255, 204, 75, .22)) !important;
@@ -6588,10 +6588,10 @@ body > nav > .mobile-menu-brand img {
 
 /* SERVICES MEGA MENU — balanced 2x2 layout, centered below navigation */
 @media (min-width: 901px) {
-  body > nav > .navlinks > .drop:has(> .service-mega) {
+  body header > nav > .navlinks > .drop:has(> .service-mega) {
     position: static !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega {
     position: absolute !important;
     top: 100% !important;
     left: 50% !important;
@@ -6618,10 +6618,10 @@ body > nav > .mobile-menu-brand img {
     box-shadow: 0 18px 42px rgba(0,0,0,.32) !important;
     z-index: 12050 !important;
   }
-  body > nav > .navlinks > .drop.open > .dropdown.service-mega {
+  body header > nav > .navlinks > .drop.open > .dropdown.service-mega {
     display: grid !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega > .service-group {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega > .service-group {
     display: flex !important;
     flex-direction: column !important;
     align-items: stretch !important;
@@ -6634,7 +6634,7 @@ body > nav > .mobile-menu-brand img {
     box-shadow: none !important;
     overflow: hidden !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega > .service-group h4 {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega > .service-group h4 {
     display: block !important;
     width: 100% !important;
     margin: 0 0 8px !important;
@@ -6646,7 +6646,7 @@ body > nav > .mobile-menu-brand img {
     letter-spacing: .5px !important;
     border-bottom: 1px solid rgba(232,184,62,.55) !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a {
     display: block !important;
     width: 100% !important;
     min-width: 0 !important;
@@ -6661,16 +6661,16 @@ body > nav > .mobile-menu-brand img {
     border-bottom: 1px solid rgba(216,222,223,.12) !important;
     background: transparent !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a:last-child {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a:last-child {
     border-bottom: 0 !important;
   }
-  body > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a:hover {
+  body header > nav > .navlinks > .drop > .dropdown.service-mega > .service-group a:hover {
     color: #E8B83E !important;
     background: rgba(16,167,161,.12) !important;
   }
 }
 @media (max-width: 900px) {
-  body > nav.mobile-open .navlinks .drop.open > .dropdown.service-mega {
+  body header > nav.mobile-open .navlinks .drop.open > .dropdown.service-mega {
     display: grid !important;
     position: static !important;
     width: 100% !important;
@@ -6685,7 +6685,7 @@ body > nav > .mobile-menu-brand img {
     border: 0 !important;
     box-shadow: none !important;
   }
-  body > nav.mobile-open .navlinks .drop.open > .dropdown.service-mega > .service-group {
+  body header > nav.mobile-open .navlinks .drop.open > .dropdown.service-mega > .service-group {
     padding: 12px !important;
     background: #07383D !important;
     border: 1px solid rgba(16,167,161,.28) !important;
@@ -7137,28 +7137,28 @@ html body .steps> * a:focus-visible,html body .detail-list> * a:focus-visible{
   grid-column:4!important;grid-row:1!important;
   background:#10A7A1!important;color:#fff!important;border:0!important;
  }
- html body>nav{
+ html body header > nav{
   position:relative!important;top:auto!important;left:auto!important;transform:none!important;
   width:100%!important;height:80px!important;min-height:80px!important;
   margin:0!important;padding:0!important;z-index:9999!important;
   background:#07194E!important;box-shadow:none!important;border:0!important;
  }
- html body>nav>.navlinks{
+ html body header > nav>.navlinks{
   width:min(1660px,calc(100% - 116px))!important;height:80px!important;min-height:80px!important;
   margin:0 auto!important;padding:0!important;display:flex!important;
   align-items:stretch!important;justify-content:space-between!important;
   background:#07194E!important;
  }
- html body>nav>.navlinks>a,
- html body>nav>.navlinks>.drop>button{
+ html body header > nav>.navlinks>a,
+ html body header > nav>.navlinks>.drop>button{
   min-height:80px!important;height:80px!important;padding:0 18px!important;
   display:flex!important;align-items:center!important;justify-content:center!important;
   background:transparent!important;color:#fff!important;font-size:15px!important;
   font-weight:800!important;white-space:nowrap!important;
  }
- html body>nav>.navlinks>a:hover,
- html body>nav>.navlinks>.drop>button:hover{color:#E8B83E!important}
- html body>nav>.navlinks>.nav-refer{color:#E8B83E!important}
+ html body header > nav>.navlinks>a:hover,
+ html body header > nav>.navlinks>.drop>button:hover{color:#E8B83E!important}
+ html body header > nav>.navlinks>.nav-refer{color:#E8B83E!important}
  html body>main>.hero{
   height:620px!important;min-height:600px!important;max-height:none!important;
   position:relative!important;overflow:hidden!important;
@@ -7202,18 +7202,18 @@ html body .steps> * a:focus-visible,html body .detail-list> * a:focus-visible{
 
 /* MOBILE SERVICES MENU — category list reference layout */
 @media (max-width:900px){
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
   display:flex!important;flex-direction:column!important;align-items:stretch!important;
   width:100%!important;max-width:100%!important;min-width:0!important;
   padding:0!important;margin:0!important;gap:0!important;
   background:#07194E!important;border:0!important;border-radius:0!important;
   box-shadow:none!important;overflow:visible!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
   display:flex!important;flex-direction:column!important;width:100%!important;
   min-width:0!important;background:#07194E!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
   display:flex!important;align-items:center!important;justify-content:space-between!important;
   width:100%!important;min-height:59px!important;height:auto!important;
   margin:0!important;padding:0 18px 0 10px!important;
@@ -7222,29 +7222,29 @@ html body .steps> * a:focus-visible,html body .detail-list> * a:focus-visible{
   border-left:0!important;border-radius:0!important;text-align:left!important;
   font:600 16px/1.35 "DM Sans",sans-serif!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat::after{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat::after{
   content:"›";display:block!important;color:#F5F7FA!important;
   font:700 27px/1 Arial,sans-serif!important;margin-left:14px!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat:hover,
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat.active{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat:hover,
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat.active{
   color:#fff!important;background:#0B205A!important;
   border-left:0!important;padding-left:10px!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels{
   display:none!important;width:100%!important;min-height:0!important;
   padding:0!important;margin:0!important;background:#07194E!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels:has(.mega-panel.active){
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels:has(.mega-panel.active){
   display:block!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{
   display:none!important;min-height:0!important;background:#07194E!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{
   display:flex!important;flex-direction:column!important;
  }
- body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
+ body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
   display:block!important;width:100%!important;min-height:46px!important;
   padding:12px 16px 12px 24px!important;margin:0!important;
   color:#F5F7FA!important;background:#0B205A!important;
@@ -7367,8 +7367,8 @@ footer.shams-site-footer .shams-footer-social a[aria-label="TikTok"]{color:#111!
   html body>header>.head>.logo-brand{height:88px!important}
   html body>header>.head>.topbar>.topflex{grid-template-columns:1fr!important;gap:5px!important}
   html body>header>.head>.topbar .contact-item:nth-child(3){display:none!important}
-  html body>nav>.navlinks{width:calc(100% - 32px)!important}
-  html body>nav>.navlinks>a,html body>nav>.navlinks>.drop>button{padding:0 9px!important;font-size:12px!important}
+  html body header > nav>.navlinks{width:calc(100% - 32px)!important}
+  html body header > nav>.navlinks>a,html body header > nav>.navlinks>.drop>button{padding:0 9px!important;font-size:12px!important}
   html body>main>.hero>.herotext{width:calc(100% - 80px)!important}
 }
 @media (min-width:1451px){
@@ -7384,7 +7384,7 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
 @media (max-width:900px){
   html,body{max-width:100%!important;overflow-x:hidden!important}
   body.mobile-menu-open{overflow:hidden!important}
-  body>nav.mobile-open{
+  body header > nav.mobile-open{
     position:fixed!important;
     inset:0!important;
     top:0!important;right:0!important;bottom:0!important;left:0!important;
@@ -7401,8 +7401,8 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
     box-shadow:none!important;border:0!important;border-radius:0!important;
   }
   /* The original logo already remains in the top header; avoid a second logo in the drawer. */
-  body>nav.mobile-open>.mobile-menu-brand{display:none!important}
-  body>nav.mobile-open>.mobile-menu-close{
+  body header > nav.mobile-open>.mobile-menu-brand{display:none!important}
+  body header > nav.mobile-open>.mobile-menu-close{
     position:fixed!important;top:16px!important;right:16px!important;
     z-index:2147483001!important;
     display:flex!important;align-items:center!important;justify-content:center!important;
@@ -7412,7 +7412,7 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
     border:1px solid rgba(255,255,255,.24)!important;border-radius:12px!important;
     font-size:30px!important;line-height:1!important;
   }
-  body>nav.mobile-open>.navlinks{
+  body header > nav.mobile-open>.navlinks{
     position:relative!important;left:auto!important;right:auto!important;top:auto!important;
     display:flex!important;flex-direction:column!important;align-items:stretch!important;
     justify-content:flex-start!important;
@@ -7422,9 +7422,9 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
     gap:0!important;overflow:visible!important;
     background:transparent!important;
   }
-  body>nav.mobile-open>.navlinks>a,
-  body>nav.mobile-open>.navlinks>.drop>.drop-trigger,
-  body>nav.mobile-open>.navlinks>.drop>button{
+  body header > nav.mobile-open>.navlinks>a,
+  body header > nav.mobile-open>.navlinks>.drop>.drop-trigger,
+  body header > nav.mobile-open>.navlinks>.drop>button{
     display:flex!important;align-items:center!important;justify-content:flex-start!important;
     width:100%!important;min-width:0!important;
     min-height:54px!important;height:auto!important;
@@ -7436,43 +7436,43 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
     letter-spacing:.7px!important;text-align:left!important;
     white-space:normal!important;
   }
-  body>nav.mobile-open>.navlinks>.drop{display:block!important;width:100%!important;margin:0!important}
-  body>nav.mobile-open>.navlinks>.drop>button{position:relative!important}
-  body>nav.mobile-open>.navlinks>.drop>button::after{
+  body header > nav.mobile-open>.navlinks>.drop{display:block!important;width:100%!important;margin:0!important}
+  body header > nav.mobile-open>.navlinks>.drop>button{position:relative!important}
+  body header > nav.mobile-open>.navlinks>.drop>button::after{
     margin-left:auto!important;font-size:20px!important;line-height:1!important;
   }
-  body>nav.mobile-open>.navlinks>.nav-refer{
+  body header > nav.mobile-open>.navlinks>.nav-refer{
     justify-content:center!important;margin-top:14px!important;
     min-height:48px!important;padding:12px 16px!important;
     color:#07194E!important;background:#E8B83E!important;
     border:0!important;border-radius:6px!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega){
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega){
     position:static!important;display:flex!important;flex-direction:column!important;
     width:100%!important;min-width:0!important;max-width:100%!important;
     margin:0!important;padding:4px 0 8px 12px!important;
     background:#0B205A!important;border:0!important;border-radius:0!important;
     box-shadow:none!important;overflow:visible!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega)>a{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega)>a{
     display:block!important;width:100%!important;min-height:42px!important;
     padding:11px 14px!important;margin:0!important;
     color:#F5F7FA!important;background:transparent!important;
     border:0!important;border-bottom:1px solid rgba(255,255,255,.10)!important;
     font-size:13px!important;line-height:1.4!important;white-space:normal!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
     display:flex!important;flex-direction:column!important;
     position:static!important;width:100%!important;max-width:100%!important;min-width:0!important;
     margin:0!important;padding:0!important;gap:0!important;
     background:#0B205A!important;border:0!important;border-radius:0!important;
     box-shadow:none!important;overflow:visible!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
     display:flex!important;flex-direction:column!important;width:100%!important;
     margin:0!important;padding:0!important;background:transparent!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
     display:flex!important;align-items:center!important;justify-content:space-between!important;
     width:100%!important;min-height:46px!important;height:auto!important;
     margin:0!important;padding:11px 16px!important;
@@ -7480,14 +7480,14 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
     border:0!important;border-bottom:1px solid rgba(255,255,255,.10)!important;
     border-radius:0!important;text-align:left!important;font-size:13px!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels{
     display:none!important;width:100%!important;margin:0!important;padding:0!important;
     background:#102B67!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels:has(.mega-panel.active){display:block!important}
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{display:none!important}
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{display:flex!important;flex-direction:column!important}
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panels:has(.mega-panel.active){display:block!important}
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{display:none!important}
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{display:flex!important;flex-direction:column!important}
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
     display:block!important;width:100%!important;min-height:42px!important;
     margin:0!important;padding:10px 18px 10px 26px!important;
     color:#F5F7FA!important;background:#102B67!important;
@@ -7496,9 +7496,9 @@ footer.shams-site-footer .shams-footer-logo img{display:block!important;object-f
   }
 }
 @media(max-width:420px){
-  body>nav.mobile-open>.navlinks{width:calc(100% - 40px)!important;margin-top:72px!important}
-  body>nav.mobile-open>.navlinks>a,
-  body>nav.mobile-open>.navlinks>.drop>button{min-height:50px!important;padding:12px 14px!important;font-size:14px!important}
+  body header > nav.mobile-open>.navlinks{width:calc(100% - 40px)!important;margin-top:72px!important}
+  body header > nav.mobile-open>.navlinks>a,
+  body header > nav.mobile-open>.navlinks>.drop>button{min-height:50px!important;padding:12px 14px!important;font-size:14px!important}
 }
 
 
@@ -7792,7 +7792,7 @@ body:has(> main > .hero#home) .calculator form{
 
 /* SHAMS LOGO CLARITY PASS — transparent artwork, crisp on dark header */
 html body>header>.head>.logo-brand,
-html body>nav>.mobile-menu-brand{
+html body header > nav>.mobile-menu-brand{
   background:transparent!important;
   border:0!important;
   border-radius:0!important;
@@ -7801,7 +7801,7 @@ html body>nav>.mobile-menu-brand{
   overflow:visible!important;
 }
 html body>header>.head>.logo-brand img,
-html body>nav>.mobile-menu-brand img{
+html body header > nav>.mobile-menu-brand img{
   display:block!important;
   width:100%!important;
   height:100%!important;
@@ -8058,40 +8058,40 @@ body>main .outlinebtn{
 }
 
 /* Header dropdowns and nested navigation use the same dark SHAMS palette. */
-body>nav,body>header nav{background:#071A32!important}
-body>nav .dropdown,body>header nav .dropdown,
-body>nav .sub,body>header nav .sub,
-body>nav .subdropdown,body>header nav .subdropdown{
+body header > nav,body>header nav{background:#071A32!important}
+body header > nav .dropdown,body>header nav .dropdown,
+body header > nav .sub,body>header nav .sub,
+body header > nav .subdropdown,body>header nav .subdropdown{
   background:#0A2938!important;
   border-color:var(--shams-gold)!important;
   box-shadow:0 18px 38px rgba(0,0,0,.34)!important;
 }
-body>nav .dropdown a,body>header nav .dropdown a,
-body>nav .nested>button,body>header nav .nested>button,
-body>nav .subdropdown a,body>header nav .subdropdown a{
+body header > nav .dropdown a,body>header nav .dropdown a,
+body header > nav .nested>button,body>header nav .nested>button,
+body header > nav .subdropdown a,body>header nav .subdropdown a{
   background:transparent!important;
   color:#E0E9E8!important;
 }
-body>nav .dropdown a:hover,body>header nav .dropdown a:hover,
-body>nav .nested>button:hover,body>header nav .nested>button:hover,
-body>nav .subdropdown a:hover,body>header nav .subdropdown a:hover{
+body header > nav .dropdown a:hover,body>header nav .dropdown a:hover,
+body header > nav .nested>button:hover,body>header nav .nested>button:hover,
+body header > nav .subdropdown a:hover,body>header nav .subdropdown a:hover{
   background:#12464C!important;color:var(--shams-gold-soft)!important;
 }
-body>nav .service-mega,body>header nav .service-mega,
-body>nav .mega-cats,body>header nav .mega-cats,
-body>nav .mega-panels,body>header nav .mega-panels{
+body header > nav .service-mega,body>header nav .service-mega,
+body header > nav .mega-cats,body>header nav .mega-cats,
+body header > nav .mega-panels,body>header nav .mega-panels{
   background:#071A32!important;
 }
-body>nav .mega-cat,body>header nav .mega-cat,
-body>nav .mega-panel a,body>header nav .mega-panel a{
+body header > nav .mega-cat,body>header nav .mega-cat,
+body header > nav .mega-panel a,body>header nav .mega-panel a{
   color:#E0E9E8!important;
 }
-body>nav .mega-cat:hover,body>nav .mega-cat.active,
+body header > nav .mega-cat:hover,body header > nav .mega-cat.active,
 body>header nav .mega-cat:hover,body>header nav .mega-cat.active,
-body>nav .mega-panel a:hover,body>header nav .mega-panel a:hover{
+body header > nav .mega-panel a:hover,body>header nav .mega-panel a:hover{
   background:#12464C!important;color:var(--shams-gold-soft)!important;
 }
-body>nav .mega-panel a,body>header nav .mega-panel a{
+body header > nav .mega-panel a,body>header nav .mega-panel a{
   border-bottom-color:rgba(217,173,82,.16)!important;
 }
 
@@ -8119,7 +8119,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* MOBILE MENU REBUILD V82 — reference-inspired split layout */
 @media(max-width:640px){
-  body>nav.mobile-open{
+  body header > nav.mobile-open{
     position:fixed!important;inset:0!important;z-index:10020!important;
     display:block!important;width:100vw!important;height:100dvh!important;
     min-height:100dvh!important;max-height:100dvh!important;
@@ -8127,7 +8127,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     background:#07164f!important;border:0!important;border-radius:0!important;
     box-shadow:none!important;
   }
-  body>nav.mobile-open>.mobile-menu-brand{
+  body header > nav.mobile-open>.mobile-menu-brand{
     display:flex!important;position:absolute!important;
     left:4.5vw!important;top:50%!important;transform:translateY(-50%)!important;
     width:40vw!important;max-width:190px!important;height:90px!important;
@@ -8135,19 +8135,19 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     justify-content:center!important;background:transparent!important;
     border:0!important;box-shadow:none!important;z-index:2!important;
   }
-  body>nav.mobile-open>.mobile-menu-brand img{
+  body header > nav.mobile-open>.mobile-menu-brand img{
     display:block!important;width:100%!important;height:100%!important;
     object-fit:contain!important;object-position:center!important;
     background:transparent!important;filter:none!important;
   }
-  body>nav.mobile-open>.mobile-menu-close{
+  body header > nav.mobile-open>.mobile-menu-close{
     display:flex!important;position:absolute!important;top:18px!important;right:22px!important;
     width:42px!important;height:42px!important;align-items:center!important;
     justify-content:center!important;padding:0!important;border:0!important;
     background:transparent!important;color:#fff!important;font:400 38px/1 Arial,sans-serif!important;
     cursor:pointer!important;z-index:5!important;
   }
-  body>nav.mobile-open>.navlinks{
+  body header > nav.mobile-open>.navlinks{
     position:absolute!important;top:72px!important;right:4.5vw!important;
     width:43vw!important;max-width:310px!important;height:calc(100dvh - 96px)!important;
     max-height:calc(100dvh - 96px)!important;min-height:0!important;
@@ -8156,8 +8156,8 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     flex-direction:column!important;align-items:stretch!important;gap:0!important;
     scrollbar-width:thin!important;scrollbar-color:#53628e transparent!important;
   }
-  body>nav.mobile-open>.navlinks>a,
-  body>nav.mobile-open>.navlinks>.drop>button{
+  body header > nav.mobile-open>.navlinks>a,
+  body header > nav.mobile-open>.navlinks>.drop>button{
     display:flex!important;width:100%!important;min-height:52px!important;
     height:auto!important;align-items:center!important;justify-content:space-between!important;
     padding:12px 4px!important;margin:0!important;
@@ -8168,76 +8168,76 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     letter-spacing:.7px!important;text-transform:uppercase!important;
     white-space:normal!important;
   }
-  body>nav.mobile-open>.navlinks>.drop{display:block!important;width:100%!important;margin:0!important}
-  body>nav.mobile-open>.navlinks>.drop>button:after{
+  body header > nav.mobile-open>.navlinks>.drop{display:block!important;width:100%!important;margin:0!important}
+  body header > nav.mobile-open>.navlinks>.drop>button:after{
     content:"⌄";display:inline-block;margin-left:8px;color:#f1d16c;
     font-size:19px;line-height:1;flex:0 0 auto;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega){
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega){
     display:block!important;position:static!important;width:100%!important;
     max-width:none!important;max-height:none!important;overflow:visible!important;
     padding:4px 0 8px 10px!important;margin:0!important;
     background:#09113b!important;border:0!important;box-shadow:none!important;
     transform:none!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega)>a,
-  body>nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega) .subdrop-trigger{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega)>a,
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown:not(.service-mega) .subdrop-trigger{
     display:block!important;width:100%!important;padding:10px 8px!important;
     color:#e6edff!important;background:transparent!important;
     border:0!important;border-bottom:1px solid rgba(255,255,255,.09)!important;
     font:500 12px/1.4 "DM Sans",Arial,sans-serif!important;text-transform:none!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega{
     display:block!important;position:static!important;width:100%!important;
     max-width:none!important;max-height:none!important;overflow:visible!important;
     padding:7px 0 10px 8px!important;margin:0!important;
     background:#09113b!important;border:0!important;box-shadow:none!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-cats{
     display:flex!important;flex-direction:column!important;gap:0!important;
     background:transparent!important;border:0!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-cat{
     min-height:38px!important;padding:8px!important;text-align:left!important;
     color:#e6edff!important;background:transparent!important;
     border:0!important;border-bottom:1px solid rgba(255,255,255,.1)!important;
     font:600 11px/1.3 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-panels{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega>.mega-panels{
     display:block!important;background:transparent!important;border:0!important;padding:0!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel{
     display:none!important;background:transparent!important;padding:0!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel.active{
     display:flex!important;flex-direction:column!important;gap:0!important;
   }
-  body>nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
+  body header > nav.mobile-open .navlinks .drop.open>.dropdown.service-mega .mega-panel a{
     display:block!important;padding:9px 8px!important;color:#dce6ff!important;
     background:transparent!important;border:0!important;
     border-bottom:1px solid rgba(255,255,255,.08)!important;
     font:500 11px/1.4 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav.mobile-open .navlinks .drop.open .subdropdown{
+  body header > nav.mobile-open .navlinks .drop.open .subdropdown{
     display:none!important;position:static!important;width:100%!important;
     padding:4px 0 4px 10px!important;background:#0a1b49!important;
     border:0!important;box-shadow:none!important;
   }
-  body>nav.mobile-open .navlinks .drop.open .subdrop.open>.subdropdown{display:block!important}
-  body>nav.mobile-open .navlinks .nav-refer{display:none!important}
+  body header > nav.mobile-open .navlinks .drop.open .subdrop.open>.subdropdown{display:block!important}
+  body header > nav.mobile-open .navlinks .nav-refer{display:none!important}
   body:has(>nav.mobile-open){overflow:hidden!important}
 }
 @media(max-width:380px){
-  body>nav.mobile-open>.mobile-menu-brand{left:3vw!important;width:37vw!important}
-  body>nav.mobile-open>.navlinks{right:3vw!important;width:48vw!important}
-  body>nav.mobile-open>.navlinks>a,
-  body>nav.mobile-open>.navlinks>.drop>button{font-size:12px!important}
+  body header > nav.mobile-open>.mobile-menu-brand{left:3vw!important;width:37vw!important}
+  body header > nav.mobile-open>.navlinks{right:3vw!important;width:48vw!important}
+  body header > nav.mobile-open>.navlinks>a,
+  body header > nav.mobile-open>.navlinks>.drop>button{font-size:12px!important}
 }
 
 
 /* V83 FIX: nested Free Zone submenu stays collapsed until explicitly tapped */
 @media(max-width:900px){
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdropdown{
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdropdown{
     display:none!important;
     visibility:hidden!important;
     max-height:0!important;
@@ -8246,7 +8246,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     padding-bottom:0!important;
     margin:0!important;
   }
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop.open>.subdropdown{
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop.open>.subdropdown{
     display:block!important;
     visibility:visible!important;
     max-height:none!important;
@@ -8254,21 +8254,21 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     padding:4px 0 4px 10px!important;
     margin:4px 0 8px 8px!important;
   }
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop:focus-within>.subdropdown:not(.open){
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop:focus-within>.subdropdown:not(.open){
     display:none!important;visibility:hidden!important;max-height:0!important;
     overflow:hidden!important;padding-top:0!important;padding-bottom:0!important;
     margin:0!important;
   }
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdrop-trigger{
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdrop-trigger{
     display:flex!important;align-items:center!important;justify-content:space-between!important;
     min-height:48px!important;padding:10px 12px!important;
     color:#E8EEF9!important;background:#0A214B!important;
     border-bottom:1px solid rgba(255,255,255,.12)!important;
   }
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop.open>.subdrop-trigger{
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop.open>.subdrop-trigger{
     color:#E8C979!important;
   }
-  body>nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdropdown>a{
+  body header > nav.mobile-open .navlinks .drop>.company-menu>.subdrop>.subdropdown>a{
     display:block!important;background:#0D3940!important;color:#D8E4E5!important;
     padding:11px 14px!important;border-bottom:1px solid rgba(255,255,255,.09)!important;
     line-height:1.45!important;
@@ -8279,7 +8279,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 /* V84 DESKTOP NAV — horizontal reference layout, click-only dropdowns */
 @media(min-width:901px){
   body>header{position:relative!important;z-index:10010!important}
-  body>nav{
+  body header > nav{
     position:relative!important;z-index:10000!important;
     display:block!important;width:100%!important;min-height:70px!important;
     height:auto!important;max-height:none!important;margin:0!important;
@@ -8287,15 +8287,15 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     background:#07164F!important;border:0!important;border-radius:0!important;
     box-shadow:0 8px 20px rgba(0,0,0,.12)!important;
   }
-  body>nav>.navlinks{
+  body header > nav>.navlinks{
     display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
     align-items:stretch!important;justify-content:flex-start!important;
     gap:0!important;width:min(1240px,calc(100% - 48px))!important;
     min-height:70px!important;height:auto!important;margin:0 auto!important;
     padding:0!important;overflow:visible!important;
   }
-  body>nav>.navlinks>a,
-  body>nav>.navlinks>.drop>button{
+  body header > nav>.navlinks>a,
+  body header > nav>.navlinks>.drop>button{
     display:flex!important;align-items:center!important;justify-content:center!important;
     min-height:70px!important;height:70px!important;padding:0 22px!important;
     margin:0!important;background:transparent!important;color:#F5F7FF!important;
@@ -8304,14 +8304,14 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     font:700 14px/1.2 "DM Sans",Arial,sans-serif!important;
     letter-spacing:.55px!important;text-transform:uppercase!important;
   }
-  body>nav>.navlinks>a:hover,
-  body>nav>.navlinks>.drop>button:hover,
-  body>nav>.navlinks>.drop.open>button{
+  body header > nav>.navlinks>a:hover,
+  body header > nav>.navlinks>.drop>button:hover,
+  body header > nav>.navlinks>.drop.open>button{
     color:#F1D16C!important;background:rgba(255,255,255,.035)!important;
     border-bottom-color:#D9AD52!important;
   }
-  body>nav>.navlinks>.drop{position:relative!important;display:block!important;margin:0!important}
-  body>nav>.navlinks>.drop>.dropdown{
+  body header > nav>.navlinks>.drop{position:relative!important;display:block!important;margin:0!important}
+  body header > nav>.navlinks>.drop>.dropdown{
     display:none!important;position:absolute!important;top:100%!important;left:0!important;
     z-index:10030!important;min-width:245px!important;width:max-content!important;
     max-width:360px!important;max-height:min(70vh,620px)!important;overflow-y:auto!important;
@@ -8320,13 +8320,13 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     box-shadow:0 18px 36px rgba(0,0,0,.3)!important;border-radius:0 0 8px 8px!important;
     transform:none!important;
   }
-  body>nav>.navlinks>.drop.open>.dropdown{display:block!important}
-  body>nav>.navlinks>.drop:hover>.dropdown,
-  body>nav>.navlinks>.drop:focus-within>.dropdown{display:none!important}
-  body>nav>.navlinks>.drop.open:hover>.dropdown,
-  body>nav>.navlinks>.drop.open:focus-within>.dropdown{display:block!important}
-  body>nav>.navlinks>.drop>.dropdown>a,
-  body>nav>.navlinks>.drop>.dropdown .subdrop-trigger{
+  body header > nav>.navlinks>.drop.open>.dropdown{display:block!important}
+  body header > nav>.navlinks>.drop:hover>.dropdown,
+  body header > nav>.navlinks>.drop:focus-within>.dropdown{display:none!important}
+  body header > nav>.navlinks>.drop.open:hover>.dropdown,
+  body header > nav>.navlinks>.drop.open:focus-within>.dropdown{display:block!important}
+  body header > nav>.navlinks>.drop>.dropdown>a,
+  body header > nav>.navlinks>.drop>.dropdown .subdrop-trigger{
     display:flex!important;align-items:center!important;justify-content:space-between!important;
     width:100%!important;min-height:48px!important;height:auto!important;
     padding:12px 18px!important;color:#E8EEF9!important;background:#07164F!important;
@@ -8334,62 +8334,62 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     font:500 14px/1.4 "DM Sans",Arial,sans-serif!important;
     text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
   }
-  body>nav>.navlinks>.drop>.dropdown>a:hover,
-  body>nav>.navlinks>.drop>.dropdown .subdrop-trigger:hover{
+  body header > nav>.navlinks>.drop>.dropdown>a:hover,
+  body header > nav>.navlinks>.drop>.dropdown .subdrop-trigger:hover{
     color:#F1D16C!important;background:#0D3940!important;
   }
-  body>nav .company-menu>.subdrop{position:relative!important;display:block!important}
-  body>nav .company-menu .subdropdown{
+  body header > nav .company-menu>.subdrop{position:relative!important;display:block!important}
+  body header > nav .company-menu .subdropdown{
     display:none!important;position:absolute!important;left:100%!important;top:0!important;
     min-width:280px!important;max-width:360px!important;max-height:65vh!important;
     overflow-y:auto!important;margin:0!important;padding:0!important;
     background:#07164F!important;border:1px solid rgba(217,173,82,.24)!important;
     box-shadow:0 16px 32px rgba(0,0,0,.28)!important;
   }
-  body>nav .company-menu .subdrop.open>.subdropdown{display:block!important}
-  body>nav .company-menu .subdrop:hover>.subdropdown,
-  body>nav .company-menu .subdrop:focus-within>.subdropdown{display:none!important}
-  body>nav .company-menu .subdrop.open:hover>.subdropdown,
-  body>nav .company-menu .subdrop.open:focus-within>.subdropdown{display:block!important}
-  body>nav .company-menu .subdropdown>a{
+  body header > nav .company-menu .subdrop.open>.subdropdown{display:block!important}
+  body header > nav .company-menu .subdrop:hover>.subdropdown,
+  body header > nav .company-menu .subdrop:focus-within>.subdropdown{display:none!important}
+  body header > nav .company-menu .subdrop.open:hover>.subdropdown,
+  body header > nav .company-menu .subdrop.open:focus-within>.subdropdown{display:block!important}
+  body header > nav .company-menu .subdropdown>a{
     display:block!important;padding:12px 16px!important;color:#E8EEF9!important;
     background:#0D3940!important;border-bottom:1px solid rgba(255,255,255,.1)!important;
     font:500 14px/1.45 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav .company-menu .subdropdown>a:hover{background:#12464C!important;color:#F1D16C!important}
-  body>nav .service-mega{
+  body header > nav .company-menu .subdropdown>a:hover{background:#12464C!important;color:#F1D16C!important}
+  body header > nav .service-mega{
     display:none!important;grid-template-columns:190px minmax(220px,1fr)!important;
     min-width:410px!important;max-width:620px!important;overflow:visible!important;
   }
-  body>nav .drop.open>.service-mega{display:grid!important}
-  body>nav .service-mega>.mega-cats{
+  body header > nav .drop.open>.service-mega{display:grid!important}
+  body header > nav .service-mega>.mega-cats{
     display:flex!important;flex-direction:column!important;gap:0!important;
     background:#07164F!important;border-right:1px solid rgba(255,255,255,.1)!important;
   }
-  body>nav .service-mega .mega-cat{
+  body header > nav .service-mega .mega-cat{
     min-height:48px!important;padding:12px 16px!important;text-align:left!important;
     color:#E8EEF9!important;background:#07164F!important;border:0!important;
     border-bottom:1px solid rgba(255,255,255,.1)!important;
     font:600 14px/1.35 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav .service-mega .mega-cat.active,
-  body>nav .service-mega .mega-cat:hover{background:#0D3940!important;color:#F1D16C!important}
-  body>nav .service-mega>.mega-panels{display:block!important;background:#0D3940!important}
-  body>nav .service-mega .mega-panel{display:none!important}
-  body>nav .service-mega .mega-panel.active{display:flex!important;flex-direction:column!important}
-  body>nav .service-mega .mega-panel a{
+  body header > nav .service-mega .mega-cat.active,
+  body header > nav .service-mega .mega-cat:hover{background:#0D3940!important;color:#F1D16C!important}
+  body header > nav .service-mega>.mega-panels{display:block!important;background:#0D3940!important}
+  body header > nav .service-mega .mega-panel{display:none!important}
+  body header > nav .service-mega .mega-panel.active{display:flex!important;flex-direction:column!important}
+  body header > nav .service-mega .mega-panel a{
     display:block!important;padding:12px 16px!important;color:#E8EEF9!important;
     background:#0D3940!important;border-bottom:1px solid rgba(255,255,255,.1)!important;
     font:500 14px/1.4 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav .service-mega .mega-panel a:hover{background:#12464C!important;color:#F1D16C!important}
-  body>nav>.mobile-menu-brand,body>nav>.mobile-menu-close{display:none!important}
+  body header > nav .service-mega .mega-panel a:hover{background:#12464C!important;color:#F1D16C!important}
+  body header > nav>.mobile-menu-brand,body header > nav>.mobile-menu-close{display:none!important}
 }
 
 
 /* V85 SERVICES MEGA MENU — click category, show matching links immediately beside it */
 @media(min-width:901px){
-  body>nav>.navlinks>.drop>.dropdown.service-mega{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega{
     display:none!important;
     position:absolute!important;top:100%!important;left:0!important;
     grid-template-columns:210px minmax(270px,1fr)!important;
@@ -8401,17 +8401,17 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     box-shadow:0 18px 36px rgba(0,0,0,.32)!important;
     transform:none!important;gap:0!important;
   }
-  body>nav>.navlinks>.drop.open>.dropdown.service-mega{
+  body header > nav>.navlinks>.drop.open>.dropdown.service-mega{
     display:grid!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega>.mega-cats{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega>.mega-cats{
     display:flex!important;flex-direction:column!important;align-items:stretch!important;
     min-width:0!important;width:100%!important;height:100%!important;
     padding:0!important;margin:0!important;gap:0!important;
     background:#07164F!important;border:0!important;
     border-right:1px solid rgba(255,255,255,.13)!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-cat{
     display:flex!important;align-items:center!important;justify-content:space-between!important;
     width:100%!important;min-height:48px!important;height:auto!important;
     padding:13px 16px!important;margin:0!important;text-align:left!important;
@@ -8420,28 +8420,28 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     border-radius:0!important;font:600 14px/1.35 "DM Sans",Arial,sans-serif!important;
     white-space:normal!important;cursor:pointer!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat::after{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-cat::after{
     content:"›";font-size:22px;line-height:1;color:#F1D16C;margin-left:12px;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat.active,
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-cat.active,
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
     color:#F1D16C!important;background:#10285C!important;
     box-shadow:inset 3px 0 0 #D9AD52!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega>.mega-panels{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega>.mega-panels{
     display:block!important;position:relative!important;
     width:100%!important;min-width:0!important;min-height:100%!important;
     max-height:min(72vh,640px)!important;overflow-y:auto!important;
     padding:0!important;margin:0!important;background:#0D3940!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-panel{
     display:none!important;width:100%!important;min-height:100%!important;
     padding:0!important;margin:0!important;background:#0D3940!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel.active{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-panel.active{
     display:flex!important;flex-direction:column!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a{
     display:flex!important;align-items:center!important;width:100%!important;
     min-height:48px!important;height:auto!important;padding:13px 18px!important;
     margin:0!important;color:#E8EEF9!important;background:#0D3940!important;
@@ -8449,7 +8449,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     font:500 14px/1.4 "DM Sans",Arial,sans-serif!important;
     text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
   }
-  body>nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
+  body header > nav>.navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
     color:#F1D16C!important;background:#12464C!important;
   }
 }
@@ -8457,25 +8457,25 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* V86 — Services dropdown: category list on left, matching links on right */
 @media(min-width:901px){
- body>nav .navlinks>.drop>.dropdown.service-mega{display:none!important;position:absolute!important;top:100%!important;left:0!important;width:460px!important;min-width:460px!important;max-width:90vw!important;grid-template-columns:235px 225px!important;align-items:stretch!important;padding:0!important;margin:0!important;overflow:visible!important;background:#061747!important;border:0!important;border-radius:0!important;box-shadow:0 12px 28px #0004!important}
- body>nav .navlinks>.drop.open>.dropdown.service-mega{display:grid!important}
- body>nav .navlinks>.drop>.dropdown.service-mega>.mega-cats{display:flex!important;flex-direction:column!important;width:235px!important;background:#061747!important;border:0!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;min-height:57px!important;padding:0 22px!important;margin:0!important;background:#061747!important;color:#fff!important;border:0!important;border-bottom:1px solid #ffffff20!important;border-radius:0!important;text-align:left!important;font:600 15px/1.35 "DM Sans",Arial,sans-serif!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:after{content:"›";font-size:24px;line-height:1;color:#fff;margin-left:12px}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat.active,body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:hover{background:#0b205a!important;color:#fff!important;box-shadow:inset 3px 0 #315bd6!important}
- body>nav .navlinks>.drop>.dropdown.service-mega>.mega-panels{display:block!important;width:225px!important;min-height:228px!important;padding:0!important;margin:0!important;overflow:visible!important;background:#071b51!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel{display:none!important;flex-direction:column!important;width:100%!important;min-height:100%!important;padding:0!important;margin:0!important;background:#071b51!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel.active{display:flex!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a{display:flex!important;align-items:center!important;min-height:57px!important;width:100%!important;padding:12px 22px!important;margin:0!important;color:#fff!important;background:#071b51!important;border:0!important;border-bottom:1px solid #ffffff20!important;font:600 14px/1.4 "DM Sans",Arial,sans-serif!important;text-transform:none!important;letter-spacing:0!important;white-space:normal!important}
- body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{color:#ffdc42!important;background:#102b70!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega{display:none!important;position:absolute!important;top:100%!important;left:0!important;width:460px!important;min-width:460px!important;max-width:90vw!important;grid-template-columns:235px 225px!important;align-items:stretch!important;padding:0!important;margin:0!important;overflow:visible!important;background:#061747!important;border:0!important;border-radius:0!important;box-shadow:0 12px 28px #0004!important}
+ body header > nav .navlinks>.drop.open>.dropdown.service-mega{display:grid!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega>.mega-cats{display:flex!important;flex-direction:column!important;width:235px!important;background:#061747!important;border:0!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;min-height:57px!important;padding:0 22px!important;margin:0!important;background:#061747!important;color:#fff!important;border:0!important;border-bottom:1px solid #ffffff20!important;border-radius:0!important;text-align:left!important;font:600 15px/1.35 "DM Sans",Arial,sans-serif!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat:after{content:"›";font-size:24px;line-height:1;color:#fff;margin-left:12px}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat.active,body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat:hover{background:#0b205a!important;color:#fff!important;box-shadow:inset 3px 0 #315bd6!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega>.mega-panels{display:block!important;width:225px!important;min-height:228px!important;padding:0!important;margin:0!important;overflow:visible!important;background:#071b51!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel{display:none!important;flex-direction:column!important;width:100%!important;min-height:100%!important;padding:0!important;margin:0!important;background:#071b51!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel.active{display:flex!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel a{display:flex!important;align-items:center!important;min-height:57px!important;width:100%!important;padding:12px 22px!important;margin:0!important;color:#fff!important;background:#071b51!important;border:0!important;border-bottom:1px solid #ffffff20!important;font:600 14px/1.4 "DM Sans",Arial,sans-serif!important;text-transform:none!important;letter-spacing:0!important;white-space:normal!important}
+ body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{color:#ffdc42!important;background:#102b70!important}
 }
 @media(max-width:900px){nav.mobile-open .service-mega{grid-template-columns:40% 60%!important;width:100%!important}nav.mobile-open .mega-panels{min-width:0!important}nav.mobile-open .mega-panel.active{display:flex!important}}
 
 
 /* V87 — Desktop nested Company Setup submenu opens on hover and keyboard focus */
 @media(min-width:901px){
- body>nav .company-menu>.subdrop{position:relative!important}
- body>nav .company-menu>.subdrop>.subdropdown{
+ body header > nav .company-menu>.subdrop{position:relative!important}
+ body header > nav .company-menu>.subdrop>.subdropdown{
    display:none!important;position:absolute!important;left:100%!important;top:0!important;
    z-index:10060!important;min-width:310px!important;width:340px!important;max-width:420px!important;
    max-height:min(68vh,600px)!important;overflow-y:auto!important;
@@ -8483,34 +8483,34 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
    border:0!important;border-top:2px solid #e2b83e!important;
    box-shadow:0 14px 32px rgba(0,0,0,.32)!important;transform:none!important;
  }
- body>nav .company-menu>.subdrop:hover>.subdropdown,
- body>nav .company-menu>.subdrop:focus-within>.subdropdown,
- body>nav .company-menu>.subdrop.open>.subdropdown{display:block!important}
- body>nav .company-menu>.subdrop>.subdrop-trigger{position:relative!important}
- body>nav .company-menu>.subdrop>.subdrop-trigger span{margin-left:18px!important;color:#e2b83e!important}
- body>nav .company-menu>.subdrop>.subdropdown>a{
+ body header > nav .company-menu>.subdrop:hover>.subdropdown,
+ body header > nav .company-menu>.subdrop:focus-within>.subdropdown,
+ body header > nav .company-menu>.subdrop.open>.subdropdown{display:block!important}
+ body header > nav .company-menu>.subdrop>.subdrop-trigger{position:relative!important}
+ body header > nav .company-menu>.subdrop>.subdrop-trigger span{margin-left:18px!important;color:#e2b83e!important}
+ body header > nav .company-menu>.subdrop>.subdropdown>a{
    display:block!important;width:100%!important;padding:13px 17px!important;
    color:#eef3fb!important;background:#07194e!important;
    border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;
    font:500 13px/1.45 "DM Sans",Arial,sans-serif!important;
    text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
  }
- body>nav .company-menu>.subdrop>.subdropdown>a:hover{background:#0d3940!important;color:#f1d16c!important}
+ body header > nav .company-menu>.subdrop>.subdropdown>a:hover{background:#0d3940!important;color:#f1d16c!important}
 }
 
 
 /* V89 — Reliable click + hover opening for top-level navigation dropdowns */
 @media(min-width:901px){
- body>nav .navlinks>.drop>.dropdown{pointer-events:auto!important}
- body>nav .navlinks>.drop.open>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
- body>nav .navlinks>.drop.open>.dropdown.service-mega{display:grid!important}
- body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown,
- body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
- body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
- body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{display:grid!important}
- body>nav .navlinks>.drop>.dropdown{z-index:10050!important}
- body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
- body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown{display:block!important;visibility:visible!important;opacity:1!important}
+ body header > nav .navlinks>.drop>.dropdown{pointer-events:auto!important}
+ body header > nav .navlinks>.drop.open>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
+ body header > nav .navlinks>.drop.open>.dropdown.service-mega{display:grid!important}
+ body header > nav .navlinks>.drop:hover:not(.click-closed)>.dropdown,
+ body header > nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown{display:block!important;visibility:visible!important;opacity:1!important}
+ body header > nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
+ body header > nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{display:grid!important}
+ body header > nav .navlinks>.drop>.dropdown{z-index:10050!important}
+ body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
+ body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown{display:block!important;visibility:visible!important;opacity:1!important}
 }
 
 
@@ -8553,13 +8553,13 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* V92 — Correct selector for the site's actual sibling nav markup */
 @media(min-width:901px){
-  body>nav .navlinks>.drop>.dropdown.company-menu{
+  body header > nav .navlinks>.drop>.dropdown.company-menu{
     position:absolute!important;overflow:visible!important;z-index:12000!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop{
     position:relative!important;display:block!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown{
     display:none!important;position:absolute!important;left:calc(100% - 1px)!important;top:0!important;
     width:360px!important;min-width:360px!important;max-width:420px!important;
     max-height:min(72vh,620px)!important;overflow-y:auto!important;overflow-x:hidden!important;
@@ -8567,19 +8567,19 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     border:0!important;border-top:3px solid #e2b83e!important;
     box-shadow:0 14px 32px rgba(0,0,0,.35)!important;z-index:12010!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown,
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop.open>.subdropdown{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown,
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop.open>.subdropdown{
     display:block!important;visibility:visible!important;opacity:1!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown>a{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown>a{
     display:block!important;width:100%!important;padding:12px 18px!important;
     color:#f4f6fb!important;background:#07194e!important;
     border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;
     font:500 13px/1.4 "DM Sans",Arial,sans-serif!important;
     text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown>a:hover{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown>a:hover{
     color:#f1cf62!important;background:#0b3154!important;
   }
 }
@@ -8587,21 +8587,21 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* V93 — Stable two-column hover flyouts matching the supplied reference video */
 @media(min-width:901px){
-  body>nav .navlinks>.drop{position:relative!important}
-  body>nav .navlinks>.drop>.dropdown.company-menu{
+  body header > nav .navlinks>.drop{position:relative!important}
+  body header > nav .navlinks>.drop>.dropdown.company-menu{
     position:absolute!important;top:100%!important;left:0!important;
     display:none!important;overflow:visible!important;z-index:20000!important;
     min-width:280px!important;
   }
-  body>nav .navlinks>.drop.open>.dropdown.company-menu,
-  body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.company-menu,
-  body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.company-menu{
+  body header > nav .navlinks>.drop.open>.dropdown.company-menu,
+  body header > nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.company-menu,
+  body header > nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.company-menu{
     display:block!important;visibility:visible!important;opacity:1!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop{
     position:relative!important;display:block!important;width:100%!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown{
     display:none!important;position:absolute!important;left:calc(100% - 1px)!important;top:0!important;
     width:360px!important;min-width:360px!important;max-width:420px!important;
     max-height:70vh!important;overflow-y:auto!important;overflow-x:hidden!important;
@@ -8609,21 +8609,21 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     border:0!important;border-top:3px solid #D9AD52!important;
     box-shadow:0 12px 30px rgba(0,0,0,.3)!important;z-index:20010!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown,
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop.open>.subdropdown{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:hover>.subdropdown,
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop:focus-within>.subdropdown,
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop.open>.subdropdown{
     display:block!important;visibility:visible!important;opacity:1!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a{
     display:block!important;padding:13px 18px!important;width:100%!important;
     color:#F1E2BD!important;background:#071b51!important;
     border-bottom:1px solid rgba(255,255,255,.12)!important;
     font-size:14px!important;line-height:1.4!important;white-space:normal!important;
   }
-  body>nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a:hover{
+  body header > nav .navlinks>.drop>.dropdown.company-menu>.subdrop>.subdropdown a:hover{
     background:#0D3940!important;color:#E8C979!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega{
+  body header > nav .navlinks>.drop>.dropdown.service-mega{
     display:none!important;position:absolute!important;top:100%!important;left:0!important;
     width:460px!important;min-width:460px!important;max-width:90vw!important;
     grid-template-columns:235px 225px!important;align-items:stretch!important;
@@ -8631,38 +8631,38 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     background:#071b51!important;border:0!important;border-radius:0!important;
     box-shadow:0 12px 30px rgba(0,0,0,.3)!important;
   }
-  body>nav .navlinks>.drop.open>.dropdown.service-mega,
-  body>nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
-  body>nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{
+  body header > nav .navlinks>.drop.open>.dropdown.service-mega,
+  body header > nav .navlinks>.drop:hover:not(.click-closed)>.dropdown.service-mega,
+  body header > nav .navlinks>.drop:focus-within:not(.click-closed)>.dropdown.service-mega{
     display:grid!important;visibility:visible!important;opacity:1!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega>.mega-cats{
+  body header > nav .navlinks>.drop>.dropdown.service-mega>.mega-cats{
     display:flex!important;flex-direction:column!important;width:235px!important;
     background:#071b51!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat{
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat{
     display:flex!important;align-items:center!important;justify-content:space-between!important;
     width:100%!important;min-height:57px!important;padding:0 20px!important;margin:0!important;
     color:#fff!important;background:#071b51!important;border:0!important;
     border-bottom:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;
     text-align:left!important;font:600 15px/1.35 "DM Sans",Arial,sans-serif!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:after{content:"›";font-size:24px;margin-left:12px}
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat.active,
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat:after{content:"›";font-size:24px;margin-left:12px}
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat.active,
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-cat:hover{
     background:#0D3940!important;color:#E8C979!important;box-shadow:inset 3px 0 #D9AD52!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega>.mega-panels{
+  body header > nav .navlinks>.drop>.dropdown.service-mega>.mega-panels{
     display:block!important;width:225px!important;min-width:225px!important;
     min-height:228px!important;padding:0!important;margin:0!important;
     background:#0A2238!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel{
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel{
     display:none!important;flex-direction:column!important;width:100%!important;
     padding:0!important;margin:0!important;background:#0A2238!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel.active{display:flex!important}
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a{
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel.active{display:flex!important}
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel a{
     display:flex!important;align-items:center!important;min-height:57px!important;
     width:100%!important;padding:12px 18px!important;color:#fff!important;
     background:#0A2238!important;border:0!important;
@@ -8670,7 +8670,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
     font:600 14px/1.4 "DM Sans",Arial,sans-serif!important;
     text-transform:none!important;letter-spacing:0!important;white-space:normal!important;
   }
-  body>nav .navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
+  body header > nav .navlinks>.drop>.dropdown.service-mega .mega-panel a:hover{
     background:#12464C!important;color:#E8C979!important;
   }
 }
@@ -8678,13 +8678,13 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* V94 — Anchor Services mega menu to the Services nav item, not the page edge */
 @media(min-width:901px){
-  body>nav>.navlinks{
+  body header > nav>.navlinks{
     position:relative!important;
   }
-  body>nav>.navlinks>.drop:has(> .dropdown.service-mega){
+  body header > nav>.navlinks>.drop:has(> .dropdown.service-mega){
     position:relative!important;isolation:isolate!important;
   }
-  body>nav>.navlinks>.drop:has(> .dropdown.service-mega)>.dropdown.service-mega{
+  body header > nav>.navlinks>.drop:has(> .dropdown.service-mega)>.dropdown.service-mega{
     position:absolute!important;left:0!important;right:auto!important;
     top:100%!important;margin:0!important;
     transform:none!important;translate:none!important;
@@ -8695,7 +8695,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
 
 /* SHAMS visual refinement — preserve the navy/gold identity and original transparent logo artwork. */
 html body>header>.head>.logo-brand,
-html body>nav>.mobile-menu-brand{
+html body header > nav>.mobile-menu-brand{
   background:linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)!important;
   border:1px solid rgba(217,173,82,.72)!important;
   border-radius:12px!important;
@@ -8704,14 +8704,14 @@ html body>nav>.mobile-menu-brand{
   overflow:hidden!important;
 }
 html body>header>.head>.logo-brand img,
-html body>nav>.mobile-menu-brand img{
+html body header > nav>.mobile-menu-brand img{
   background:transparent!important;
   filter:none!important;
   mix-blend-mode:normal!important;
   opacity:1!important;
   object-fit:contain!important;
 }
-html body>nav>.mobile-menu-brand{
+html body header > nav>.mobile-menu-brand{
   margin:10px 12px 14px!important;
   width:min(210px,72%)!important;
   height:66px!important;
@@ -8721,7 +8721,7 @@ html body>nav>.mobile-menu-brand{
 }
 @media(max-width:900px){
   html body>header>.head>.logo-brand{padding:5px 7px!important;border-radius:10px!important}
-  html body>nav>.mobile-menu-brand{height:58px!important}
+  html body header > nav>.mobile-menu-brand{height:58px!important}
 }
 /* Keep the expanded license list readable inside the two-column service menu. */
 .service-mega .mega-panels{max-height:min(72vh,430px);overflow-y:auto;overscroll-behavior:contain}
@@ -8734,19 +8734,19 @@ main :is(.card,.service-card,.directory-grid article,.popular-grid article,.offe
 
 
 /* NAV FIX v98 — one logo in the header; navigation links share one aligned row. */
-body>nav>.mobile-menu-brand{display:none!important}
-body>nav{
+body header > nav>.mobile-menu-brand{display:none!important}
+body header > nav{
   min-height:78px!important;
   height:auto!important;
   padding:0!important;
 }
-body>nav>.navlinks{
+body header > nav>.navlinks{
   min-height:78px!important;
   height:78px!important;
   align-items:center!important;
 }
-body>nav>.navlinks>a,
-body>nav>.navlinks>.drop>button{
+body header > nav>.navlinks>a,
+body header > nav>.navlinks>.drop>button{
   min-height:78px!important;
   height:78px!important;
   display:flex!important;
@@ -8754,9 +8754,9 @@ body>nav>.navlinks>.drop>button{
   justify-content:center!important;
 }
 @media(max-width:900px){
-  body>nav>.navlinks{height:auto!important;min-height:58px!important;align-items:stretch!important}
-  body>nav>.navlinks>a,
-  body>nav>.navlinks>.drop>button{height:auto!important;min-height:48px!important}
+  body header > nav>.navlinks{height:auto!important;min-height:58px!important;align-items:stretch!important}
+  body header > nav>.navlinks>a,
+  body header > nav>.navlinks>.drop>button{height:auto!important;min-height:48px!important}
 }
 
 
@@ -9545,5 +9545,23 @@ body header .shams-newyear-countdown{
   }
   body:has(> main > section#home.hero) > main > section#home.hero > .herofoot{
     margin-top:0!important;
+  }
+}
+
+
+/* SHARED NAVIGATION FIX — canonical navigation now lives inside header on every page */
+body header > nav{
+  display:block!important;
+  position:relative!important;
+  width:100%!important;
+  z-index:80!important;
+}
+body header > nav > .wrap.navlinks{
+  width:min(100% - 40px, 1600px)!important;
+  margin-inline:auto!important;
+}
+@media(max-width:900px){
+  body header > nav > .wrap.navlinks{
+    width:100%!important;
   }
 }
