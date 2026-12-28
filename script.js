@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-all-service-cta-v101");
+    url.searchParams.set("v", "20261228-service-align-v102");
     link.href = url.href;
   });
 
@@ -94,6 +94,14 @@
     if (wrap && !wrap.querySelector(".service-hero-cta")) {
       const heading = wrap.querySelector("h1");
       const serviceName = (heading?.textContent || "SHAMS Services").trim();
+      const copy = document.createElement("div");
+      copy.className = "service-hero-copy";
+      if (heading) copy.appendChild(heading);
+      const description = wrap.querySelector(":scope > p");
+      if (description) copy.appendChild(description);
+      const existingCta = wrap.querySelector(":scope > .goldbtn");
+      if (existingCta) copy.appendChild(existingCta);
+      wrap.appendChild(copy);
       const panel = document.createElement("aside");
       panel.className = "service-hero-cta";
       panel.innerHTML = '<h2>Let’s Get Started</h2><p>Share your details and our team will contact you.</p><form class="service-quick-form"><label>Full Name<input name="name" autocomplete="name" placeholder="Full Name" required></label><label>Phone Number<input name="phone" type="tel" autocomplete="tel" placeholder="Phone Number" required></label><label>Email Address <span>(optional)</span><input name="email" type="email" autocomplete="email" placeholder="Email Address"></label><label>Message<textarea name="message" rows="3" placeholder="Tell us briefly what you need"></textarea></label><input type="hidden" name="service" value="' + serviceName.replace(/&/g,"&amp;").replace(/"/g,"&quot;") + '"><button type="submit">LET’S TALK ↗</button></form>';
