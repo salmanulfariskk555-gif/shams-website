@@ -9223,3 +9223,10 @@ header::after{top:-100px!important;pointer-events:none!important}
  .shams-newyear-countdown strong{font-size:13px!important}
  .shams-newyear-countdown small{font-size:6px!important}
 }
+
+
+/* NEW YEAR COUNTDOWN LAYOUT — reserve a dedicated row above the SHAMS header */
+header .head{margin-top:82px!important;position:relative!important}
+.shams-newyear-countdown{top:8px!important;left:50%!important;transform:translateX(-50%)!important;z-index:100!important}
+@media(max-width:900px){header .head{margin-top:62px!important}.shams-newyear-countdown{top:5px!important}}
+@media(max-width:560px){header .head{margin-top:54px!important}.shams-newyear-countdown{top:4px!important}}
