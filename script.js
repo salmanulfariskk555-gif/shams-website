@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-nav-click-fix-v124");
+    url.searchParams.set("v", "20261229-primary-nav-capture-v125");
     link.href = url.href;
   });
 
@@ -118,6 +118,18 @@
 
   const nav = document.querySelector(":is(body > nav, header > nav)");
   const menuButton = document.querySelector(".hamb");
+
+  // Route primary navigation links in capture phase so later menu handlers cannot cancel them.
+  nav?.addEventListener("click", event => {
+    const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+    if (!link || !nav.contains(link)) return;
+    const destination = new URL(link.getAttribute("href"), window.location.href);
+    if (destination.origin !== window.location.origin) return;
+    if (destination.pathname === "/" || destination.pathname.replace(/\\/+$/, "") === "/about") {
+      event.stopImmediatePropagation();
+      window.location.assign(destination.href);
+    }
+  }, true);
 
   // Declare before wiring the close button (avoids initialization error).
   function closeMobileMenu() {
