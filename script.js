@@ -422,7 +422,8 @@ document.addEventListener("DOMContentLoaded", function () {
 (function(){
   function addNewYearCountdown(){
     const header=document.querySelector("header");
-    if(!header) { window.setTimeout(addNewYearCountdown,150); return; }\n    if(header.querySelector(".shams-newyear-countdown")) return;
+    if(!header) { window.setTimeout(addNewYearCountdown,150); return; }
+    if(header.querySelector(".shams-newyear-countdown")) return;
     const box=document.createElement("div");
     box.className="shams-newyear-countdown";
     box.setAttribute("role","timer");
