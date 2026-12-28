@@ -91,7 +91,7 @@
     if (sourceLogo) {
       const mobileLogo = sourceLogo.cloneNode(true);
       mobileLogo.classList.add("mobile-menu-brand");
-      mobileLogo.setAttribute("href", "index.html");
+      mobileLogo.setAttribute("href", "/");
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
