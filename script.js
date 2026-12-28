@@ -34,6 +34,17 @@
     "service-enquiry", "sitemap", "terms", "uae-license",
     "uk-citizenship-program", "vip-medical-eid", "visa-services"
   ]);
+  // Redirect direct visits to legacy .html URLs to their clean public URLs.
+  // Preserve query parameters and hash fragments for compatibility.
+  const legacyPath = window.location.pathname;
+  if (legacyPath.toLowerCase().endsWith(".html") && legacyPath.indexOf("/", 1) === -1) {
+    const legacySlug = legacyPath.slice(1, -5).toLowerCase();
+    if (legacySlug === "index") {
+      window.location.replace("/" + window.location.search + window.location.hash);
+    } else if (cleanPageSlugs.has(legacySlug)) {
+      window.location.replace("/" + legacySlug + "/" + window.location.search + window.location.hash);
+    }
+  }
   document.querySelectorAll('a[href]').forEach(link => {
     try {
       const url = new URL(link.getAttribute("href"), window.location.href);
