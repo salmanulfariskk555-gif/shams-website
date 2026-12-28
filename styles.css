@@ -8939,3 +8939,22 @@ body>main .faq-list details[open] summary{
   color:#F1E2BD!important;
   font-weight:800!important;
 }
+
+
+/* FINAL OVERRIDE: equal readable quote-price colour on all three offer cards. */
+body>main .ref-offer-grid>article:nth-child(1) .offer-price,
+body>main .ref-offer-grid>article:nth-child(2) .offer-price,
+body>main .ref-offer-grid>article:nth-child(3) .offer-price,
+body .ref-offer-grid>article:nth-child(1) .offer-price,
+body .ref-offer-grid>article:nth-child(3) .offer-price{
+  color:#F2C96D!important;
+  -webkit-text-fill-color:#F2C96D!important;
+  opacity:1!important;
+  visibility:visible!important;
+  font-family:var(--shams-font-heading,"Plus Jakarta Sans",Arial,sans-serif)!important;
+  font-size:clamp(25px,2.2vw,32px)!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+  letter-spacing:-.035em!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.22)!important;
+}
