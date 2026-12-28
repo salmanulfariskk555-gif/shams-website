@@ -261,7 +261,7 @@
     });
   });
   // Keep the selected service highlighted after navigation.
-  const currentPath = (window.location.pathname.replace(/\\/+$/, "").split("/").pop() || "index").toLowerCase();
+  const currentPath = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index").toLowerCase();
   document.querySelectorAll(":is(body > nav, header > nav) a[href]").forEach(link => {
     const rawHref = link.getAttribute("href") || "";
     const linkPath = rawHref.split("#")[0].split("?")[0].split("/").pop().toLowerCase();
