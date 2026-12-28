@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-shared-theme-v106");
+    url.searchParams.set("v", "20261228-shared-theme-v107");
     link.href = url.href;
   });
 
@@ -65,7 +65,7 @@
   ["icon", "shortcut icon", "apple-touch-icon"].forEach(rel => {
     const link = document.createElement("link");
     link.rel = rel;
-    link.href = "/SHAMS-original-logo-transparent-HD.png?v=20261228-shared-theme-v106";
+    link.href = "/SHAMS-original-logo-transparent-HD.png?v=20261228-shared-theme-v107";
     document.head.appendChild(link);
   });
 
@@ -410,4 +410,36 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",cleanPlaceholderSocialLinks,{once:true});
   else cleanPlaceholderSocialLinks();
+})();
+
+
+/* SHAMS New Year 2027 live countdown — Dubai local time */
+(function(){
+  function addNewYearCountdown(){
+    const topflex=document.querySelector("header .topflex");
+    if(!topflex || topflex.querySelector(".shams-newyear-countdown")) return;
+    const box=document.createElement("div");
+    box.className="shams-newyear-countdown";
+    box.setAttribute("role","timer");
+    box.setAttribute("aria-label","Countdown to New Year 2027, Dubai time");
+    box.innerHTML='<span class="ny-label">Happy New Year</span><span class="ny-year">2027</span><span class="ny-units"><span class="ny-unit"><strong data-ny-days>00</strong><small>Days</small></span><span class="ny-unit"><strong data-ny-hours>00</strong><small>Hours</small></span><span class="ny-unit"><strong data-ny-minutes>00</strong><small>Mins</small></span><span class="ny-unit"><strong data-ny-seconds>00</strong><small>Secs</small></span></span>';
+    topflex.appendChild(box);
+    const target=Date.parse("2027-01-01T00:00:00+04:00");
+    const pad=n=>String(n).padStart(2,"0");
+    function tick(){
+      let remaining=Math.max(0,target-Date.now());
+      const days=Math.floor(remaining/86400000); remaining%=86400000;
+      const hours=Math.floor(remaining/3600000); remaining%=3600000;
+      const minutes=Math.floor(remaining/60000); remaining%=60000;
+      const seconds=Math.floor(remaining/1000);
+      box.querySelector("[data-ny-days]").textContent=pad(days);
+      box.querySelector("[data-ny-hours]").textContent=pad(hours);
+      box.querySelector("[data-ny-minutes]").textContent=pad(minutes);
+      box.querySelector("[data-ny-seconds]").textContent=pad(seconds);
+      if(target<=Date.now()) box.querySelector(".ny-label").textContent="Happy New Year!";
+    }
+    tick(); window.setInterval(tick,1000);
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",addNewYearCountdown,{once:true});
+  else addNewYearCountdown();
 })();
