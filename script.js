@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-logo-menu-v96");
+    url.searchParams.set("v", "20261228-logo-visible-v97");
     link.href = url.href;
   });
 
@@ -92,17 +92,24 @@
       const mobileLogo = sourceLogo.cloneNode(true);
       mobileLogo.classList.add("mobile-menu-brand");
       mobileLogo.setAttribute("href", "/");
-      // Use the clean logo asset in the mobile panel and force a neutral white tile.
+      // Keep the transparent logo artwork, but place it on a warm light tile
+      // so it remains fully visible against the navy navigation background.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "/SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
+        mobileLogoImage.src = "/SHAMS-original-logo-transparent-HD.png?v=20261228-logo-visible-v97";
         mobileLogoImage.style.setProperty("background", "transparent", "important");
+        mobileLogoImage.style.setProperty("filter", "none", "important");
+        mobileLogoImage.style.setProperty("mix-blend-mode", "normal", "important");
+        mobileLogoImage.style.setProperty("opacity", "1", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
-      mobileLogo.style.setProperty("background", "transparent", "important");
-      mobileLogo.style.setProperty("background-image", "none", "important");
-      mobileLogo.style.setProperty("border", "0", "important");
-      mobileLogo.style.setProperty("box-shadow", "none", "important");
+      mobileLogo.style.setProperty("background", "linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)", "important");
+      mobileLogo.style.setProperty("background-image", "linear-gradient(135deg,#F2F0E9 0%,#E7E3D8 100%)", "important");
+      mobileLogo.style.setProperty("border", "1px solid rgba(217,173,82,.72)", "important");
+      mobileLogo.style.setProperty("border-radius", "12px", "important");
+      mobileLogo.style.setProperty("box-shadow", "0 4px 15px rgba(0,0,0,.18)", "important");
+      mobileLogo.style.setProperty("padding", "7px 10px", "important");
+      mobileLogo.style.setProperty("opacity", "1", "important");
       mobileLogo.prepend(document.createTextNode(""));
       nav.prepend(mobileLogo);
     }
