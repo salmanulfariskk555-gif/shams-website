@@ -421,14 +421,14 @@ document.addEventListener("DOMContentLoaded", function () {
 /* SHAMS New Year 2027 live countdown — Dubai local time */
 (function(){
   function addNewYearCountdown(){
-    const topflex=document.querySelector("header .topflex");
-    if(!topflex || topflex.querySelector(".shams-newyear-countdown")) return;
+    const header=document.querySelector("header");
+    if(!header || header.querySelector(".shams-newyear-countdown")) return;
     const box=document.createElement("div");
     box.className="shams-newyear-countdown";
     box.setAttribute("role","timer");
     box.setAttribute("aria-label","New Year offer closing countdown, Dubai time");
     box.innerHTML='<span class="ny-label">NEW YEAR OFFER</span><span class="ny-year">ENDS 2027</span><span class="ny-units"><span class="ny-unit"><strong data-ny-days>00</strong><small>Days</small></span><span class="ny-unit"><strong data-ny-hours>00</strong><small>Hours</small></span><span class="ny-unit"><strong data-ny-minutes>00</strong><small>Mins</small></span><span class="ny-unit"><strong data-ny-seconds>00</strong><small>Secs</small></span></span>';
-    topflex.appendChild(box);
+    header.appendChild(box);
     const target=Date.parse("2027-01-01T00:00:00+04:00");
     const pad=n=>String(n).padStart(2,"0");
     function tick(){
