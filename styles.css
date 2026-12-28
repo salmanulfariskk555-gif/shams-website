@@ -9449,3 +9449,66 @@ body header .shams-newyear-countdown{
     line-height:1.4!important;
   }
 }
+
+
+/* MOBILE OFFER STRIP — balanced full-width banner, aligned above the logo */
+@media(max-width:560px){
+  body header .shams-newyear-countdown{
+    top:5px!important;
+    left:12px!important;
+    right:12px!important;
+    transform:none!important;
+    width:auto!important;
+    max-width:none!important;
+    min-height:38px!important;
+    box-sizing:border-box!important;
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:5px!important;
+    padding:5px 9px!important;
+    border:1px solid rgba(232,194,111,.82)!important;
+    border-top:1px solid rgba(232,194,111,.82)!important;
+    border-radius:9px!important;
+    background:
+      radial-gradient(circle at 5% 20%,rgba(255,224,145,.85) 0 1px,transparent 2px),
+      radial-gradient(circle at 96% 75%,rgba(255,224,145,.8) 0 1px,transparent 2px),
+      linear-gradient(112deg,#07162b 0%,#1a3048 50%,#07162b 100%)!important;
+    box-shadow:0 4px 14px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.08)!important;
+  }
+  body header .shams-newyear-countdown .ny-label{
+    display:block!important;
+    flex:1 1 auto!important;
+    min-width:0!important;
+    font-size:clamp(7px,2vw,9px)!important;
+    letter-spacing:.45px!important;
+    line-height:1.1!important;
+    white-space:nowrap!important;
+  }
+  body header .shams-newyear-countdown .ny-year{
+    flex:0 0 auto!important;
+    margin:0 2px 0 0!important;
+    font-size:clamp(7px,2vw,9px)!important;
+    line-height:1.1!important;
+    white-space:nowrap!important;
+  }
+  body header .shams-newyear-countdown .ny-units{
+    flex:0 0 auto!important;
+    gap:3px!important;
+  }
+  body header .shams-newyear-countdown .ny-unit{
+    min-width:clamp(25px,7.2vw,30px)!important;
+    padding:3px 2px!important;
+    border-radius:6px!important;
+  }
+  body header .shams-newyear-countdown strong{
+    font-size:clamp(10px,3vw,12px)!important;
+    line-height:1.05!important;
+  }
+  body header .shams-newyear-countdown small{
+    font-size:5px!important;
+    line-height:1.2!important;
+  }
+  body header .head{margin-top:55px!important}
+}
