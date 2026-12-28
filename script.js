@@ -26,7 +26,7 @@
   ["icon", "shortcut icon", "apple-touch-icon"].forEach(rel => {
     const link = document.createElement("link");
     link.rel = rel;
-    link.href = "shams-logo.png?v=shams-favicon-20261223b";
+    link.href = "/shams-logo.png?v=shams-favicon-20261223b";
     document.head.appendChild(link);
   });
 
@@ -56,7 +56,7 @@
       // Use the clean logo asset in the mobile panel and force a neutral white tile.
       const mobileLogoImage = mobileLogo.querySelector("img");
       if (mobileLogoImage) {
-        mobileLogoImage.src = "SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
+        mobileLogoImage.src = "/SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
         mobileLogoImage.style.setProperty("background", "transparent", "important");
         mobileLogoImage.style.setProperty("object-fit", "contain", "important");
       }
@@ -284,7 +284,7 @@
 /* Use the complete SHAMS brand logo, including service descriptors and tagline. */
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".logo-brand img").forEach(function (logo) {
-    logo.src = "SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
+    logo.src = "/SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
     logo.alt = "SHAMS Business Services — Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business & Visa Services.";
     logo.style.filter = "none";
     logo.style.mixBlendMode = "normal";
