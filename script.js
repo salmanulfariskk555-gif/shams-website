@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-service-cta-v99");
+    url.searchParams.set("v", "20261228-whatsapp-icon-v100");
     link.href = url.href;
   });
 
@@ -67,6 +67,14 @@
     link.rel = rel;
     link.href = "/shams-logo.png?v=shams-favicon-20261223b";
     document.head.appendChild(link);
+  });
+
+
+  // Replace the placeholder dot in the floating contact link with the recognizable WhatsApp mark.
+  document.querySelectorAll("a.wa-float").forEach(link => {
+    link.setAttribute("aria-label", "Chat with SHAMS on WhatsApp");
+    link.setAttribute("title", "Chat with SHAMS on WhatsApp");
+    link.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3.2A12.5 12.5 0 0 0 5.2 22l-1.5 6.1 6.2-1.6A12.5 12.5 0 1 0 16 3.2Zm0 22.8a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.6.9.9-3.5-.2-.4A10.2 10.2 0 1 1 16 26Z"/><path fill="currentColor" d="M12.1 9.7c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.5 4 6.2 5.4 3.1 1.2 3.7 1 4.4.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.2 0-.5 0-.7Z"/></svg>';
   });
 
   const WA_NUMBER = "971588853354";
