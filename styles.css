@@ -8225,7 +8225,7 @@ footer.shams-site-footer .shams-footer-bottom{background:#041121!important}
   }
   body header > nav.mobile-open .navlinks .drop.open .subdrop.open>.subdropdown{display:block!important}
   body header > nav.mobile-open .navlinks .nav-refer{display:none!important}
-  body:has(>nav.mobile-open){overflow:hidden!important}
+  body:has(header > nav.mobile-open){overflow:hidden!important}
 }
 @media(max-width:380px){
   body header > nav.mobile-open>.mobile-menu-brand{left:3vw!important;width:37vw!important}
