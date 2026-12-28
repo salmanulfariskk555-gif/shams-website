@@ -1,10 +1,26 @@
 /* SHAMS website interactions */
 (() => {
 
+  // Upgrade stale HTML script URLs to this exact shared script version.
+  // This avoids editing all 81 pages just to invalidate an old cached script.
+  const activeScript = document.currentScript;
+  const sharedScriptVersion = "20261229-shared-js-v126";
+  if (activeScript) {
+    const activeUrl = new URL(activeScript.src, window.location.href);
+    if (activeUrl.searchParams.get("v") !== sharedScriptVersion) {
+      activeUrl.searchParams.set("v", sharedScriptVersion);
+      const replacementScript = document.createElement("script");
+      replacementScript.src = activeUrl.href;
+      replacementScript.defer = true;
+      activeScript.replaceWith(replacementScript);
+      return;
+    }
+  }
+
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-primary-nav-capture-v125");
+    url.searchParams.set("v", "20261229-shared-theme-v126");
     link.href = url.href;
   });
 
