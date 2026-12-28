@@ -23,7 +23,7 @@
   // Normalize legacy .html navigation URLs to the matching clean directory URLs.
   // Keep query strings and hash anchors intact so deep links continue to work.
   const cleanPageSlugs = new Set([
-    "about", "all-services", "bank-account-opening", "business-setup", "careers",
+    "about", "all-services", "cost-calculator", "bank-account-opening", "business-setup", "careers",
     "contact", "corporate-tax", "customs-registration", "dependent-visa",
     "document-clearing", "family-visa", "freelance-visa", "freezone-setup",
     "golden-visa", "license-cancellation", "license-freezing", "license-modification",
