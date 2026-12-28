@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-nav-align-v98");
+    url.searchParams.set("v", "20261228-service-cta-v99");
     link.href = url.href;
   });
 
@@ -72,6 +72,27 @@
   const WA_NUMBER = "971588853354";
   const pageName = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index").replace(/\.html$/i, "").toLowerCase();
   if (pageName && pageName !== "index") document.body.classList.add("page-" + pageName);
+
+  // Shared service-page CTA: show a consistent quick enquiry panel on every service landing page.
+  const servicePages = new Set([
+    "business-setup","freezone-setup","mainland-setup","offshore-setup",
+    "license-services","license-renewal","license-modification","license-cancellation","license-freezing","uae-license","management-consultancy-license",
+    "visa-services","family-visa","dependent-visa","freelance-visa","golden-visa","partner-visa","residence-visa","remote-work-visa","vip-medical-eid","uk-citizenship-program",
+    "pro-services","document-clearing","bank-account-opening","corporate-tax","customs-registration","product-registration","office-spaces"
+  ]);
+  if (servicePages.has(pageName)) {
+    const hero = document.querySelector("main .page-hero");
+    const wrap = hero?.querySelector(".wrap");
+    if (wrap && !wrap.querySelector(".service-hero-cta")) {
+      const heading = wrap.querySelector("h1");
+      const serviceName = (heading?.textContent || "SHAMS Services").trim();
+      const panel = document.createElement("aside");
+      panel.className = "service-hero-cta";
+      panel.innerHTML = '<h2>Let’s Get Started</h2><p>Share your details and our team will contact you.</p><form class="service-quick-form"><label>Full Name<input name="name" autocomplete="name" placeholder="Full Name" required></label><label>Phone Number<input name="phone" type="tel" autocomplete="tel" placeholder="Phone Number" required></label><label>Email Address <span>(optional)</span><input name="email" type="email" autocomplete="email" placeholder="Email Address"></label><label>Message<textarea name="message" rows="3" placeholder="Tell us briefly what you need"></textarea></label><input type="hidden" name="service" value="' + serviceName.replace(/&/g,"&amp;").replace(/"/g,"&quot;") + '"><button type="submit">LET’S TALK ↗</button></form>';
+      wrap.appendChild(panel);
+      hero.classList.add("has-service-cta");
+    }
+  }
 
   const nav = document.querySelector(":is(body > nav, header > nav)");
   const menuButton = document.querySelector(".hamb");
@@ -283,6 +304,14 @@
     const message = "Hello SHAMS, I would like to enquire about your services.\n\n" + fields.join("\n");
     window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
   }
+
+  document.addEventListener("submit", event => {
+    const form = event.target;
+    if (form instanceof HTMLFormElement && form.matches(".service-quick-form")) {
+      event.preventDefault();
+      sendToWhatsApp(form);
+    }
+  });
 
   ["enquiry", "quick-enquiry", "page-enquiry"].forEach(id => {
     const form = document.getElementById(id);
