@@ -9055,3 +9055,46 @@ body.page-cost-calculator .cost-why *,
 body.page-cost-calculator .cost-factors *,
 body.page-cost-calculator .cost-partners *,
 body.page-cost-calculator .cost-faq *{text-shadow:none!important}
+
+
+/* Shared SHAMS design tokens and typography for the Cost Calculator page */
+body.page-cost-calculator{font-family:"DM Sans",sans-serif!important;color:#17243a!important;background:#fff!important}
+body.page-cost-calculator h1,
+body.page-cost-calculator h2,
+body.page-cost-calculator h3,
+body.page-cost-calculator h4,
+body.page-cost-calculator .navlinks,
+body.page-cost-calculator button,
+body.page-cost-calculator .goldbtn{font-family:"Manrope",sans-serif!important}
+body.page-cost-calculator .cost-hero{background:linear-gradient(100deg,rgba(7,25,49,.91),rgba(7,25,49,.66)),url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=88") center/cover no-repeat!important}
+body.page-cost-calculator .cost-hero h1{color:#fff!important}
+body.page-cost-calculator .cost-hero h1 em{color:#e0bd70!important}
+body.page-cost-calculator .cost-hero p{color:#e5ebf2!important}
+body.page-cost-calculator .cost-hero .eyebrow,
+body.page-cost-calculator .cost-form-intro .eyebrow,
+body.page-cost-calculator .cost-partners .eyebrow,
+body.page-cost-calculator .cost-why .eyebrow,
+body.page-cost-calculator .cost-factors .eyebrow,
+body.page-cost-calculator .cost-faq .eyebrow,
+body.page-cost-calculator .cost-final-cta .eyebrow{color:#98712c!important}
+body.page-cost-calculator .cost-why h2,
+body.page-cost-calculator .cost-factors h2,
+body.page-cost-calculator .cost-partners h2,
+body.page-cost-calculator .cost-faq h2,
+body.page-cost-calculator .cost-form-intro h2{color:#091a33!important}
+body.page-cost-calculator .cost-benefits h3,
+body.page-cost-calculator .cost-factor-grid h3,
+body.page-cost-calculator .cost-faq summary,
+body.page-cost-calculator .cost-lead-form h3{color:#091a33!important}
+body.page-cost-calculator .cost-benefits p,
+body.page-cost-calculator .cost-factor-grid p,
+body.page-cost-calculator .cost-faq details p,
+body.page-cost-calculator .cost-partners p,
+body.page-cost-calculator .cost-form-intro>p{color:#536174!important}
+body.page-cost-calculator .cost-benefits article,
+body.page-cost-calculator .cost-factor-grid article,
+body.page-cost-calculator .cost-faq details,
+body.page-cost-calculator .cost-lead-form{border-color:#e1e6ed!important;box-shadow:0 12px 35px rgba(9,26,51,.07)!important}
+body.page-cost-calculator .cost-final-cta{background:linear-gradient(110deg,#091a33,#0b3344)!important}
+body.page-cost-calculator .cost-final-cta h2{color:#fff!important}
+body.page-cost-calculator .cost-submit{background:#c9a85f!important;color:#091a33!important}
