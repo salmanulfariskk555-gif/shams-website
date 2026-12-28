@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261228-favicon-v105");
+    url.searchParams.set("v", "20261228-shared-theme-v106");
     link.href = url.href;
   });
 
@@ -65,7 +65,7 @@
   ["icon", "shortcut icon", "apple-touch-icon"].forEach(rel => {
     const link = document.createElement("link");
     link.rel = rel;
-    link.href = "/SHAMS-original-logo-transparent-HD.png?v=20261228-favicon-v105";
+    link.href = "/SHAMS-original-logo-transparent-HD.png?v=20261228-shared-theme-v106";
     document.head.appendChild(link);
   });
 
