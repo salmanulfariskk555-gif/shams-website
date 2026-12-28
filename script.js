@@ -20,6 +20,34 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
+  // Normalize legacy .html navigation URLs to the matching clean directory URLs.
+  // Keep query strings and hash anchors intact so deep links continue to work.
+  const cleanPageSlugs = new Set([
+    "about", "all-services", "bank-account-opening", "business-setup", "careers",
+    "contact", "corporate-tax", "customs-registration", "dependent-visa",
+    "document-clearing", "family-visa", "freelance-visa", "freezone-setup",
+    "golden-visa", "license-cancellation", "license-freezing", "license-modification",
+    "license-renewal", "license-services", "mainland-setup",
+    "management-consultancy-license", "news", "office-spaces", "offshore-setup",
+    "partner-visa", "privacy", "pro-services", "product-registration",
+    "refer-earn", "remote-work-visa", "residence-visa", "resources",
+    "service-enquiry", "sitemap", "terms", "uae-license",
+    "uk-citizenship-program", "vip-medical-eid", "visa-services"
+  ]);
+  document.querySelectorAll('a[href]').forEach(link => {
+    try {
+      const url = new URL(link.getAttribute("href"), window.location.href);
+      if (url.origin !== window.location.origin) return;
+      const match = url.pathname.match(/^\\/([^/]+)\\.html$/i);
+      if (!match) return;
+      const slug = match[1].toLowerCase();
+      if (slug === "index") url.pathname = "/";
+      else if (cleanPageSlugs.has(slug)) url.pathname = "/" + slug + "/";
+      else return;
+      link.setAttribute("href", url.pathname + url.search + url.hash);
+    } catch (_) {}
+  });
+
   // Footer markup is maintained in each page's HTML. Do not overwrite it here.
 
   // SHAMS official logo favicon (use the supplied WebP logo asset).
