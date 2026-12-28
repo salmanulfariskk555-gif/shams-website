@@ -38,7 +38,7 @@
     try {
       const url = new URL(link.getAttribute("href"), window.location.href);
       if (url.origin !== window.location.origin) return;
-      const match = url.pathname.match(/^\\/([^/]+)\\.html$/i);
+      const match = url.pathname.match(/^\/([^/]+)\.html$/i);
       if (!match) return;
       const slug = match[1].toLowerCase();
       if (slug === "index") url.pathname = "/";
