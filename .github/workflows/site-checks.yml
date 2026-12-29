@@ -90,7 +90,7 @@ jobs:
             const errors = [];
             const page = await browser.newPage({viewport:{width:1366,height:900}});
           page.setDefaultTimeout(5000);
-            page.on('pageerror', e => errors.push('JS: '+e.message));
+            page.on('pageerror', e => { errors.push('JS: '+e.message); console.log('PAGEERROR '+e.stack); });
             page.on('requestfailed', req => {
               if (req.url().startsWith('http://127.0.0.1:4173')) errors.push('REQUEST: '+req.url());
             });
@@ -99,7 +99,8 @@ jobs:
               await page.waitForTimeout(250);
               if (!response || response.status() >= 400) errors.push('HTTP '+(response && response.status())+' '+path);
               if (await page.locator('header > nav .navlinks').count() !== 1) errors.push('Missing/shared nav issue: '+path);
-              if (await page.locator('header > nav .navlinks > *').count() !== 7) errors.push('Top-level nav count != 7: '+path);
+              const navItems = await page.locator('header > nav .navlinks').evaluate(el => Array.from(el.children).map(n => ({tag:n.tagName,cls:String(n.className),text:n.textContent.trim().slice(0,50)})));
+              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
               if (await page.locator('header .hamb').count() !== 1) errors.push('Hamburger missing: '+path);
               if (await page.locator('body > .topbar').count() !== 0) errors.push('Duplicate legacy topbar: '+path);
             }
@@ -121,12 +122,16 @@ jobs:
                 if (!(await hamburger.isVisible())) errors.push('Hamburger not visible '+width+'px: '+path);
                 await hamburger.click();
                 if (!(await page.locator('header > nav.mobile-open').isVisible())) errors.push('Mobile menu did not open '+width+'px: '+path);
-                await page.getByRole('button', {name:/Company Setup/i}).click();
+                const companyButton = page.getByRole('button', {name:/Company Setup/i});
+                await companyButton.click();
+                console.log('COMPANY_STATE '+width+' '+path+' '+JSON.stringify(await page.locator('header .drop').first().evaluate(el => ({cls:el.className,menu:getComputedStyle(el.querySelector(':scope > .dropdown')).display,button:el.querySelector(':scope > button').textContent.trim()}))));
                 if (!(await page.locator('header .drop').first().locator(':scope > .dropdown').isVisible())) errors.push('Company Setup dropdown failed '+width+'px: '+path);
                 const freezone = page.locator('.subdrop-trigger');
                 await freezone.click();
                 if (!(await page.locator('.subdrop.open .subdropdown').isVisible())) errors.push('Free Zone nested menu failed '+width+'px: '+path);
-                await page.getByRole('button', {name:/Services/i}).click();
+                const servicesButton = page.getByRole('button', {name:/Services/i});
+                await servicesButton.click();
+                console.log('SERVICES_STATE '+width+' '+path+' '+JSON.stringify(await servicesButton.evaluate(el => ({text:el.textContent.trim(),parent:el.parentElement.className,aria:el.getAttribute('aria-expanded'),menu:getComputedStyle(el.parentElement.querySelector(':scope > .service-mega')).display,nav:el.closest('nav').className}))));
                 if (!(await page.locator('.service-mega').isVisible())) errors.push('Services dropdown failed '+width+'px: '+path);
                 const serviceTab = page.locator('.mega-cat[data-service-panel="vis"]');
                 const debug = await serviceTab.evaluate(el => {
