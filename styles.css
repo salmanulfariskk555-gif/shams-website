@@ -11085,3 +11085,295 @@ body.mobile-menu-open{overflow:hidden!important}
 body>header .head>.hamb::after{content:none!important;display:none!important}
 body>header .head>.hamb::before{content:"☰"!important}
 body>header .head>.hamb[aria-expanded="true"]::before{content:"×"!important}
+
+
+/* =========================================================
+   SHAMS PROFESSIONAL RESPONSIVE HEADER — single source of truth
+   Desktop: contacts + CTAs + horizontal nav
+   Tablet/mobile: logo + one menu toggle + stacked contact/CTAs
+   ========================================================= */
+html{scroll-padding-top:190px!important}
+body>header{
+  position:sticky!important;top:0!important;left:auto!important;
+  z-index:100100!important;width:100%!important;height:auto!important;
+  min-height:0!important;margin:0!important;transform:none!important;
+  display:flex!important;flex-direction:column!important;
+  background:#071832!important;isolation:isolate!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.22)!important;
+}
+body>header>.shams-newyear-countdown{
+  position:relative!important;inset:auto!important;left:auto!important;right:auto!important;
+  transform:none!important;z-index:2!important;
+  display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+  justify-content:center!important;gap:clamp(6px,1.1vw,16px)!important;
+  width:100%!important;max-width:none!important;min-height:48px!important;
+  margin:0!important;padding:5px 12px!important;box-sizing:border-box!important;
+  overflow:hidden!important;white-space:nowrap!important;
+  background:#061226!important;border-bottom:1px solid rgba(214,184,112,.35)!important;
+}
+body>header>.shams-newyear-countdown .ny-label,
+body>header>.shams-newyear-countdown .ny-year{
+  color:#f4d47a!important;font-size:clamp(9px,.75vw,12px)!important;
+  font-weight:800!important;letter-spacing:.04em!important;
+}
+body>header>.shams-newyear-countdown .ny-units{
+  display:flex!important;flex:0 0 auto!important;gap:5px!important;
+}
+body>header>.shams-newyear-countdown .ny-unit{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;min-width:39px!important;height:38px!important;
+  padding:2px 5px!important;border:1px solid rgba(226,199,133,.72)!important;
+  border-radius:7px!important;background:#0b2142!important;color:#fff!important;
+}
+body>header>.shams-newyear-countdown .ny-unit strong{
+  color:#fff!important;font-size:14px!important;line-height:1.1!important;
+}
+body>header>.shams-newyear-countdown .ny-unit small{
+  color:#d6c79f!important;font-size:8px!important;line-height:1.1!important;
+}
+body>header>.head{
+  position:relative!important;inset:auto!important;left:auto!important;top:auto!important;
+  transform:none!important;width:min(1240px,calc(100% - 48px))!important;
+  max-width:1240px!important;height:auto!important;min-height:112px!important;
+  margin:0 auto!important;padding:10px 0!important;box-sizing:border-box!important;
+  display:grid!important;
+  grid-template-columns:minmax(220px,280px) minmax(0,1fr) auto auto!important;
+  grid-template-rows:48px 54px!important;
+  grid-template-areas:"brand contacts contacts contacts" "brand calculator consultation menu"!important;
+  align-items:center!important;justify-content:initial!important;gap:4px 18px!important;
+  background:transparent!important;
+}
+body>header>.head>.logo-brand{
+  grid-area:brand!important;display:flex!important;align-items:center!important;
+  justify-content:flex-start!important;flex:initial!important;
+  width:100%!important;max-width:280px!important;height:100%!important;
+  min-width:0!important;margin:0!important;padding:0!important;
+  overflow:visible!important;background:transparent!important;
+}
+body>header>.head>.logo-brand img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:100%!important;max-height:100px!important;object-fit:contain!important;
+  object-position:left center!important;
+}
+body>header>.head>.topbar{
+  grid-area:contacts!important;position:static!important;inset:auto!important;
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  width:100%!important;height:auto!important;min-width:0!important;margin:0!important;
+  padding:0!important;background:transparent!important;color:#eaf0fb!important;
+  font-size:12px!important;overflow:visible!important;
+}
+body>header>.head>.topbar .topflex{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  flex-wrap:nowrap!important;gap:clamp(12px,2vw,28px)!important;
+  width:100%!important;height:auto!important;min-height:38px!important;
+  margin:0!important;padding:0!important;overflow:visible!important;
+}
+body>header>.head>.topbar .contact-item{
+  display:flex!important;align-items:center!important;gap:8px!important;
+  min-width:0!important;white-space:nowrap!important;color:#eaf0fb!important;
+  font-size:12px!important;line-height:1.3!important;
+}
+body>header>.head>.topbar .contact-item>b{color:#e2c06e!important;font-size:16px!important}
+body>header>.head>.topbar .contact-item>span{display:grid!important;gap:1px!important}
+body>header>.head>.topbar .contact-item a{color:#fff!important;font-weight:700!important}
+body>header>.head>.topbar .contact-item small{color:#aebbd0!important;font-size:9px!important}
+body>header>.head>.call,
+body>header>.head>.refer-cta{
+  position:static!important;inset:auto!important;transform:none!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-width:0!important;min-height:44px!important;height:44px!important;
+  margin:0!important;padding:0 20px!important;box-sizing:border-box!important;
+  border-radius:8px!important;white-space:nowrap!important;overflow:visible!important;
+  font-size:12px!important;font-weight:800!important;letter-spacing:.02em!important;
+  line-height:1.2!important;text-align:center!important;text-decoration:none!important;
+}
+body>header>.head>.call{
+  grid-area:calculator!important;justify-self:end!important;
+  background:#e0bd69!important;color:#101a30!important;
+}
+body>header>.head>.refer-cta{
+  grid-area:consultation!important;justify-self:end!important;
+  background:#173b86!important;color:#ffe08a!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+}
+body>header>.head>.hamb{
+  grid-area:menu!important;display:none!important;align-items:center!important;
+  justify-content:center!important;position:relative!important;z-index:100120!important;
+  width:46px!important;height:46px!important;min-width:46px!important;
+  margin:0!important;padding:0!important;border:1px solid rgba(255,255,255,.4)!important;
+  border-radius:8px!important;background:rgba(255,255,255,.06)!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;
+  cursor:pointer!important;
+}
+body>header>.head>.hamb::before{content:"☰"!important;display:block!important;color:#fff!important;font:400 28px/1 Arial,sans-serif!important}
+body>header>.head>.hamb[aria-expanded="true"]::before{content:"×"!important;color:#f4d47a!important;font:400 38px/1 Arial,sans-serif!important}
+body>header>nav{
+  position:relative!important;inset:auto!important;transform:none!important;
+  display:block!important;width:100%!important;max-width:none!important;
+  min-height:58px!important;height:auto!important;margin:0!important;padding:0!important;
+  background:#0b2054!important;border-top:1px solid rgba(255,255,255,.1)!important;
+  box-shadow:none!important;z-index:100110!important;
+}
+body>header>nav>.navlinks{
+  display:flex!important;flex-direction:row!important;align-items:stretch!important;
+  justify-content:space-between!important;flex-wrap:nowrap!important;
+  width:min(1240px,calc(100% - 48px))!important;max-width:1240px!important;
+  min-width:0!important;height:58px!important;min-height:58px!important;
+  margin:0 auto!important;padding:0!important;gap:clamp(3px,.6vw,10px)!important;
+  box-sizing:border-box!important;overflow:visible!important;
+}
+body>header>nav>.navlinks>a,
+body>header>nav>.navlinks>.drop{
+  display:flex!important;flex:1 1 0!important;align-items:stretch!important;
+  justify-content:center!important;min-width:0!important;margin:0!important;
+}
+body>header>nav>.navlinks>a,
+body>header>nav>.navlinks>.drop>button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;min-height:58px!important;height:58px!important;
+  margin:0!important;padding:0 clamp(5px,.8vw,13px)!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  color:#f4f6fb!important;font-size:clamp(10px,.85vw,12px)!important;
+  font-weight:800!important;letter-spacing:.035em!important;line-height:1.25!important;
+  text-align:center!important;text-transform:uppercase!important;
+  white-space:normal!important;overflow-wrap:anywhere!important;
+}
+body>header>nav>.navlinks>a:hover,
+body>header>nav>.navlinks>.drop:hover>button{color:#e6c36d!important}
+body>header>nav .drop{position:relative!important;display:flex!important;align-items:stretch!important}
+body>header>nav .dropdown,
+body>header>nav .service-mega{
+  top:100%!important;left:0!important;z-index:100130!important;
+}
+body>header>nav .nav-contact-link{flex:1.05 1 0!important}
+body>header>nav .nav-refer{flex:1.15 1 0!important}
+body>header>nav .navlinks .navcta{display:none!important}
+body>header>nav.mobile-open{
+  position:fixed!important;inset:0!important;z-index:100200!important;
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  width:100vw!important;max-width:none!important;height:100dvh!important;
+  min-height:100vh!important;margin:0!important;padding:72px 5vw 30px!important;
+  box-sizing:border-box!important;background:#071747!important;
+  overflow-y:auto!important;overflow-x:hidden!important;
+}
+body>header>nav.mobile-open .mobile-menu-brand{
+  position:fixed!important;left:4vw!important;top:50%!important;
+  transform:translateY(-50%)!important;display:flex!important;
+  width:min(36vw,270px)!important;height:auto!important;max-width:270px!important;
+  margin:0!important;padding:0!important;z-index:2!important;background:transparent!important;
+}
+body>header>nav.mobile-open .mobile-menu-brand img{display:block!important;width:100%!important;height:auto!important;object-fit:contain!important}
+body>header>nav.mobile-open>.navlinks{
+  position:relative!important;z-index:3!important;display:flex!important;
+  flex-direction:column!important;align-items:stretch!important;justify-content:center!important;
+  width:min(52%,460px)!important;height:auto!important;min-height:0!important;
+  margin:0 0 0 auto!important;padding:0!important;gap:0!important;
+}
+body>header>nav.mobile-open>.navlinks>a,
+body>header>nav.mobile-open>.navlinks>.drop>button{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:100%!important;min-width:0!important;min-height:58px!important;height:auto!important;
+  margin:0!important;padding:14px 2px!important;border:0!important;
+  border-bottom:1px solid rgba(255,255,255,.18)!important;background:transparent!important;
+  color:#fff!important;font-size:clamp(11px,2.8vw,16px)!important;
+  font-weight:600!important;letter-spacing:.08em!important;text-align:left!important;
+  text-transform:uppercase!important;white-space:normal!important;
+}
+body>header>nav.mobile-open .navlinks>.drop{display:block!important;width:100%!important}
+body>header>nav.mobile-open .navlinks>a[href="/"],
+body>header>nav.mobile-open .navlinks>a.nav-contact-link,
+body>header>nav.mobile-open .navlinks>a.nav-refer{display:none!important}
+body>header>nav.mobile-open .mobile-menu-close{
+  display:grid!important;place-items:center!important;position:fixed!important;
+  top:16px!important;right:18px!important;z-index:10!important;
+  width:44px!important;height:44px!important;margin:0!important;padding:0!important;
+  border:0!important;background:transparent!important;color:#ffdf35!important;
+  font:300 42px/1 Arial,sans-serif!important;
+}
+body>header>nav.mobile-open .dropdown,
+body>header>nav.mobile-open .service-mega{
+  position:static!important;display:none!important;width:100%!important;
+  max-width:none!important;min-width:0!important;height:auto!important;
+  max-height:none!important;min-height:0!important;margin:0!important;padding:8px!important;
+  grid-template-columns:1fr!important;grid-auto-flow:row!important;gap:0!important;
+  overflow:visible!important;background:#0a205b!important;border:0!important;
+  box-shadow:none!important;transform:none!important;opacity:1!important;visibility:visible!important;
+}
+body>header>nav.mobile-open .drop.open>.dropdown{display:block!important}
+body>header>nav.mobile-open .drop.open>.service-mega{display:grid!important}
+body>header>nav.mobile-open .service-mega .service-group{
+  display:block!important;position:static!important;width:100%!important;
+  min-width:0!important;max-width:none!important;height:auto!important;
+  margin:0!important;padding:9px 0!important;float:none!important;
+  border:0!important;border-bottom:1px solid rgba(255,255,255,.14)!important;
+}
+body>header>nav.mobile-open .dropdown a,
+body>header>nav.mobile-open .service-mega a{
+  display:block!important;position:static!important;width:100%!important;
+  height:auto!important;min-height:0!important;margin:0!important;padding:10px!important;
+  color:#fff!important;background:transparent!important;font-size:12px!important;
+  line-height:1.4!important;white-space:normal!important;border:0!important;
+  border-bottom:1px solid rgba(255,255,255,.1)!important;
+}
+body.mobile-menu-open{overflow:hidden!important}
+@media(min-width:901px) and (max-width:1150px){
+ body>header>.head{width:calc(100% - 32px)!important;grid-template-columns:210px minmax(0,1fr) auto auto!important;gap:4px 10px!important}
+ body>header>.head>.logo-brand{max-width:210px!important}
+ body>header>.head>.call,body>header>.head>.refer-cta{padding:0 12px!important;font-size:10px!important}
+ body>header>nav>.navlinks{width:calc(100% - 32px)!important}
+ body>header>nav>.navlinks>a,body>header>nav>.navlinks>.drop>button{font-size:10px!important;padding-inline:4px!important}
+}
+@media(max-width:900px){
+ html{scroll-padding-top:190px!important}
+ body>header>.head{
+  width:calc(100% - 32px)!important;min-height:0!important;height:auto!important;
+  grid-template-columns:minmax(0,1fr) 48px!important;
+  grid-template-rows:70px auto 42px!important;
+  grid-template-areas:"brand menu" "contacts contacts" "calculator consultation"!important;
+  gap:5px 12px!important;padding:8px 0 10px!important;
+ }
+ body>header>.head>.logo-brand{width:min(245px,62vw)!important;max-width:245px!important;height:66px!important}
+ body>header>.head>.logo-brand img{max-height:66px!important}
+ body>header>.head>.hamb{display:flex!important;width:46px!important;height:46px!important}
+ body>header>.head>.topbar{display:flex!important;justify-content:center!important;padding:0 2px!important}
+ body>header>.head>.topbar .topflex{justify-content:space-between!important;gap:8px!important;min-height:34px!important}
+ body>header>.head>.topbar .contact-item{font-size:10px!important;gap:5px!important}
+ body>header>.head>.topbar .contact-item>b{font-size:13px!important}
+ body>header>.head>.topbar .contact-item small{font-size:8px!important}
+ body>header>.head>.call,body>header>.head>.refer-cta{
+  display:inline-flex!important;width:100%!important;min-width:0!important;
+  min-height:38px!important;height:38px!important;padding:0 8px!important;
+  font-size:clamp(9px,1.6vw,11px)!important;white-space:nowrap!important;
+ }
+ body>header>.head>.call{justify-self:stretch!important}
+ body>header>.head>.refer-cta{justify-self:stretch!important}
+ body>header>nav{display:none!important}
+ body>header>nav.mobile-open{display:flex!important}
+ body>header>nav.mobile-open>.navlinks{width:53%!important}
+ body>header>nav.mobile-open .mobile-menu-brand{width:36vw!important}
+}
+@media(max-width:560px){
+ body>header>.shams-newyear-countdown{min-height:43px!important;gap:5px!important;padding:4px 5px!important}
+ body>header>.shams-newyear-countdown .ny-label{font-size:8px!important}
+ body>header>.shams-newyear-countdown .ny-year{font-size:8px!important}
+ body>header>.shams-newyear-countdown .ny-unit{min-width:32px!important;height:34px!important;padding:2px 3px!important}
+ body>header>.shams-newyear-countdown .ny-unit strong{font-size:12px!important}
+ body>header>.shams-newyear-countdown .ny-unit small{font-size:7px!important}
+ body>header>.head{width:calc(100% - 24px)!important;grid-template-rows:62px auto 38px!important;gap:4px 8px!important}
+ body>header>.head>.logo-brand{width:min(210px,59vw)!important;height:58px!important}
+ body>header>.head>.logo-brand img{max-height:58px!important}
+ body>header>.head>.topbar .topflex{gap:5px!important}
+ body>header>.head>.topbar .contact-item{font-size:9px!important}
+ body>header>.head>.topbar .contact-item:nth-child(3){display:none!important}
+ body>header>.head>.call,body>header>.head>.refer-cta{font-size:8.5px!important;padding:0 5px!important;min-height:36px!important;height:36px!important}
+ body>header>nav.mobile-open{padding:65px 5vw 24px!important}
+ body>header>nav.mobile-open>.navlinks{width:55%!important}
+ body>header>nav.mobile-open .mobile-menu-brand{width:34vw!important}
+}
+@media(max-width:360px){
+ body>header>.head>.topbar .contact-item{font-size:8px!important}
+ body>header>.head>.call,body>header>.head>.refer-cta{font-size:7.5px!important}
+ body>header>.head>.logo-brand{width:55vw!important}
+ body>header>nav.mobile-open>.navlinks{width:58%!important}
+ body>header>nav.mobile-open .mobile-menu-brand{width:30vw!important}
+}
