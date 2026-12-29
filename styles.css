@@ -12320,3 +12320,23 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
     box-sizing:border-box!important;
   }
 }
+
+
+/* HIDE NEW YEAR COUNTDOWN ON PHONES ONLY — retain desktop offer banner */
+@media screen and (max-width:767px){
+  html body header .shams-newyear-countdown,
+  html body .shams-newyear-countdown{
+    display:none!important;
+    visibility:hidden!important;
+    height:0!important;
+    min-height:0!important;
+    max-height:0!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    overflow:hidden!important;
+  }
+  html body>header>.head{
+    margin-top:0!important;
+  }
+}
