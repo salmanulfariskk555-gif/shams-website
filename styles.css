@@ -11473,3 +11473,53 @@ body.mobile-menu-open{overflow:hidden!important}
   }
   header>nav.mobile-open .navlinks{width:38%!important;max-width:520px!important;margin-left:auto!important}
 }
+
+
+/* FINAL HEADER CORRECTION — keep one visible logo, full-screen menu above header,
+   and prevent the mobile consultation button from being squeezed into the hamburger column. */
+@media(max-width:900px){
+  body.mobile-menu-open>header{
+    position:relative!important;z-index:100000!important;
+  }
+  body.mobile-menu-open>header>nav.mobile-open{
+    position:fixed!important;inset:0!important;z-index:100100!important;
+    width:100vw!important;height:100dvh!important;min-height:100vh!important;
+    margin:0!important;padding:72px 5vw 28px!important;
+    display:flex!important;visibility:visible!important;opacity:1!important;
+    background:#071747!important;overflow-x:hidden!important;overflow-y:auto!important;
+  }
+  body.mobile-menu-open>header>.head>.logo-brand,
+  body.mobile-menu-open>header>.head>.topbar,
+  body.mobile-menu-open>header>.head>.call,
+  body.mobile-menu-open>header>.head>.refer-cta,
+  body.mobile-menu-open>header>.head>.hamb{
+    visibility:hidden!important;pointer-events:none!important;
+  }
+  body.mobile-menu-open>header>nav.mobile-open .mobile-menu-brand{
+    position:fixed!important;left:4vw!important;top:50%!important;
+    transform:translateY(-50%)!important;width:34vw!important;max-width:250px!important;
+    height:auto!important;display:flex!important;visibility:visible!important;
+    opacity:1!important;z-index:2!important;
+  }
+  body.mobile-menu-open>header>nav.mobile-open .navlinks{
+    width:55%!important;max-width:440px!important;margin-left:auto!important;
+    margin-right:0!important;display:flex!important;flex-direction:column!important;
+    align-self:center!important;justify-content:center!important;
+  }
+  body>header>.head{
+    grid-template-columns:minmax(0,1fr) 48px!important;
+    grid-template-rows:62px auto 38px!important;
+    grid-template-areas:"brand menu" "contacts contacts" "calculator calculator"!important;
+    gap:5px 10px!important;
+  }
+  body>header>.head>.call{grid-area:calculator!important;grid-column:1/-1!important;width:100%!important}
+  body>header>.head>.refer-cta{display:none!important}
+  body>header>.head>.topbar{grid-area:contacts!important;grid-column:1/-1!important}
+  body>header>.head>.logo-brand{grid-area:brand!important}
+  body>header>.head>.hamb{grid-area:menu!important}
+}
+@media(max-width:560px){
+  body>header>.head{grid-template-rows:58px auto 38px!important}
+  body.mobile-menu-open>header>nav.mobile-open .navlinks{width:57%!important}
+  body.mobile-menu-open>header>nav.mobile-open .mobile-menu-brand{width:30vw!important}
+}
