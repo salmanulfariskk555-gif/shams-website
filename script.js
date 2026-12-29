@@ -25,6 +25,79 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
+  // Enforce one canonical desktop navigation layout after the shared header is injected.
+  const nav = document.querySelector("header > nav > .navlinks");
+  if (nav) {
+    const desktop = window.matchMedia("(min-width: 901px)").matches;
+    if (desktop) {
+      const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
+      set(nav, {
+        display:"grid",
+        "grid-template-columns":"minmax(95px,.75fr) minmax(115px,.9fr) minmax(175px,1.35fr) minmax(110px,.85fr) minmax(120px,.95fr) minmax(115px,.9fr) minmax(155px,1.2fr)",
+        "grid-template-rows":"68px",
+        "grid-auto-flow":"row",
+        width:"100%",
+        "max-width":"1480px",
+        height:"68px",
+        "min-height":"68px",
+        margin:"0 auto",
+        padding:"0 16px",
+        gap:"0",
+        "align-items":"stretch",
+        "box-sizing":"border-box"
+      });
+      const children = Array.from(nav.children);
+      children.forEach((node, index) => {
+        set(node, {
+          "grid-column":String(index + 1),
+          "grid-row":"1",
+          position:"relative",
+          inset:"auto",
+          transform:"none",
+          float:"none",
+          display:"flex",
+          width:"100%",
+          "min-width":"0",
+          height:"68px",
+          "min-height":"68px",
+          margin:"0",
+          padding:"0",
+          "align-items":"stretch",
+          "justify-content":"stretch",
+          "box-sizing":"border-box"
+        });
+        const control = node.matches(".drop") ? node.querySelector(":scope > button") : node;
+        if (control) set(control, {
+          display:"flex",
+          width:"100%",
+          height:"68px",
+          "min-height":"68px",
+          margin:"0",
+          padding:"0 5px",
+          "align-items":"center",
+          "justify-content":"center",
+          "text-align":"center",
+          "white-space":"nowrap",
+          "text-transform":"uppercase",
+          "font-size":"12px",
+          "line-height":"1.2",
+          "box-sizing":"border-box"
+        });
+      });
+      const services = nav.children[3];
+      const resources = nav.children[4];
+      [services, resources].forEach(drop => {
+        if (drop) set(drop, {position:"relative"});
+      });
+      const serviceMenu = services?.querySelector(":scope > .service-mega");
+      if (serviceMenu) set(serviceMenu, {
+        position:"absolute",top:"100%",left:"0",right:"auto",
+        width:"560px","min-width":"560px","max-width":"calc(100vw - 24px)",
+        "grid-template-columns":"42% 58%","z-index":"30000"
+      });
+    }
+  }
+
   // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
     const cats = menu.querySelectorAll(".mega-cat[data-service-panel]");
