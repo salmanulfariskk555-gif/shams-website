@@ -10831,3 +10831,14 @@ html body header > nav .company-menu .subdropdown{
 @media(min-width:901px){
   .mobile-menu-brand,.mobile-careers-link{display:none!important}
 }
+
+
+/* Mobile reference menu ordering: match the actual shared nav markup */
+@media(max-width:900px){
+  header nav.mobile-open .navlinks>.drop:nth-child(3),
+  header nav.mobile-open .navlinks>.drop:nth-child(4){order:1!important}
+  header nav.mobile-open .navlinks>a[href="/about/"]{order:2!important}
+  header nav.mobile-open .navlinks>.drop:nth-child(5){order:3!important}
+  header nav.mobile-open .navlinks>.mobile-careers-link{order:4!important}
+  header nav.mobile-open .navlinks>a[href="/contact/"]{display:none!important}
+}
