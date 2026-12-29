@@ -4,17 +4,18 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-clean-v164");
+    url.searchParams.set("v", "20261229-navfix-v167");
     link.href = url.href;
   });
 
-  // Load the single shared navigation stylesheet on every page.
-  if (!document.querySelector('link[rel="stylesheet"][href*="header-clean.css"]')) {
-    const headerStyles = document.createElement("link");
+  // Always refresh the shared navigation stylesheet, including links already present in older HTML.
+  let headerStyles = document.querySelector('link[rel="stylesheet"][href*="header-clean.css"]');
+  if (!headerStyles) {
+    headerStyles = document.createElement("link");
     headerStyles.rel = "stylesheet";
-    headerStyles.href = "/header-clean.css?v=20261229-navfix-v166";
     document.head.appendChild(headerStyles);
   }
+  headerStyles.href = "/header-clean.css?v=20261229-navfix-v167";
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
@@ -45,8 +46,51 @@
     node.style.removeProperty("transform");
   });
 
-  // Desktop navigation layout is owned by header-clean.css.
-  // Keep JavaScript responsible only for menu interactions, not layout styles.
+  // Apply a deterministic desktop row inline so legacy page CSS cannot reposition nav items.
+  const applyDesktopNavLayout = () => {
+    if (!nav) return;
+    const links = nav.querySelector(".navlinks");
+    if (!links) return;
+    const desktop = window.matchMedia("(min-width: 901px)").matches;
+    if (!desktop) {
+      links.removeAttribute("style");
+      [...links.children].forEach(el => el.removeAttribute("style"));
+      return;
+    }
+    const items = [...links.children];
+    const widths = ["8%","11%","19%","13%","14%","12%","23%"];
+    const set = (el,prop,value) => el && el.style.setProperty(prop,value,"important");
+    set(links,"display","flex"); set(links,"flex-flow","row nowrap");
+    set(links,"align-items","stretch"); set(links,"justify-content","space-between");
+    set(links,"gap","0"); set(links,"width","calc(100% - 48px)");
+    set(links,"max-width","1600px"); set(links,"height","64px");
+    set(links,"min-height","64px"); set(links,"margin","0 auto");
+    set(links,"padding","0"); set(links,"box-sizing","border-box");
+    items.forEach((el,index) => {
+      set(el,"position","relative"); set(el,"inset","auto"); set(el,"float","none");
+      set(el,"transform","none"); set(el,"display","flex");
+      set(el,"flex","0 0 "+(widths[index] || "auto"));
+      set(el,"align-items","center"); set(el,"justify-content","center");
+      set(el,"width",widths[index] || "auto"); set(el,"min-width","0");
+      set(el,"height","64px"); set(el,"min-height","64px"); set(el,"max-height","64px");
+      set(el,"margin","0"); set(el,"padding","0 4px"); set(el,"box-sizing","border-box");
+    });
+    items.slice(2,5).forEach(el => {
+      set(el,"flex-direction","column");
+      const button=el.querySelector(":scope > button");
+      if(button){
+        set(button,"position","relative"); set(button,"display","flex");
+        set(button,"align-items","center"); set(button,"justify-content","center");
+        set(button,"width","100%"); set(button,"height","64px"); set(button,"min-height","64px");
+        set(button,"margin","0"); set(button,"padding","0 3px"); set(button,"white-space","nowrap");
+      }
+    });
+    set(items[5],"white-space","nowrap"); set(items[6],"white-space","nowrap");
+  };
+  applyDesktopNavLayout();
+  window.addEventListener("resize", applyDesktopNavLayout);
+
+  // Desktop navigation layout is stabilized by the shared stylesheet and inline layout guard.
 
   // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
