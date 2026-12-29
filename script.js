@@ -277,73 +277,8 @@
     }
   });
 
-  document.querySelectorAll(".service-mega").forEach(root => {
-    // Convert the service directory into an interactive category/detail menu.
-    const legacyGroups = [...root.querySelectorAll(":scope > .service-group")];
-    if (legacyGroups.length && !root.querySelector(":scope > .mega-cats")) {
-      const categories = document.createElement("div");
-      categories.className = "mega-cats";
-      const panelsWrap = document.createElement("div");
-      panelsWrap.className = "mega-panels";
-      legacyGroups.forEach((group, index) => {
-        const heading = group.querySelector("h4");
-        const label = heading?.textContent.trim() || "SERVICES";
-        const panelId = "service-panel-" + index;
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "mega-cat";
-        button.dataset.panel = panelId;
-        button.setAttribute("aria-expanded", index === 0 ? "true" : "false");
-        button.textContent = label;
-        const panel = document.createElement("div");
-        panel.className = "mega-panel";
-        panel.id = panelId;
-        [...group.querySelectorAll("a")].forEach(link => panel.appendChild(link));
-        categories.appendChild(button);
-        panelsWrap.appendChild(panel);
-      });
-      root.replaceChildren(categories, panelsWrap);
-    }
-    const cats = [...root.querySelectorAll(".mega-cat")];
-    const panels = [...root.querySelectorAll(".mega-panel")];
-    const activate = (button) => {
-      cats.forEach(item => { item.classList.toggle("active", item === button); item.setAttribute("aria-expanded", String(item === button)); });
-      panels.forEach(panel => panel.classList.toggle("active", panel.id === button.dataset.panel));
-    };
-    if (window.innerWidth > 900 && cats.length && !cats.some(button => button.classList.contains("active"))) activate(cats[0]);
-    // Desktop: moving over a category switches the adjacent service list.
-    // Touch/mobile: category selection remains click/tap based.
-    cats.forEach(button => {
-      button.addEventListener("mouseenter", () => {
-        if (window.innerWidth > 900) activate(button);
-      });
-      button.addEventListener("focus", () => {
-        if (window.innerWidth > 900) activate(button);
-      });
-      button.addEventListener("click", () => {
-        if (window.innerWidth <= 900 && button.classList.contains("active")) {
-          button.classList.remove("active");
-          button.setAttribute("aria-expanded", "false");
-          panels.forEach(panel => panel.classList.remove("active"));
-        } else {
-          activate(button);
-        }
-      });
-    });
-  });
+  // Services category interaction is handled once by the canonical data-service-panel handler above.
 
-
-  document.querySelectorAll(":is(body > nav, header > nav) .subdrop-trigger").forEach(link => {
-    link.addEventListener("click", event => {
-      if (window.innerWidth <= 900) {
-        const parent = link.parentElement;
-        if (!parent?.classList.contains("open")) {
-          event.preventDefault();
-          parent?.classList.add("open");
-        }
-      }
-    });
-  });
   // Keep the selected service highlighted after navigation.
   const currentPath = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index").toLowerCase();
   document.querySelectorAll(":is(body > nav, header > nav) a[href]").forEach(link => {
