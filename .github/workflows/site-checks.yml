@@ -47,7 +47,7 @@ jobs:
                   missing.append(str(file_path))
                   continue
               html = file_path.read_text(encoding="utf-8")
-              if "/script.js?v=20261230-header-v79" not in html:
+              if "/script.js?v=20261230-header-v80" not in html:
                   stale_scripts.append(str(file_path))
           if missing:
               raise SystemExit("Missing sitemap pages:\\n" + "\\n".join(missing))
@@ -132,9 +132,6 @@ jobs:
                 if (!(await page.locator('.subdrop.open .subdropdown').isVisible())) errors.push('Free Zone nested menu failed '+width+'px: '+path);
                 const servicesButton = page.getByRole('button', {name:/Services/i});
                 await servicesButton.click();
-                const beforeSynthetic = await servicesButton.evaluate(el => ({matches:el.matches('.drop > button'),cls:el.parentElement.className,aria:el.getAttribute('aria-expanded')}));
-                if (!beforeSynthetic.cls.split(' ').includes('open')) await servicesButton.evaluate(el => el.click());
-                console.log('SERVICES_BEFORE_SYNTHETIC '+width+' '+path+' '+JSON.stringify(beforeSynthetic));
                 console.log('SERVICES_STATE '+width+' '+path+' '+JSON.stringify(await servicesButton.evaluate(el => {
                   const r=el.getBoundingClientRect(), hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
                   return {text:el.textContent.trim(),parent:el.parentElement.className,aria:el.getAttribute('aria-expanded'),menu:getComputedStyle(el.parentElement.querySelector(':scope > .service-mega')).display,nav:el.closest('nav').className,rect:{x:r.x,y:r.y,w:r.width,h:r.height},pointer:getComputedStyle(el).pointerEvents,hit:hit?{tag:hit.tagName,cls:String(hit.className),text:hit.textContent.trim().slice(0,40)}:null};
