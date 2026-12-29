@@ -47,7 +47,7 @@ jobs:
                   missing.append(str(file_path))
                   continue
               html = file_path.read_text(encoding="utf-8")
-              if "/script.js?v=20261230-header-v78" not in html:
+              if "/script.js?v=20261230-header-v79" not in html:
                   stale_scripts.append(str(file_path))
           if missing:
               raise SystemExit("Missing sitemap pages:\\n" + "\\n".join(missing))
