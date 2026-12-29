@@ -11686,3 +11686,29 @@ body.mobile-menu-open{overflow:hidden!important}
   html body header .brand.logo-brand{height:54px!important;width:min(205px,59vw)!important}
   html body header .brand.logo-brand img{max-height:54px!important}
 }
+
+
+/* Improve mobile phone and email readability */
+@media(max-width:900px){
+  html body header .topbar .topflex{
+    min-height:38px!important;gap:12px!important;align-items:center!important;
+  }
+  html body header .topbar .contact-item{
+    font-size:13px!important;line-height:1.35!important;gap:6px!important;
+    font-weight:600!important;white-space:nowrap!important;
+  }
+  html body header .topbar .contact-item>b{
+    font-size:16px!important;line-height:1!important;
+  }
+  html body header .topbar .contact-item a{
+    font-size:13px!important;font-weight:700!important;
+    letter-spacing:.05px!important;
+  }
+  html body header .topbar .contact-item small{font-size:9px!important}
+}
+@media(max-width:560px){
+  html body header .topbar .topflex{gap:8px!important}
+  html body header .topbar .contact-item{font-size:12.5px!important}
+  html body header .topbar .contact-item a{font-size:12.5px!important}
+  html body header .topbar .contact-item>b{font-size:15px!important}
+}
