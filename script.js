@@ -12,7 +12,7 @@
   if (!document.querySelector('link[rel="stylesheet"][href*="header-clean.css"]')) {
     const headerStyles = document.createElement("link");
     headerStyles.rel = "stylesheet";
-    headerStyles.href = "/header-clean.css?v=20261229-clean-v164";
+    headerStyles.href = "/header-clean.css?v=20261229-navfix-v166";
     document.head.appendChild(headerStyles);
   }
 
