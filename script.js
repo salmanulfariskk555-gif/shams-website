@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-nav-grid-rootfix-v132");
+    url.searchParams.set("v", "20261229-nav-flex-clean-v134");
     link.href = url.href;
   });
 
@@ -25,76 +25,49 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
-  // Enforce one canonical desktop navigation layout after the shared header is injected.
+  // Canonical desktop navigation: use flex slots with explicit widths, not the legacy wrap/grid rules.
   const nav = document.querySelector("header > nav > .navlinks");
   if (nav) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
+    const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
     if (desktop) {
-      const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
       set(nav, {
-        display:"grid",
-        "grid-template-columns":"minmax(95px,.75fr) minmax(115px,.9fr) minmax(175px,1.35fr) minmax(110px,.85fr) minmax(120px,.95fr) minmax(115px,.9fr) minmax(155px,1.2fr)",
-        "grid-template-rows":"68px",
-        "grid-auto-flow":"row",
-        width:"100%",
-        "max-width":"1480px",
-        height:"68px",
-        "min-height":"68px",
-        margin:"0 auto",
-        padding:"0 16px",
-        gap:"0",
-        "align-items":"stretch",
-        "box-sizing":"border-box"
+        display:"flex","flex-direction":"row","flex-wrap":"nowrap",
+        "align-items":"stretch","justify-content":"space-between",
+        width:"100%","max-width":"1480px","min-width":"0",
+        height:"68px","min-height":"68px",margin:"0 auto",
+        padding:"0 14px",gap:"0","box-sizing":"border-box"
       });
-      const children = Array.from(nav.children);
-      children.forEach((node, index) => {
-        set(node, {
-          "grid-column":String(index + 1),
-          "grid-row":"1",
-          position:"relative",
-          inset:"auto",
-          transform:"none",
-          float:"none",
-          display:"flex",
-          width:"100%",
-          "min-width":"0",
-          height:"68px",
-          "min-height":"68px",
-          margin:"0",
-          padding:"0",
-          "align-items":"stretch",
-          "justify-content":"stretch",
-          "box-sizing":"border-box"
+      const widths = ["9%","12%","21%","13%","14%","12%","19%"];
+      Array.from(nav.children).forEach((node,index) => {
+        set(node,{
+          display:"flex",position:"static",float:"none",clear:"none",
+          flex:"0 0 "+widths[index],width:widths[index],"min-width":"0","max-width":"none",
+          height:"68px","min-height":"68px",margin:"0",padding:"0",
+          "align-items":"stretch","justify-content":"stretch",
+          transform:"none",inset:"auto","box-sizing":"border-box"
         });
-        const control = node.matches(".drop") ? node.querySelector(":scope > button") : node;
-        if (control) set(control, {
-          display:"flex",
-          width:"100%",
-          height:"68px",
-          "min-height":"68px",
-          margin:"0",
-          padding:"0 5px",
-          "align-items":"center",
-          "justify-content":"center",
-          "text-align":"center",
-          "white-space":"nowrap",
-          "text-transform":"uppercase",
-          "font-size":"12px",
-          "line-height":"1.2",
-          "box-sizing":"border-box"
+        const control=node.matches(".drop")?node.querySelector(":scope > button"):node;
+        if(control)set(control,{
+          display:"flex",position:"static",width:"100%",height:"68px","min-height":"68px",
+          margin:"0",padding:"0 4px","align-items":"center","justify-content":"center",
+          "text-align":"center","white-space":"nowrap","text-transform":"uppercase",
+          "font-size":"clamp(10px, .72vw, 12px)","line-height":"1.15",
+          "box-sizing":"border-box",transform:"none",inset:"auto"
         });
       });
-      const services = nav.children[3];
-      const resources = nav.children[4];
-      [services, resources].forEach(drop => {
-        if (drop) set(drop, {position:"relative"});
-      });
-      const serviceMenu = services?.querySelector(":scope > .service-mega");
-      if (serviceMenu) set(serviceMenu, {
+      const serviceDrop=nav.children[3];
+      const resourceDrop=nav.children[4];
+      [serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
+      const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
+      if(serviceMenu)set(serviceMenu,{
         position:"absolute",top:"100%",left:"0",right:"auto",
         width:"560px","min-width":"560px","max-width":"calc(100vw - 24px)",
         "grid-template-columns":"42% 58%","z-index":"30000"
       });
+    } else {
+      set(nav,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
+      Array.from(nav.children).forEach(node=>set(node,{width:"100%","min-height":"48px",height:"auto",position:"relative",flex:"0 0 auto"}));
     }
   }
 
