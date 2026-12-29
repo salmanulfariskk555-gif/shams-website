@@ -11079,3 +11079,9 @@ body.mobile-menu-open{overflow:hidden!important}
  body>header .head>.logo-brand{margin-right:20px!important}
  body>nav.mobile-open .navlinks{width:48%!important}
 }
+
+
+/* Final single-icon guard: render only one hamburger glyph */
+body>header .head>.hamb::after{content:none!important;display:none!important}
+body>header .head>.hamb::before{content:"☰"!important}
+body>header .head>.hamb[aria-expanded="true"]::before{content:"×"!important}
