@@ -12452,3 +12452,104 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
     padding:0 2px!important;
   }
 }
+
+
+/* DESKTOP NAV OVERLAP HOTFIX — explicit slots for all seven canonical links */
+@media screen and (min-width:901px){
+  html body>header>nav>div.navlinks{
+    display:grid!important;
+    grid-template-columns:.72fr .92fr 1.28fr .82fr .92fr .88fr 1.36fr!important;
+    grid-template-rows:64px!important;
+    grid-auto-flow:row!important;
+    align-items:stretch!important;
+    justify-content:stretch!important;
+    column-gap:0!important;
+    row-gap:0!important;
+    width:min(1480px,calc(100% - 64px))!important;
+    max-width:1480px!important;
+    min-width:0!important;
+    height:64px!important;
+    min-height:64px!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>div.navlinks>a,
+  html body>header>nav>div.navlinks>div.drop{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    left:auto!important;
+    display:flex!important;
+    float:none!important;
+    clear:none!important;
+    grid-row:1!important;
+    align-self:stretch!important;
+    justify-self:stretch!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+    height:64px!important;
+    min-height:64px!important;
+    max-height:64px!important;
+    margin:0!important;
+    padding:0!important;
+    transform:none!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>div.navlinks>a[href="/"]{grid-column:1!important}
+  html body>header>nav>div.navlinks>a[href="/about/"]{grid-column:2!important}
+  html body>header>nav>div.navlinks>.drop:nth-of-type(1){grid-column:3!important}
+  html body>header>nav>div.navlinks>.drop:nth-of-type(2){grid-column:4!important}
+  html body>header>nav>div.navlinks>.drop:nth-of-type(3){grid-column:5!important}
+  html body>header>nav>div.navlinks>a.nav-contact-link{
+    grid-column:6!important;
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    height:64px!important;min-height:64px!important;max-height:64px!important;
+    margin:0!important;padding:0 5px!important;
+    line-height:1.2!important;
+    transform:none!important;
+    white-space:nowrap!important;
+  }
+  html body>header>nav>div.navlinks>a.nav-refer{
+    grid-column:7!important;
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    height:64px!important;min-height:64px!important;max-height:64px!important;
+    margin:0!important;padding:0 8px!important;
+    transform:none!important;
+    white-space:nowrap!important;
+  }
+  html body>header>nav>div.navlinks>.drop>button{
+    position:relative!important;
+    inset:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    min-width:0!important;
+    height:64px!important;min-height:64px!important;
+    margin:0!important;padding:0 4px!important;
+    font-size:clamp(10px,.72vw,13px)!important;
+    line-height:1.2!important;
+    letter-spacing:0!important;
+    text-align:center!important;
+    white-space:nowrap!important;
+    transform:none!important;
+    box-sizing:border-box!important;
+  }
+}
