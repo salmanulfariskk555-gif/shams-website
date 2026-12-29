@@ -100,7 +100,8 @@ jobs:
               if (!response || response.status() >= 400) errors.push('HTTP '+(response && response.status())+' '+path);
               if (await page.locator('header > nav .navlinks').count() !== 1) errors.push('Missing/shared nav issue: '+path);
               const navItems = await page.locator('header > nav .navlinks').evaluate(el => Array.from(el.children).map(n => ({tag:n.tagName,cls:String(n.className),text:n.textContent.trim().slice(0,50)})));
-              console.log('NAV_ITEMS '+path+' '+JSON.stringify(navItems));\n              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
+              console.log('NAV_ITEMS '+path+' '+JSON.stringify(navItems));
+              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
               if (await page.locator('header .hamb').count() !== 1) errors.push('Hamburger missing: '+path);
               if (await page.locator('body > .topbar').count() !== 0) errors.push('Duplicate legacy topbar: '+path);
             }
