@@ -11856,3 +11856,47 @@ body.mobile-menu-open{overflow:hidden!important}
   body>header>nav.mobile-open .mobile-careers-link{display:flex!important}
   body>header>nav.mobile-open .mobile-menu-close{display:grid!important}
 }
+
+
+/* Final desktop nav alignment: 7 explicit columns; no mobile-only items in desktop row. */
+@media(min-width:901px){
+  body>header>nav>.navlinks{
+    display:grid!important;
+    grid-template-columns:repeat(7,minmax(0,1fr))!important;
+    grid-auto-flow:column!important;
+    align-items:stretch!important;justify-content:stretch!important;
+    gap:0!important;width:min(1480px,calc(100% - 64px))!important;
+    max-width:1480px!important;padding:0!important;margin:0 auto!important;
+    height:64px!important;min-height:64px!important;overflow:visible!important;
+  }
+  body>header>nav>.navlinks>.mobile-careers-link{display:none!important}
+  body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  body>header>nav>.navlinks>.drop{
+    position:relative!important;inset:auto!important;float:none!important;
+    display:flex!important;grid-column:auto!important;grid-row:1!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    height:64px!important;min-height:64px!important;margin:0!important;padding:0!important;
+    transform:none!important;align-self:stretch!important;justify-self:stretch!important;
+    box-sizing:border-box!important;
+  }
+  body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  body>header>nav>.navlinks>.drop>button{
+    position:relative!important;inset:auto!important;float:none!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    width:100%!important;min-width:0!important;height:64px!important;min-height:64px!important;
+    margin:0!important;padding:0 5px!important;transform:none!important;
+    font-size:clamp(9px,.72vw,12px)!important;line-height:1.2!important;
+    letter-spacing:.015em!important;text-align:center!important;
+    white-space:nowrap!important;box-sizing:border-box!important;
+  }
+  body>header>nav>.navlinks>.nav-contact-link,
+  body>header>nav>.navlinks>.nav-refer{
+    position:relative!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    align-self:stretch!important;justify-self:stretch!important;
+  }
+}
+@media(min-width:901px) and (max-width:1200px){
+ body>header>nav>.navlinks{width:calc(100% - 28px)!important}
+ body>header>nav>.navlinks>a:not(.mobile-careers-link),
+ body>header>nav>.navlinks>.drop>button{font-size:9px!important;padding:0 2px!important}
+}
