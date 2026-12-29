@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-clean-v163");
+    url.searchParams.set("v", "20261229-clean-v164");
     link.href = url.href;
   });
 
@@ -12,7 +12,7 @@
   if (!document.querySelector('link[rel="stylesheet"][href*="header-clean.css"]')) {
     const headerStyles = document.createElement("link");
     headerStyles.rel = "stylesheet";
-    headerStyles.href = "/header-clean.css?v=20261229-clean-v163";
+    headerStyles.href = "/header-clean.css?v=20261229-clean-v164";
     document.head.appendChild(headerStyles);
   }
 
@@ -376,24 +376,15 @@
   if (year) year.textContent = new Date().getFullYear();
 })();
 
-/* Use the complete SHAMS brand logo, including service descriptors and tagline. */
+/* Apply the official SHAMS logo once and preserve its original image rendering. */
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".logo-brand img").forEach(function (logo) {
     logo.src = "/SHAMS-original-logo-transparent-HD.png?v=20261227-logo-clean-v10";
     logo.alt = "SHAMS Business Services — Business Setup, Golden Visa, Visa Services. Your Trusted Partner in Business & Visa Services.";
     logo.style.filter = "none";
     logo.style.mixBlendMode = "normal";
-    logo.style.objectFit = "contain";
-  });
-});
-
-
-/* Keep the original SHAMS logo pixels crisp; do not apply colour or glow filters. */
-document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll(".logo-brand img, .mobile-menu-brand img").forEach(function (logo) {
-    logo.style.filter = "none";
-    logo.style.mixBlendMode = "normal";
     logo.style.opacity = "1";
+    logo.style.objectFit = "contain";
     logo.style.imageRendering = "auto";
   });
 });
