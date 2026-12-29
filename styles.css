@@ -10577,3 +10577,158 @@ html body header > nav .company-menu .subdropdown{
     background:#fff!important;color:#987638!important;border-left:4px solid #c9a85f!important;
   }
 }
+
+
+/* RESPONSIVE RECOVERY — stable tablet, mobile and laptop header */
+@media (min-width:1200px){
+  html body header .head{
+    display:grid!important;grid-template-columns:190px minmax(330px,1fr) max-content max-content!important;
+    gap:14px!important;width:min(1180px,calc(100% - 36px))!important;
+    height:104px!important;min-height:104px!important;
+  }
+  html body header .brand.logo-brand,html body header .brand.logo-brand img{width:190px!important;max-width:190px!important}
+}
+@media (min-width:901px) and (max-width:1199px){
+  html body header .head{
+    display:grid!important;grid-template-columns:155px minmax(0,1fr) max-content!important;
+    gap:10px!important;width:calc(100% - 24px)!important;
+    height:100px!important;min-height:100px!important;
+  }
+  html body header .brand.logo-brand{grid-column:1!important;grid-row:1!important;width:155px!important}
+  html body header .brand.logo-brand img{width:155px!important;max-width:155px!important}
+  html body header .topbar{grid-column:2!important;grid-row:1!important}
+  html body header .topflex{gap:7px!important}
+  html body header .contact-item{font-size:10px!important}
+  html body header .contact-item a{font-size:10px!important}
+  html body header .call{display:none!important}
+  html body header .refer-cta{grid-column:3!important;grid-row:1!important;font-size:9px!important;padding:9px!important}
+  html body header .shams-newyear-countdown{top:2px!important;font-size:9px!important}
+}
+@media (max-width:900px){
+  html body header{position:relative!important;padding-top:0!important;overflow:visible!important}
+  html body header .head{
+    display:grid!important;grid-template-columns:minmax(0,1fr) 48px!important;
+    grid-template-rows:auto auto!important;align-items:center!important;
+    gap:6px 10px!important;width:100%!important;max-width:none!important;
+    height:auto!important;min-height:0!important;padding:48px 14px 10px!important;
+    margin:0!important;box-sizing:border-box!important;
+  }
+  html body header .brand.logo-brand{
+    grid-column:1!important;grid-row:1!important;display:flex!important;
+    width:min(190px,100%)!important;max-width:190px!important;min-width:0!important;
+    margin:0!important;overflow:visible!important;
+  }
+  html body header .brand.logo-brand img{
+    display:block!important;width:100%!important;max-width:190px!important;height:auto!important;
+    max-height:62px!important;object-fit:contain!important;
+  }
+  html body header .hamb{
+    grid-column:2!important;grid-row:1!important;display:flex!important;
+    align-items:center!important;justify-content:center!important;
+    width:44px!important;height:44px!important;margin:0!important;
+    justify-self:end!important;position:relative!important;z-index:100002!important;
+  }
+  html body header .topbar{
+    grid-column:1 / -1!important;grid-row:2!important;display:block!important;
+    width:100%!important;max-width:none!important;height:auto!important;
+    min-width:0!important;overflow:visible!important;background:transparent!important;
+  }
+  html body header .topflex{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px 12px!important;width:100%!important;height:auto!important;
+    min-height:0!important;white-space:normal!important;overflow:visible!important;
+    padding:5px 0!important;
+  }
+  html body header .contact-item{
+    display:flex!important;min-width:0!important;white-space:normal!important;
+    align-items:center!important;gap:6px!important;font-size:10px!important;
+  }
+  html body header .contact-item>span{display:flex!important;flex-direction:column!important;min-width:0!important}
+  html body header .contact-item a{display:block!important;font-size:10px!important;overflow-wrap:anywhere!important}
+  html body header .contact-item small{display:none!important}
+  html body header .call,html body header .refer-cta{display:none!important}
+  html body header nav{
+    display:none!important;position:fixed!important;inset:0!important;
+    z-index:100001!important;width:100vw!important;height:100dvh!important;
+    max-height:100dvh!important;overflow-y:auto!important;overflow-x:hidden!important;
+    background:#07172d!important;padding:72px 18px 28px!important;
+    box-sizing:border-box!important;
+  }
+  html body header nav.mobile-open{display:block!important}
+  html body header nav .navlinks{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    justify-content:flex-start!important;gap:0!important;width:100%!important;
+    max-width:none!important;height:auto!important;min-height:0!important;
+    margin:0!important;padding:0!important;overflow:visible!important;
+  }
+  html body header nav .navlinks>a,
+  html body header nav .navlinks>.drop{
+    display:flex!important;flex:0 0 auto!important;width:100%!important;
+    min-width:0!important;height:auto!important;min-height:48px!important;
+    position:relative!important;margin:0!important;padding:0!important;
+    border-bottom:1px solid #ffffff22!important;
+  }
+  html body header nav .navlinks>a,
+  html body header nav .navlinks>.drop>button{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-height:48px!important;height:auto!important;
+    padding:12px 8px!important;color:#fff!important;text-align:left!important;
+    white-space:normal!important;font-size:14px!important;
+  }
+  html body header nav .drop>.dropdown{
+    display:none!important;position:static!important;inset:auto!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    max-height:none!important;height:auto!important;transform:none!important;
+    margin:0!important;padding:8px!important;box-shadow:none!important;
+    border:0!important;background:#10233e!important;overflow:visible!important;
+  }
+  html body header nav .drop.open>.dropdown{display:block!important}
+  html body header nav .service-mega{
+    display:none!important;position:static!important;grid-template-columns:1fr!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    max-height:none!important;height:auto!important;overflow:visible!important;
+    padding:0!important;margin:0!important;box-shadow:none!important;
+    background:#10233e!important;
+  }
+  html body header nav .drop.open>.service-mega{display:grid!important}
+  html body header nav .service-mega>.mega-cats{
+    display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;
+    gap:5px!important;padding:8px!important;background:#0b1d35!important;
+  }
+  html body header nav .service-mega .mega-cat{
+    display:flex!important;flex:1 1 calc(50% - 5px)!important;
+    min-width:0!important;min-height:42px!important;height:auto!important;
+    padding:8px!important;border:1px solid #ffffff22!important;
+    color:#fff!important;background:#172d4b!important;font-size:10px!important;
+  }
+  html body header nav .service-mega .mega-cat.active{background:#c9a85f!important;color:#07172d!important}
+  html body header nav .service-mega>.mega-panels{
+    display:block!important;width:100%!important;min-width:0!important;
+    padding:8px 14px!important;background:#10233e!important;
+  }
+  html body header nav .service-mega .mega-panel{display:none!important}
+  html body header nav .service-mega .mega-panel.active{display:flex!important;flex-direction:column!important}
+  html body header nav .service-mega .mega-panel a{
+    display:block!important;min-height:40px!important;padding:10px 4px!important;
+    color:#fff!important;border-bottom:1px solid #ffffff20!important;
+    white-space:normal!important;font-size:12px!important;
+  }
+  html body header nav .mobile-menu-close{
+    display:flex!important;position:absolute!important;top:12px!important;right:16px!important;
+    width:44px!important;height:44px!important;align-items:center!important;
+    justify-content:center!important;color:#fff!important;font-size:30px!important;
+    background:transparent!important;border:1px solid #ffffff55!important;z-index:100003!important;
+  }
+  html body header .shams-newyear-countdown{
+    top:4px!important;left:50%!important;max-width:calc(100% - 12px)!important;
+    transform:translateX(-50%)!important;overflow:hidden!important;
+    font-size:9px!important;
+  }
+}
+@media (max-width:380px){
+  html body header .head{padding-left:10px!important;padding-right:10px!important}
+  html body header .brand.logo-brand,html body header .brand.logo-brand img{max-width:155px!important}
+  html body header .topflex{grid-template-columns:1fr!important}
+  html body header .contact-item a{font-size:9px!important}
+  html body header .shams-newyear-countdown .ny-label{display:none!important}
+}
