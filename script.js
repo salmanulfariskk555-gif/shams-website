@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-root-js-fix-v140");
+    url.searchParams.set("v", "20261229-root-js-fix-v141");
     link.href = url.href;
   });
 
@@ -203,6 +203,19 @@
 
   const nav = document.querySelector("header > nav");
   const menuButton = document.querySelector(".hamb");
+
+  // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
+  nav?.addEventListener("click", event => {
+    if (window.innerWidth > 900) return;
+    const trigger = event.target instanceof Element ? event.target.closest("a.subdrop-trigger") : null;
+    if (!trigger || !nav.contains(trigger)) return;
+    const parent = trigger.closest(".subdrop");
+    if (!parent || parent.classList.contains("open")) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    parent.classList.add("open");
+    trigger.setAttribute("aria-expanded", "true");
+  }, true);
 
   // Route primary navigation links in capture phase so later menu handlers cannot cancel them.
   nav?.addEventListener("click", event => {
