@@ -46,21 +46,13 @@
     node.style.removeProperty("transform");
   });
 
-  // Desktop navigation: normalize every direct child and its label control.
-  const lockDesktopNav = () => {
-    if (!nav) return;
-    const links = nav.querySelector(":scope > .navlinks");
-    if (!links) return;
-    // Remove legacy inline offsets; the shared CSS grid controls desktop layout.
-    [nav, links, ...links.children].forEach(el => {
-      ["display","position","inset","top","right","bottom","left","width","min-width","max-width","height","min-height","max-height","margin","padding","transform","float","clear","align-items","justify-content","box-sizing"].forEach(prop => el.style.removeProperty(prop));
-    });
-    links.querySelectorAll(":scope > .drop > button").forEach(button => {
-      ["position","inset","top","right","bottom","left","display","width","height","min-height","margin","padding","transform","white-space","line-height","box-sizing"].forEach(prop => button.style.removeProperty(prop));
-    });
-  };
-  lockDesktopNav();
-
+  // Desktop navigation layout is owned by header-clean.css. Do not apply
+  // inline positional styles here; legacy inline offsets caused items to overlap.
+  window.addEventListener("resize", () => {
+    if (window.matchMedia("(max-width: 900px)").matches) {
+      nav?.classList.remove("desktop-layout-locked");
+    }
+  });
 
   // Shared CSS provides visual styling; inline layout lock prevents legacy positional rules.\n\n  // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
