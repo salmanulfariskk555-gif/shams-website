@@ -12029,28 +12029,3 @@ body.mobile-menu-open{overflow:hidden!important}
   html body>header>nav:not(.mobile-open){display:none!important}
   html body>header>nav.mobile-open .mobile-menu-brand{display:block!important}
 }
-
-
-/* SHAMS HOMEPAGE HEADER HOTFIX v157
-   One brand logo only; desktop navigation is a single 64px full-width row. */
-@media (min-width:901px) {
-  html body>header { position:relative!important; display:flex!important; flex-direction:column!important; width:100%!important; height:auto!important; min-height:0!important; margin:0!important; padding:0!important; transform:none!important; overflow:visible!important; }
-  html body>header>.head { display:grid!important; grid-template-columns:220px minmax(260px,1fr) auto auto!important; grid-template-areas:"brand contacts calculator consultation"!important; align-items:center!important; gap:16px!important; width:min(1480px,calc(100% - 64px))!important; height:112px!important; min-height:112px!important; margin:0 auto!important; padding:10px 0!important; }
-  html body>header>.head>.logo-brand { grid-area:brand!important; display:flex!important; width:220px!important; max-width:220px!important; height:82px!important; margin:0!important; padding:0!important; }
-  html body>header>.head>.logo-brand img { display:block!important; width:100%!important; height:100%!important; max-height:82px!important; object-fit:contain!important; }
-  html body>header>.head>.topbar { grid-area:contacts!important; display:block!important; position:static!important; width:100%!important; min-width:0!important; background:transparent!important; }
-  html body>header>.head>.topbar .topflex { display:flex!important; flex-wrap:nowrap!important; align-items:center!important; justify-content:space-between!important; gap:12px!important; width:100%!important; height:auto!important; }
-  html body>header>.head>.call { grid-area:calculator!important; }
-  html body>header>.head>.refer-cta { grid-area:consultation!important; }
-  html body>header>nav { display:block!important; position:relative!important; inset:auto!important; width:100%!important; height:64px!important; min-height:64px!important; margin:0!important; padding:0!important; transform:none!important; overflow:visible!important; background:#0b2054!important; }
-  html body>header>nav>.mobile-menu-brand, html body>header>nav>.mobile-menu-close, html body>header>nav>.mobile-careers-link { display:none!important; }
-  html body>header>nav>.navlinks { display:grid!important; grid-template-columns:repeat(7,minmax(0,1fr))!important; grid-auto-flow:column!important; gap:0!important; width:min(1480px,calc(100% - 64px))!important; max-width:1480px!important; height:64px!important; min-height:64px!important; margin:0 auto!important; padding:0!important; }
-  html body>header>nav>.navlinks>a, html body>header>nav>.navlinks>.drop { display:flex!important; position:relative!important; float:none!important; width:100%!important; min-width:0!important; height:64px!important; min-height:64px!important; margin:0!important; padding:0!important; transform:none!important; align-items:stretch!important; }
-  html body>header>nav>.navlinks>a, html body>header>nav>.navlinks>.drop>button { display:flex!important; align-items:center!important; justify-content:center!important; width:100%!important; min-width:0!important; height:64px!important; min-height:64px!important; margin:0!important; padding:0 5px!important; white-space:nowrap!important; font-size:clamp(9px,.72vw,12px)!important; line-height:1.2!important; text-align:center!important; box-sizing:border-box!important; }
-}
-@media (min-width:901px) and (max-width:1200px) {
-  html body>header>.head { grid-template-columns:180px minmax(210px,1fr) auto auto!important; gap:10px!important; width:calc(100% - 32px)!important; }
-  html body>header>.head>.logo-brand { width:180px!important; }
-  html body>header>.head>.call, html body>header>.head>.refer-cta { padding:0 10px!important; font-size:10px!important; }
-  html body>header>nav>.navlinks { width:calc(100% - 32px)!important; }
-}
