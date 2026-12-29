@@ -54,7 +54,9 @@
     }
   });
 
-  // Shared CSS provides visual styling; inline layout lock prevents legacy positional rules.\n\n  // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
+  // Shared CSS provides visual styling; inline layout lock prevents legacy positional rules.
+
+  // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
     const cats = menu.querySelectorAll(".mega-cat[data-service-panel]");
     const panels = menu.querySelectorAll(".mega-panel[id]");
