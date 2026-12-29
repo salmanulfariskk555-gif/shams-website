@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v156");
+    url.searchParams.set("v", "20261229-shared-nav-v157");
     link.href = url.href;
   });
 
@@ -250,17 +250,8 @@
     if (menuButton) menuButton.textContent = "";
   }
 
-  // Add a logo and direct Careers entry inside the mobile overlay, matching the supplied reference.
-  if (nav && !nav.querySelector(".mobile-menu-brand")) {
-    const sourceLogo = document.querySelector("header .logo-brand");
-    if (sourceLogo) {
-      const mobileLogo = sourceLogo.cloneNode(true);
-      mobileLogo.classList.add("mobile-menu-brand");
-      mobileLogo.style.display = "none";
-      mobileLogo.setAttribute("aria-label", "SHAMS Business Services");
-      nav.insertBefore(mobileLogo, nav.firstChild);
-    }
-  }
+  // Keep exactly one logo in the shared header. Remove legacy cloned navigation logos.
+  nav?.querySelectorAll(".mobile-menu-brand").forEach(node => node.remove());
   if (nav && !nav.querySelector(".mobile-careers-link")) {
     const links = nav.querySelector(".navlinks");
     if (links) {
