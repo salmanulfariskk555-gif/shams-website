@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v160");
+    url.searchParams.set("v", "20261229-shared-nav-v161");
     link.href = url.href;
   });
 
@@ -37,57 +37,8 @@
     node.style.removeProperty("transform");
   });
 
-  // Desktop navigation: one robust flex row with equal-width menu slots.
-  // Explicit inline-important layout prevents legacy stylesheet rules from collapsing links.
-  const navLinks = document.querySelector("header > nav > .navlinks");
-  if (navLinks) {
-    const desktop = window.matchMedia("(min-width: 901px)").matches;
-    const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
-    const items = Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link"));
-    if (desktop) {
-      const careers = navLinks.querySelector(".mobile-careers-link");
-      if (careers) careers.style.setProperty("display","none","important");
-      set(navLinks, {
-        display:"flex","flex-direction":"row","flex-wrap":"nowrap",
-        "align-items":"stretch","justify-content":"space-between",
-        width:"100%","max-width":"1480px","min-width":"0",
-        height:"64px","min-height":"64px",margin:"0 auto",
-        padding:"0",gap:"0","box-sizing":"border-box",
-        "overflow":"visible"
-      });
-      items.forEach((node,index) => {
-        set(node,{
-          display:"flex",position:"relative",float:"none",clear:"none",
-          order:String(index+1),flex:"1 1 0","flex-basis":"0",
-          width:"0","min-width":"0","max-width":"none",
-          height:"64px","min-height":"64px",margin:"0",padding:"0",
-          "align-items":"stretch","justify-content":"stretch",
-          transform:"none",inset:"auto",left:"auto",right:"auto",top:"auto",bottom:"auto",
-          "box-sizing":"border-box"
-        });
-        const control=node.matches(".drop")?node.querySelector(":scope > button"):node;
-        if(control)set(control,{
-          display:"flex",position:"relative",float:"none",
-          width:"100%","min-width":"0",height:"64px","min-height":"64px",
-          margin:"0",padding:"0 5px","align-items":"center","justify-content":"center",
-          "text-align":"center","white-space":"nowrap","text-transform":"uppercase",
-          "font-size":"clamp(9px, .72vw, 12px)","line-height":"1.2",
-          "letter-spacing":".02em","box-sizing":"border-box",
-          transform:"none",inset:"auto",left:"auto",right:"auto",top:"auto",bottom:"auto"
-        });
-      });
-      navLinks.querySelectorAll(":scope > .drop").forEach(drop=>set(drop,{position:"relative"}));
-      const serviceDrop=items.find(node=>node.classList.contains("drop") && node.querySelector(".service-mega"));
-      const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
-      if(serviceMenu)set(serviceMenu,{
-        position:"absolute",top:"100%",left:"50%",right:"auto",transform:"translateX(-50%)",
-        width:"600px","min-width":"560px","max-width":"calc(100vw - 32px)","z-index":"100130"
-      });
-    } else {
-      set(navLinks,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
-      Array.from(navLinks.children).forEach(node=>set(node,{width:"100%","min-height":"48px",height:"auto",position:"relative",flex:"0 0 auto"}));
-    }
-  }
+  // Desktop navigation layout is owned by header-clean.css.
+  // Keep JavaScript responsible only for menu interactions, not layout styles.
 
   // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
@@ -257,8 +208,7 @@
 
   // Keep exactly one logo in the shared header. Remove legacy cloned navigation logos.
   nav?.querySelectorAll(".mobile-menu-brand").forEach(node => node.remove());
-  // Careers already exists inside the Resources dropdown.
-  // Do not append a second top-level Careers link: it breaks the 7-item desktop row.
+  // Careers is already available in the Resources dropdown; do not inject duplicates.
   nav?.querySelectorAll(".mobile-careers-link").forEach(node => node.remove());
 
   // The desktop navigation uses the header logo only. Do not clone a second logo into the nav bar.
