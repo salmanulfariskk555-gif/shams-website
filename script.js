@@ -15,11 +15,11 @@
     headerStyles.rel = "stylesheet";
     document.head.appendChild(headerStyles);
   }
-  headerStyles.href = "/header-clean.css?v=20261229-homeaudit-v175";
+  headerStyles.href = "/header-clean.css?v=20261230-header-v77";
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
-  const canonicalNav = "<nav><div class=\"wrap navlinks\"><a href=\"/\">Home</a><a href=\"/about/\">About Us</a><div class=\"drop\"><button>Company Setup⌄</button><div class=\"dropdown company-menu\"><a href=\"/business-setup/\">Business Setup Overview</a><a href=\"/mainland-setup/\">Mainland Setup</a><div class=\"subdrop\"><a class=\"subdrop-trigger\" href=\"/freezone-setup/\">Free Zone Setup <span>›</span></a><div class=\"subdropdown\"><a href=\"/freezone-setup/#ifza\">IFZA Free Zone Business Setup</a><a href=\"/freezone-setup/#rakez\">Ras Al Khaimah Economic Zone (RAKEZ)</a><a href=\"/freezone-setup/#spc\">SPC Free Zone Business Setup</a><a href=\"/freezone-setup/#shams\">SHAMS Free Zone Business Setup</a><a href=\"/freezone-setup/#dmcc\">DMCC Free Zone Company Formation</a><a href=\"/freezone-setup/#adgm\">ADGM Free Zone Company Setup</a><a href=\"/freezone-setup/#dafza\">Company Formation in Dubai Airport Free Zone</a><a href=\"/freezone-setup/#meydan\">Company Formation in Meydan Free Zone</a><a href=\"/freezone-setup/#jafza\">Company Formation in JAFZA | Jebel Ali Free Zone Authority</a><a href=\"/freezone-setup/#kizad\">KIZAD Free Zone Business Setup</a><a href=\"/freezone-setup/#dso\">Dubai Silicon Oasis Free Zone Company Formation</a><a href=\"/freezone-setup/#ffza\">Fujairah Free Zone Authority (FFZA)</a><a href=\"/freezone-setup/#masdar\">Masdar City Free Zone (MCFZ)</a></div></div><a href=\"/offshore-setup/\">Offshore Setup</a></div></div><div class=\"drop\"><button>Services⌄</button><div class=\"dropdown service-mega\"><div class=\"mega-cats\" role=\"tablist\" aria-label=\"Service categories\"><button class=\"mega-cat active\" type=\"button\" data-service-panel=\"lic\" aria-selected=\"true\">LICENSE <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"vis\" aria-selected=\"false\">VISA <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"fin\" aria-selected=\"false\">FINANCE &amp; BANKING <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"oth\" aria-selected=\"false\">OTHER <span>›</span></button></div><div class=\"mega-panels\"><div class=\"mega-panel active\" id=\"lic\"><a href=\"/license-services/\">All License Services</a><a href=\"/license-renewal/\">License Renewal</a><a href=\"/license-modification/\">License Modification</a><a href=\"/license-cancellation/\">License Cancellation</a><a href=\"/license-freezing/\">License Freezing</a></div><div class=\"mega-panel\" id=\"vis\"><a href=\"/residence-visa/\">Residence Visa</a><a href=\"/dependent-visa/\">Dependent Visa</a><a href=\"/golden-visa/\">Golden Visa</a></div><div class=\"mega-panel\" id=\"fin\"><a href=\"/bank-account-opening/\">Bank Account Opening</a></div><div class=\"mega-panel\" id=\"oth\"><a href=\"/vip-medical-eid/\">VIP Medical Test &amp; Emirates ID</a><a href=\"/customs-registration/\">Customs Registration</a><a href=\"/product-registration/\">Product Registration</a><a href=\"/office-spaces/\">Office Spaces</a></div></div></div><div class=\"drop\"><button>Resources⌄</button><div class=\"dropdown\"><a href=\"/resources/\">Blogs & Guides</a><a href=\"/resources/#faq\">FAQs</a><a href=\"/news/\">News & Updates</a><a href=\"/careers/\">Careers</a><a href=\"/refer-earn/\">Refer & Earn</a></div></div><a class=\"nav-contact-link\" href=\"/contact/\">Contact Us</a><a class=\"nav-refer\" href=\"/refer-earn/\">REFER AND EARN</a></div></nav>";
+  const canonicalNav = "<nav><div class=\"wrap navlinks\"><a href=\"/\">Home</a><a href=\"/about/\">About Us</a><div class=\"drop\"><button>Company Setup⌄</button><div class=\"dropdown company-menu\"><a href=\"/business-setup/\">Business Setup Overview</a><a href=\"/mainland-setup/\">Mainland Setup</a><div class=\"subdrop\"><a class=\"subdrop-trigger\" href=\"/freezone-setup/\">Free Zone Setup <span>›</span></a><div class=\"subdropdown\"><a href=\"/freezone-setup/#ifza\">IFZA Free Zone Business Setup</a><a href=\"/freezone-setup/#rakez\">Ras Al Khaimah Economic Zone (RAKEZ)</a><a href=\"/freezone-setup/#spc\">SPC Free Zone Business Setup</a><a href=\"/freezone-setup/#shams\">SHAMS Free Zone Business Setup</a><a href=\"/freezone-setup/#dmcc\">DMCC Free Zone Company Formation</a><a href=\"/freezone-setup/#adgm\">ADGM Free Zone Company Setup</a><a href=\"/freezone-setup/#dafza\">Company Formation in Dubai Airport Free Zone</a><a href=\"/freezone-setup/#meydan\">Company Formation in Meydan Free Zone</a><a href=\"/freezone-setup/#jafza\">Company Formation in JAFZA | Jebel Ali Free Zone Authority</a><a href=\"/freezone-setup/#kizad\">KIZAD Free Zone Business Setup</a><a href=\"/freezone-setup/#dso\">Dubai Silicon Oasis Free Zone Company Formation</a><a href=\"/freezone-setup/#ffza\">Fujairah Free Zone Authority (FFZA)</a><a href=\"/freezone-setup/#masdar\">Masdar City Free Zone (MCFZ)</a></div></div><a href=\"/offshore-setup/\">Offshore Setup</a></div></div><div class=\"drop\"><button>Services⌄</button><div class=\"dropdown service-mega\"><div class=\"mega-cats\" role=\"tablist\" aria-label=\"Service categories\"><button class=\"mega-cat active\" type=\"button\" data-service-panel=\"lic\" aria-selected=\"true\">LICENSE <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"vis\" aria-selected=\"false\">VISA <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"fin\" aria-selected=\"false\">FINANCE &amp; BANKING <span>›</span></button><button class=\"mega-cat\" type=\"button\" data-service-panel=\"oth\" aria-selected=\"false\">OTHER <span>›</span></button></div><div class=\"mega-panels\"><div class=\"mega-panel active\" id=\"lic\"><a href=\"/license-services/\">All License Services</a><a href=\"/license-renewal/\">License Renewal</a><a href=\"/license-modification/\">License Modification</a><a href=\"/license-cancellation/\">License Cancellation</a><a href=\"/license-freezing/\">License Freezing</a></div><div class=\"mega-panel\" id=\"vis\"><a href=\"/residence-visa/\">Residence Visa</a><a href=\"/dependent-visa/\">Dependent Visa</a><a href=\"/golden-visa/\">Golden Visa</a></div><div class=\"mega-panel\" id=\"fin\"><a href=\"/bank-account-opening/\">Bank Account Opening</a></div><div class=\"mega-panel\" id=\"oth\"><a href=\"/vip-medical-eid/\">VIP Medical Test &amp; Emirates ID</a><a href=\"/customs-registration/\">Customs Registration</a><a href=\"/product-registration/\">Product Registration</a><a href=\"/office-spaces/\">Office Spaces</a></div></div></div></div><div class=\"drop\"><button>Resources⌄</button><div class=\"dropdown\"><a href=\"/resources/\">Blogs & Guides</a><a href=\"/resources/#faq\">FAQs</a><a href=\"/news/\">News & Updates</a><a href=\"/careers/\">Careers</a><a href=\"/refer-earn/\">Refer & Earn</a></div></div><a class=\"nav-contact-link\" href=\"/contact/\">Contact Us</a><a class=\"nav-refer\" href=\"/refer-earn/\">REFER AND EARN</a></div></nav>";
   const oldHeader = document.querySelector("header");
   if (oldHeader) {
     oldHeader.outerHTML = canonicalHeader.replace("</header>", canonicalNav + "</header>");
@@ -190,15 +190,20 @@
 
   // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
   nav?.addEventListener("click", event => {
-    if (window.innerWidth > 900) return;
+    if (!window.matchMedia("(max-width: 900px)").matches) return;
     const trigger = event.target instanceof Element ? event.target.closest("a.subdrop-trigger") : null;
     if (!trigger || !nav.contains(trigger)) return;
     const parent = trigger.closest(".subdrop");
-    if (!parent || parent.classList.contains("open")) return;
-    event.preventDefault();
-    event.stopImmediatePropagation();
-    parent.classList.add("open");
-    trigger.setAttribute("aria-expanded", "true");
+    if (!parent) return;
+    if (parent.dataset.mobileOpened !== "true") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      parent.classList.add("open");
+      parent.dataset.mobileOpened = "true";
+      trigger.setAttribute("aria-expanded", "true");
+    } else {
+      parent.dataset.mobileOpened = "false";
+    }
   }, true);
 
   // Route primary navigation links in capture phase so later menu handlers cannot cancel them.
@@ -289,35 +294,37 @@
     });
   });
 
-  document.querySelectorAll(":is(body > nav, header > nav) .drop > button").forEach(button => {
-    button.setAttribute("aria-expanded", "false");
-    button.addEventListener("click", event => {
-      event.preventDefault();
-      event.stopPropagation();
-      const parent = button.parentElement;
-      const wasOpen = parent.classList.contains("open") && parent.dataset.menuOpen === "true";
-      document.querySelectorAll(":is(body > nav, header > nav) .drop").forEach(item => {
-        item.classList.remove("open", "click-closed");
-        item.dataset.menuOpen = "false";
-        item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
-        item.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
+  // Use one delegated handler for every top-level dropdown. Capture phase keeps
+  // legacy page handlers from swallowing menu clicks on mobile.
+  nav?.querySelectorAll(".drop > button").forEach(button => button.setAttribute("aria-expanded", "false"));
+  nav?.addEventListener("click", event => {
+    const button = event.target instanceof Element ? event.target.closest(".drop > button") : null;
+    if (!button || !nav.contains(button)) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    const parent = button.parentElement;
+    const isMobile = window.matchMedia("(max-width: 900px)").matches;
+    const shouldOpen = isMobile || !parent.classList.contains("open");
+    nav.querySelectorAll(".drop").forEach(item => {
+      item.classList.remove("open", "click-closed");
+      item.dataset.menuOpen = "false";
+      item.querySelectorAll(".subdrop").forEach(sub => {
+        sub.classList.remove("open");
+        sub.dataset.mobileOpened = "false";
+        sub.querySelector(":scope > a")?.setAttribute("aria-expanded", "false");
       });
-      if (!wasOpen) {
-        parent.classList.add("open");
-        parent.dataset.menuOpen = "true";
-        parent.querySelector(":scope > .dropdown")?.style.removeProperty("display");
-        button.setAttribute("aria-expanded", "true");
-      } else {
-        parent.classList.add("click-closed");
-        parent.dataset.menuOpen = "false";
-        parent.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
-        button.setAttribute("aria-expanded", "false");
-      }
+      item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+      item.querySelector(":scope > .dropdown")?.style.removeProperty("display");
     });
-  });
+    if (shouldOpen) {
+      parent.classList.add("open");
+      parent.dataset.menuOpen = "true";
+      button.setAttribute("aria-expanded", "true");
+    }
+  }, true);
 
   document.addEventListener("click", event => {
-    if (event.target instanceof Element && !event.target.closest(":is(body > nav, header > nav) .drop")) {
+    if (event.target instanceof Element && !event.target.closest("header nav .drop")) {
       document.querySelectorAll(":is(body > nav, header > nav) .drop.open").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");

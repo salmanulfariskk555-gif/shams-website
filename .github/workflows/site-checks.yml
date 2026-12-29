@@ -1,0 +1,161 @@
+name: SHAMS website checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shams-responsive-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-and-browser-checks:
+    name: Static integrity and responsive browser smoke tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: node --check script.js
+
+      - name: Verify sitemap pages, shared scripts and CSS structure
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlparse
+          import xml.etree.ElementTree as ET
+
+          root = Path(".")
+          sitemap = ET.parse(root / "sitemap.xml").getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [node.text for node in sitemap.findall("sm:url/sm:loc", ns)]
+          missing = []
+          stale_scripts = []
+          for url in urls:
+              path = urlparse(url).path.strip("/")
+              file_path = root / (f"{path}/index.html" if path else "index.html")
+              if not file_path.is_file():
+                  missing.append(str(file_path))
+                  continue
+              html = file_path.read_text(encoding="utf-8")
+              if "/script.js?v=20261230-header-v80" not in html:
+                  stale_scripts.append(str(file_path))
+          if missing:
+              raise SystemExit("Missing sitemap pages:\\n" + "\\n".join(missing))
+          if stale_scripts:
+              raise SystemExit("Pages missing the shared header script version:\\n" + "\\n".join(stale_scripts))
+          print(f"Verified {len(urls)} sitemap page files and shared script references.")
+
+          css = (root / "header-clean.css").read_text(encoding="utf-8")
+          if css.count("{") != css.count("}"):
+              raise SystemExit("header-clean.css has unbalanced braces.")
+          print("header-clean.css brace structure is balanced.")
+          PY
+
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Start local preview server
+        run: |
+          python3 -m http.server 4173 >/tmp/shams-preview.log 2>&1 &
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/shams-preview.log
+          exit 1
+
+      - name: Test all pages and responsive navigation
+        run: |
+          cat > /tmp/shams-smoke.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const xml = fs.readFileSync('sitemap.xml', 'utf8');
+          const locations = xml.split('<loc>').slice(1).map(s => s.split('</loc>')[0]);
+          const paths = locations.map(url => new URL(url).pathname);
+          const keyPaths = ['/', '/about/', '/business-setup/', '/freezone-setup/', '/contact/'];
+          (async () => {
+            const browser = await chromium.launch({headless:true});
+            const errors = [];
+            const page = await browser.newPage({viewport:{width:1366,height:900}});
+          page.setDefaultTimeout(5000);
+            page.on('pageerror', e => { errors.push('JS: '+e.message); console.log('PAGEERROR '+e.stack); });
+            page.on('requestfailed', req => {
+              if (req.url().startsWith('http://127.0.0.1:4173')) errors.push('REQUEST: '+req.url());
+            });
+            for (const path of paths) {
+              const response = await page.goto('http://127.0.0.1:4173'+path, {waitUntil:'domcontentloaded'});
+              await page.waitForTimeout(250);
+              if (!response || response.status() >= 400) errors.push('HTTP '+(response && response.status())+' '+path);
+              if (await page.locator('header > nav .navlinks').count() !== 1) errors.push('Missing/shared nav issue: '+path);
+              const navItems = await page.locator('header > nav .navlinks').evaluate(el => Array.from(el.children).map(n => ({tag:n.tagName,cls:String(n.className),text:n.textContent.trim().slice(0,50)})));
+              console.log('NAV_ITEMS '+path+' '+JSON.stringify(navItems));
+              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
+              if (await page.locator('header .hamb').count() !== 1) errors.push('Hamburger missing: '+path);
+              if (await page.locator('body > .topbar').count() !== 0) errors.push('Duplicate legacy topbar: '+path);
+            }
+            for (const width of [1920,1366,1024]) {
+              await page.setViewportSize({width,height:900});
+              for (const path of keyPaths) {
+                await page.goto('http://127.0.0.1:4173'+path, {waitUntil:'domcontentloaded'});
+                await page.waitForTimeout(250);
+                const nav = await page.locator('header > nav .navlinks').boundingBox();
+                if (!nav || nav.x < -1 || nav.x + nav.width > width + 1) errors.push('Desktop nav outside viewport '+width+'px: '+path);
+              }
+            }
+            for (const width of [390,360]) {
+              await page.setViewportSize({width,height:844});
+              for (const path of keyPaths) {
+                await page.goto('http://127.0.0.1:4173'+path, {waitUntil:'domcontentloaded'});
+                await page.waitForTimeout(250);
+                const hamburger = page.locator('header .hamb');
+                if (!(await hamburger.isVisible())) errors.push('Hamburger not visible '+width+'px: '+path);
+                await hamburger.click();
+                if (!(await page.locator('header > nav.mobile-open').isVisible())) errors.push('Mobile menu did not open '+width+'px: '+path);
+                const companyButton = page.getByRole('button', {name:/Company Setup/i});
+                await companyButton.click();
+                console.log('COMPANY_STATE '+width+' '+path+' '+JSON.stringify(await page.locator('header .drop').first().evaluate(el => ({cls:el.className,menu:getComputedStyle(el.querySelector(':scope > .dropdown')).display,button:el.querySelector(':scope > button').textContent.trim()}))));
+                if (!(await page.locator('header .drop').first().locator(':scope > .dropdown').isVisible())) errors.push('Company Setup dropdown failed '+width+'px: '+path);
+                const freezone = page.locator('.subdrop-trigger');
+                await freezone.click();
+                if (!(await page.locator('.subdrop.open .subdropdown').isVisible())) errors.push('Free Zone nested menu failed '+width+'px: '+path);
+                const servicesButton = page.getByRole('button', {name:/Services/i});
+                await servicesButton.click();
+                console.log('SERVICES_STATE '+width+' '+path+' '+JSON.stringify(await servicesButton.evaluate(el => {
+                  const r=el.getBoundingClientRect(), hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
+                  return {text:el.textContent.trim(),parent:el.parentElement.className,aria:el.getAttribute('aria-expanded'),menu:getComputedStyle(el.parentElement.querySelector(':scope > .service-mega')).display,nav:el.closest('nav').className,rect:{x:r.x,y:r.y,w:r.width,h:r.height},pointer:getComputedStyle(el).pointerEvents,hit:hit?{tag:hit.tagName,cls:String(hit.className),text:hit.textContent.trim().slice(0,40)}:null};
+                })));
+                if (!(await page.locator('.service-mega').isVisible())) errors.push('Services dropdown failed '+width+'px: '+path);
+                const serviceTab = page.locator('.mega-cat[data-service-panel="vis"]');
+                const debug = await serviceTab.evaluate(el => {
+                  const info = n => ({tag:n.tagName,cls:String(n.className),display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,opacity:getComputedStyle(n).opacity,width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height});
+                  return {tab:info(el),tabs:info(el.parentElement),menu:info(el.parentElement.parentElement),dropClass:el.closest('.drop')?.className,navClass:el.closest('nav')?.className};
+                });
+                console.log('SERVICES_TAB_DEBUG '+width+' '+path+' '+JSON.stringify(debug));
+                if (await serviceTab.isVisible()) await serviceTab.click();
+                else errors.push('Services tab not visible '+width+'px: '+path+' '+JSON.stringify(debug));
+                if (!(await page.locator('#vis.mega-panel.active').isVisible())) errors.push('Services category panel failed '+width+'px: '+path);
+                await page.locator('.mobile-menu-close').click();
+                if (await page.locator('header > nav.mobile-open').count()) errors.push('Mobile menu did not close '+width+'px: '+path);
+              }
+            }
+            await browser.close();
+            if (errors.length) {
+              console.error(errors.join('\\n'));
+              process.exit(1);
+            }
+            console.log('Passed: '+paths.length+' sitemap pages; desktop 1920/1366/1024; mobile 390/360; menu interactions and browser console checks.');
+          })().catch(e => { console.error(e); process.exit(1); });
+          JS
+          NODE_PATH="$PWD/node_modules" node /tmp/shams-smoke.cjs
