@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-navfix-v171");
+    url.searchParams.set("v", "20261229-navfix-v172");
     link.href = url.href;
   });
 
@@ -15,7 +15,7 @@
     headerStyles.rel = "stylesheet";
     document.head.appendChild(headerStyles);
   }
-  headerStyles.href = "/header-clean.css?v=20261229-navfix-v171";
+  headerStyles.href = "/header-clean.css?v=20261229-navfix-v172";
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
@@ -51,43 +51,16 @@
     if (!nav) return;
     const links = nav.querySelector(":scope > .navlinks");
     if (!links) return;
-    if (!window.matchMedia("(min-width: 901px)").matches) {
-      [nav, links, ...links.children].forEach(el => el.removeAttribute("style"));
-      return;
-    }
-    const set = (el, prop, value) => el && el.style.setProperty(prop, value, "important");
-    const slots = [
-      ["0%","8%"],["8%","11%"],["19%","19%"],["38%","13%"],
-      ["51%","14%"],["65%","12%"],["77%","23%"]
-    ];
-    set(nav,"display","block"); set(nav,"position","relative"); set(nav,"height","68px");
-    set(nav,"min-height","68px"); set(nav,"overflow","visible");
-    set(links,"display","block"); set(links,"position","relative");
-    set(links,"height","68px"); set(links,"min-height","68px");
-    set(links,"width","calc(100% - 48px)"); set(links,"max-width","1600px");
-    set(links,"margin","0 auto"); set(links,"padding","0"); set(links,"overflow","visible");
-    [...links.children].forEach((el,index) => {
-      const [left,width] = slots[index] || ["0%","0%"];
-      set(el,"position","absolute"); set(el,"top","0"); set(el,"right","auto");
-      set(el,"bottom","auto"); set(el,"left",left); set(el,"inset","auto");
-      set(el,"display","flex"); set(el,"align-items","center"); set(el,"justify-content","center");
-      set(el,"width",width); set(el,"min-width","0"); set(el,"max-width",width);
-      set(el,"height","68px"); set(el,"min-height","68px"); set(el,"max-height","68px");
-      set(el,"margin","0"); set(el,"padding","0 4px"); set(el,"transform","none");
-      set(el,"float","none"); set(el,"box-sizing","border-box");
-      const button = el.matches(".drop") ? el.querySelector(":scope > button") : null;
-      if (button) {
-        set(button,"position","static"); set(button,"inset","auto"); set(button,"top","auto");
-        set(button,"right","auto"); set(button,"bottom","auto"); set(button,"left","auto");
-        set(button,"display","flex"); set(button,"align-items","center"); set(button,"justify-content","center");
-        set(button,"width","100%"); set(button,"height","68px"); set(button,"min-height","68px");
-        set(button,"margin","0"); set(button,"padding","0 3px"); set(button,"line-height","normal");
-        set(button,"transform","none"); set(button,"white-space","nowrap");
-      }
+    // Remove legacy inline offsets; the shared CSS grid controls desktop layout.
+    [nav, links, ...links.children].forEach(el => {
+      ["display","position","inset","top","right","bottom","left","width","min-width","max-width","height","min-height","max-height","margin","padding","transform","float","clear","align-items","justify-content","box-sizing"].forEach(prop => el.style.removeProperty(prop));
+    });
+    links.querySelectorAll(":scope > .drop > button").forEach(button => {
+      ["position","inset","top","right","bottom","left","display","width","height","min-height","margin","padding","transform","white-space","line-height","box-sizing"].forEach(prop => button.style.removeProperty(prop));
     });
   };
   lockDesktopNav();
-  window.addEventListener("resize", lockDesktopNav);
+
 
   // Shared CSS provides visual styling; inline layout lock prevents legacy positional rules.\n\n  // Services mega-menu: switch the right panel when a category is hovered, focused or clicked.
   document.querySelectorAll("header nav .service-mega").forEach(menu => {
