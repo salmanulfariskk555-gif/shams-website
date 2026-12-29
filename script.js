@@ -45,6 +45,25 @@
     });
   });
 
+  // Flip the Company Setup nested menu inward when it would exceed the viewport.
+  document.querySelectorAll("header nav .company-menu .subdrop").forEach(item => {
+    const placeSubmenu = () => {
+      const submenu = item.querySelector(":scope > .subdropdown");
+      if (!submenu || window.matchMedia("(max-width: 900px)").matches) return;
+      const rect = item.getBoundingClientRect();
+      const width = Math.min(350, window.innerWidth - 24);
+      if (rect.right + width > window.innerWidth - 12) {
+        submenu.style.left = "auto";
+        submenu.style.right = "100%";
+      } else {
+        submenu.style.left = "100%";
+        submenu.style.right = "auto";
+      }
+    };
+    item.addEventListener("mouseenter", placeSubmenu);
+    item.addEventListener("focusin", placeSubmenu);
+  });
+
   // Normalize legacy .html navigation URLs to the matching clean directory URLs.
   // Keep query strings and hash anchors intact so deep links continue to work.
   const cleanPageSlugs = new Set([
