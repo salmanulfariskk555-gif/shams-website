@@ -12340,3 +12340,115 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
     margin-top:0!important;
   }
 }
+
+
+/* DESKTOP NAV FINAL REPAIR — stable seven-item flex row, no overlapping grid tracks */
+@media screen and (min-width:901px){
+  html body>header>nav{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    height:64px!important;
+    min-height:64px!important;
+    overflow:visible!important;
+  }
+  html body>header>nav>.navlinks{
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    align-items:stretch!important;
+    justify-content:space-between!important;
+    width:min(1480px,calc(100% - 64px))!important;
+    max-width:1480px!important;
+    min-width:0!important;
+    height:64px!important;
+    min-height:64px!important;
+    margin:0 auto!important;
+    padding:0!important;
+    gap:clamp(8px,1.15vw,22px)!important;
+    overflow:visible!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>.navlinks>*{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    left:auto!important;
+    float:none!important;
+    transform:none!important;
+    grid-column:auto!important;
+    grid-row:auto!important;
+    flex:1 1 0!important;
+    align-self:stretch!important;
+    justify-self:auto!important;
+    min-width:0!important;
+    max-width:none!important;
+    width:auto!important;
+    height:64px!important;
+    min-height:64px!important;
+    margin:0!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>.navlinks>.drop{
+    display:flex!important;
+    align-items:stretch!important;
+    justify-content:stretch!important;
+  }
+  html body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  html body>header>nav>.navlinks>.drop>button{
+    display:flex!important;
+    position:relative!important;
+    inset:auto!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+    height:64px!important;
+    min-height:64px!important;
+    margin:0!important;
+    padding:0 clamp(3px,.45vw,9px)!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    color:#f4f6fb!important;
+    font-family:"DM Sans",Arial,sans-serif!important;
+    font-size:clamp(10px,.68vw,13px)!important;
+    font-weight:800!important;
+    line-height:1.2!important;
+    letter-spacing:.01em!important;
+    text-align:center!important;
+    text-transform:uppercase!important;
+    white-space:nowrap!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>.navlinks>.nav-contact-link,
+  html body>header>nav>.navlinks>.nav-refer{
+    display:flex!important;
+    position:relative!important;
+    inset:auto!important;
+    align-items:center!important;
+    justify-content:center!important;
+    white-space:nowrap!important;
+  }
+  html body>header>nav>.navlinks>.drop>.dropdown,
+  html body>header>nav>.navlinks>.drop>.service-mega{
+    position:absolute!important;
+    top:100%!important;
+    z-index:100130!important;
+  }
+}
+@media screen and (min-width:901px) and (max-width:1200px){
+  html body>header>nav>.navlinks{
+    width:calc(100% - 32px)!important;
+    gap:3px!important;
+  }
+  html body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  html body>header>nav>.navlinks>.drop>button{
+    font-size:9px!important;
+    padding:0 2px!important;
+  }
+}
