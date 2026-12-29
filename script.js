@@ -25,6 +25,9 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
+  // Resolve the canonical navigation before any menu setup uses it.
+  const nav = document.querySelector("header > nav") || document.querySelector("body > nav");
+
   // Keep the mobile-only logo, Careers shortcut and close control out of desktop flow.
   const mobileOnlyNodes = nav?.querySelectorAll(".mobile-menu-brand, .mobile-careers-link, .mobile-menu-close") || [];
   mobileOnlyNodes.forEach(node => {
@@ -211,7 +214,6 @@
     }
   }
 
-  const nav = document.querySelector("header > nav") || document.querySelector("body > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
