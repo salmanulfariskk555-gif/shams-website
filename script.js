@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v158");
+    url.searchParams.set("v", "20261229-shared-nav-v159");
     link.href = url.href;
   });
 
@@ -37,43 +37,47 @@
     node.style.removeProperty("transform");
   });
 
-  // Desktop navigation: explicit seven-column grid. Avoid legacy flex/absolute rules
-  // that caused the first menu labels to collapse on top of one another.
+  // Desktop navigation: one robust flex row with equal-width menu slots.
+  // Explicit inline-important layout prevents legacy stylesheet rules from collapsing links.
   const navLinks = document.querySelector("header > nav > .navlinks");
   if (navLinks) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
+    const items = Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link"));
     if (desktop) {
-      const items = Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link"));
+      const careers = navLinks.querySelector(".mobile-careers-link");
+      if (careers) careers.style.setProperty("display","none","important");
       set(navLinks, {
-        display:"grid","grid-template-columns":`repeat(${items.length}, minmax(0, 1fr))`,
-        "grid-auto-flow":"column","align-items":"stretch","justify-content":"stretch",
+        display:"flex","flex-direction":"row","flex-wrap":"nowrap",
+        "align-items":"stretch","justify-content":"space-between",
         width:"100%","max-width":"1480px","min-width":"0",
         height:"64px","min-height":"64px",margin:"0 auto",
-        padding:"0",gap:"0","box-sizing":"border-box"
+        padding:"0",gap:"0","box-sizing":"border-box",
+        "overflow":"visible"
       });
       items.forEach((node,index) => {
         set(node,{
           display:"flex",position:"relative",float:"none",clear:"none",
-          "grid-column":String(index+1),"grid-row":"1",
-          flex:"none",width:"100%","min-width":"0","max-width":"none",
+          order:String(index+1),flex:"1 1 0","flex-basis":"0",
+          width:"0","min-width":"0","max-width":"none",
           height:"64px","min-height":"64px",margin:"0",padding:"0",
           "align-items":"stretch","justify-content":"stretch",
-          transform:"none",inset:"auto","box-sizing":"border-box"
+          transform:"none",inset:"auto",left:"auto",right:"auto",top:"auto",bottom:"auto",
+          "box-sizing":"border-box"
         });
         const control=node.matches(".drop")?node.querySelector(":scope > button"):node;
         if(control)set(control,{
-          display:"flex",position:"relative",width:"100%",height:"64px","min-height":"64px",
+          display:"flex",position:"relative",float:"none",
+          width:"100%","min-width":"0",height:"64px","min-height":"64px",
           margin:"0",padding:"0 5px","align-items":"center","justify-content":"center",
           "text-align":"center","white-space":"nowrap","text-transform":"uppercase",
           "font-size":"clamp(9px, .72vw, 12px)","line-height":"1.2",
-          "letter-spacing":".02em","box-sizing":"border-box",transform:"none",inset:"auto"
+          "letter-spacing":".02em","box-sizing":"border-box",
+          transform:"none",inset:"auto",left:"auto",right:"auto",top:"auto",bottom:"auto"
         });
       });
-      const companyDrop=navLinks.querySelector(":scope > .drop:nth-of-type(1)");
-      const serviceDrop=navLinks.querySelector(":scope > .drop:nth-of-type(2)");
-      const resourceDrop=navLinks.querySelector(":scope > .drop:nth-of-type(3)");
-      [companyDrop,serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
+      navLinks.querySelectorAll(":scope > .drop").forEach(drop=>set(drop,{position:"relative"}));
+      const serviceDrop=items.find(node=>node.classList.contains("drop") && node.querySelector(".service-mega"));
       const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
       if(serviceMenu)set(serviceMenu,{
         position:"absolute",top:"100%",left:"50%",right:"auto",transform:"translateX(-50%)",
