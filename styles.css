@@ -11660,3 +11660,29 @@ body.mobile-menu-open{overflow:hidden!important}
   body>header>.shams-newyear-countdown{min-height:40px!important;padding:3px 5px!important}
   body>header>.head{padding-top:3px!important;padding-bottom:5px!important}
 }
+
+
+/* High-specificity override for legacy 48px header top padding */
+@media(max-width:900px){
+  html body header .head{
+    height:auto!important;min-height:0!important;
+    margin:0!important;padding:4px 14px 6px!important;
+    grid-template-rows:62px auto 38px!important;
+    row-gap:4px!important;align-items:center!important;
+  }
+  html body header .brand.logo-brand{
+    align-self:center!important;margin:0!important;
+    height:58px!important;width:min(210px,59vw)!important;
+  }
+  html body header .brand.logo-brand img{
+    max-height:58px!important;width:100%!important;height:auto!important;
+  }
+  html body header .topbar{margin:0!important;padding:0!important}
+  html body header .topflex{padding:0!important;min-height:30px!important}
+  html body header .call{margin:0!important;min-height:36px!important;height:36px!important}
+}
+@media(max-width:560px){
+  html body header .head{padding:3px 12px 5px!important;grid-template-rows:58px auto 36px!important;row-gap:3px!important}
+  html body header .brand.logo-brand{height:54px!important;width:min(205px,59vw)!important}
+  html body header .brand.logo-brand img{max-height:54px!important}
+}
