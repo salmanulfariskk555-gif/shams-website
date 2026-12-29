@@ -3,11 +3,13 @@ name: SHAMS website checks
 on:
   pull_request:
     branches: [main]
-  push:
-    branches: [fix/shared-header-navigation]
 
 permissions:
   contents: read
+
+concurrency:
+  group: shams-responsive-checks-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   static-and-browser-checks:
