@@ -93,6 +93,16 @@
 
 
 /* SHAMS HEADER FINAL OVERRIDES — appended after legacy styles to win the cascade. */
+html body>header>nav>div.wrap.navlinks>.drop>.dropdown{display:none!important}
+html body>header>nav>div.wrap.navlinks>.drop.open>.dropdown{display:block!important}
+html body>header>nav>div.wrap.navlinks>.drop>.service-mega{display:none!important}
+html body>header>nav>div.wrap.navlinks>.drop.open>.service-mega{display:flex!important;flex-direction:row!important}
+@media (max-width:900px){
+  html body>header>nav.mobile-open>div.wrap.navlinks>.drop>.dropdown{display:none!important}
+  html body>header>nav.mobile-open>div.wrap.navlinks>.drop.open>.dropdown{display:block!important}
+  html body>header>nav.mobile-open>div.wrap.navlinks>.drop.open>.service-mega{display:flex!important;flex-direction:column!important}
+}
+
 @media (min-width:901px){
   html body>header{position:relative!important;display:block!important;width:100%!important;height:auto!important;overflow:visible!important;z-index:1000!important}
   html body>header>nav{position:relative!important;display:block!important;width:100%!important;height:68px!important;min-height:68px!important;margin:0!important;padding:0!important;overflow:visible!important;z-index:1000!important}
