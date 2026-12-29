@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-hamburger-fix-v139");
+    url.searchParams.set("v", "20261229-root-js-fix-v140");
     link.href = url.href;
   });
 
@@ -26,12 +26,12 @@
     });
   }
   // Canonical desktop navigation: use flex slots with explicit widths, not the legacy wrap/grid rules.
-  const nav = document.querySelector("header > nav > .navlinks");
-  if (nav) {
+  const navLinks = document.querySelector("header > navLinks > .navlinks");
+  if (navLinks) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
     if (desktop) {
-      set(nav, {
+      set(navLinks, {
         display:"flex","flex-direction":"row","flex-wrap":"nowrap",
         "align-items":"stretch","justify-content":"space-between",
         width:"100%","max-width":"1480px","min-width":"0",
@@ -39,7 +39,7 @@
         padding:"0 14px",gap:"0","box-sizing":"border-box"
       });
       const widths = ["9%","12%","21%","13%","14%","12%","19%"];
-      Array.from(nav.children).forEach((node,index) => {
+      Array.from(navLinks.children).forEach((node,index) => {
         set(node,{
           display:"flex",position:"static",float:"none",clear:"none",
           flex:"0 0 "+widths[index],width:widths[index],"min-width":"0","max-width":"none",
@@ -56,8 +56,8 @@
           "box-sizing":"border-box",transform:"none",inset:"auto"
         });
       });
-      const serviceDrop=nav.children[3];
-      const resourceDrop=nav.children[4];
+      const serviceDrop=navLinks.children[3];
+      const resourceDrop=navLinks.children[4];
       [serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
       const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
       if(serviceMenu)set(serviceMenu,{
@@ -66,8 +66,8 @@
         "grid-template-columns":"42% 58%","z-index":"30000"
       });
     } else {
-      set(nav,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
-      Array.from(nav.children).forEach(node=>set(node,{width:"100%","min-height":"48px",height:"auto",position:"relative",flex:"0 0 auto"}));
+      set(navLinks,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
+      Array.from(navLinks.children).forEach(node=>set(node,{width:"100%","min-height":"48px",height:"auto",position:"relative",flex:"0 0 auto"}));
     }
   }
 
