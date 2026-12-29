@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-mobile-menu-v142");
+    url.searchParams.set("v", "20261229-header-pro-v147");
     link.href = url.href;
   });
 
@@ -201,7 +201,7 @@
     }
   }
 
-  const nav = document.querySelector("body > nav") || document.querySelector("header + nav");
+  const nav = document.querySelector("header > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
@@ -495,7 +495,7 @@ document.addEventListener("DOMContentLoaded", function () {
     box.setAttribute("role","timer");
     box.setAttribute("aria-label","New Year offer closing countdown, Dubai time");
     // Inline placement guarantees visibility even if a mobile stylesheet is stale.
-    box.style.cssText="position:absolute!important;top:4px!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;z-index:99999!important;display:flex!important;align-items:center!important;justify-content:center!important;visibility:visible!important;opacity:1!important;max-width:calc(100% - 12px)!important;box-sizing:border-box!important;white-space:nowrap!important;";
+    box.style.cssText="position:relative!important;inset:auto!important;transform:none!important;z-index:2!important;display:flex!important;align-items:center!important;justify-content:center!important;visibility:visible!important;opacity:1!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;white-space:nowrap!important;";
     box.innerHTML='<span class="ny-label">NEW YEAR OFFER</span><span class="ny-year">ENDS 2027</span><span class="ny-units"><span class="ny-unit"><strong data-ny-days>00</strong><small>Days</small></span><span class="ny-unit"><strong data-ny-hours>00</strong><small>Hours</small></span><span class="ny-unit"><strong data-ny-minutes>00</strong><small>Mins</small></span><span class="ny-unit"><strong data-ny-seconds>00</strong><small>Secs</small></span></span>';
     header.insertBefore(box,header.firstChild);
     const target=Date.parse("2027-01-01T00:00:00+04:00");
