@@ -201,7 +201,7 @@
     }
   }
 
-  const nav = document.querySelector("header > nav");
+  const nav = document.querySelector("header > nav") || document.querySelector("body > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
