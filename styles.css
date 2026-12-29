@@ -11636,3 +11636,27 @@ body.mobile-menu-open{overflow:hidden!important}
   body.mobile-menu-open>header>nav.mobile-open>.mobile-menu-brand{width:31vw!important;left:3vw!important}
   body.mobile-menu-open>header>nav.mobile-open .service-mega .mega-cat{font-size:9px!important;padding:7px!important}
 }
+
+
+/* Compact mobile header: remove legacy countdown offset and excess vertical gap */
+@media(max-width:900px){
+  body>header{padding-top:0!important;margin-top:0!important}
+  body>header>.head{
+    margin-top:0!important;
+    padding-top:4px!important;padding-bottom:6px!important;
+    row-gap:4px!important;
+  }
+  body>header>.shams-newyear-countdown{
+    position:relative!important;top:auto!important;left:auto!important;right:auto!important;
+    width:100%!important;min-height:42px!important;height:auto!important;
+    margin:0!important;padding:4px 6px!important;
+    box-sizing:border-box!important;
+  }
+  body>header>.head>.logo-brand{margin-top:0!important;margin-bottom:0!important}
+  body>header>.head>.topbar{margin:0!important;padding-top:0!important;padding-bottom:0!important}
+  body>header>.head>.call{margin:0!important}
+}
+@media(max-width:560px){
+  body>header>.shams-newyear-countdown{min-height:40px!important;padding:3px 5px!important}
+  body>header>.head{padding-top:3px!important;padding-bottom:5px!important}
+}
