@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v159");
+    url.searchParams.set("v", "20261229-shared-nav-v160");
     link.href = url.href;
   });
 
@@ -257,16 +257,9 @@
 
   // Keep exactly one logo in the shared header. Remove legacy cloned navigation logos.
   nav?.querySelectorAll(".mobile-menu-brand").forEach(node => node.remove());
-  if (nav && !nav.querySelector(".mobile-careers-link")) {
-    const links = nav.querySelector(".navlinks");
-    if (links) {
-      const careers = document.createElement("a");
-      careers.className = "mobile-careers-link";
-      careers.href = "/careers/";
-      careers.textContent = "Careers";
-      links.appendChild(careers);
-    }
-  }
+  // Careers already exists inside the Resources dropdown.
+  // Do not append a second top-level Careers link: it breaks the 7-item desktop row.
+  nav?.querySelectorAll(".mobile-careers-link").forEach(node => node.remove());
 
   // The desktop navigation uses the header logo only. Do not clone a second logo into the nav bar.
   if (nav && !nav.querySelector(".mobile-menu-close")) {
