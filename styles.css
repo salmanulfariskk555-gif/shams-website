@@ -10176,3 +10176,30 @@ html body header > nav .company-menu .subdropdown{
     margin-left: 0 !important;
   }
 }
+
+
+/* FINAL ALIGNMENT: every top-level navigation item shares the same vertical centre. */
+@media (min-width:901px){
+  html body header > nav > .navlinks > a,
+  html body header > nav > .navlinks > .drop{
+    position:static!important;
+    top:auto!important;bottom:auto!important;
+    align-self:stretch!important;
+    height:64px!important;min-height:64px!important;
+    margin-top:0!important;margin-bottom:0!important;
+    transform:none!important;float:none!important;
+  }
+  html body header > nav > .navlinks > a{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    line-height:1.2!important;padding-top:0!important;padding-bottom:0!important;
+  }
+  html body header > nav > .navlinks > .drop > button{
+    height:64px!important;min-height:64px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    line-height:1.2!important;margin:0!important;transform:none!important;
+  }
+  html body header > nav > .navlinks > a[href="/contact/"]{
+    align-self:stretch!important;position:static!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+  }
+}
