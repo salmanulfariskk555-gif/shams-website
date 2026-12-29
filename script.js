@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v157");
+    url.searchParams.set("v", "20261229-shared-nav-v158");
     link.href = url.href;
   });
 
@@ -37,46 +37,47 @@
     node.style.removeProperty("transform");
   });
 
-  // Desktop navigation: equal-width slots with stable label alignment across laptop sizes.
+  // Desktop navigation: explicit seven-column grid. Avoid legacy flex/absolute rules
+  // that caused the first menu labels to collapse on top of one another.
   const navLinks = document.querySelector("header > nav > .navlinks");
   if (navLinks) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
     if (desktop) {
-      navLinks.querySelector(".mobile-careers-link")?.style.setProperty("display","none","important");
+      const items = Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link"));
       set(navLinks, {
-        display:"flex","flex-direction":"row","flex-wrap":"nowrap",
-        "align-items":"stretch","justify-content":"space-between",
-        width:"100%","max-width":"1240px","min-width":"0",
-        height:"62px","min-height":"62px",margin:"0 auto",
-        padding:"0 10px",gap:"8px","box-sizing":"border-box"
+        display:"grid","grid-template-columns":`repeat(${items.length}, minmax(0, 1fr))`,
+        "grid-auto-flow":"column","align-items":"stretch","justify-content":"stretch",
+        width:"100%","max-width":"1480px","min-width":"0",
+        height:"64px","min-height":"64px",margin:"0 auto",
+        padding:"0",gap:"0","box-sizing":"border-box"
       });
-      Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link")).forEach(node => {
+      items.forEach((node,index) => {
         set(node,{
           display:"flex",position:"relative",float:"none",clear:"none",
-          flex:"1 1 0",width:"auto","min-width":"0","max-width":"none",
-          height:"62px","min-height":"62px",margin:"0",padding:"0",
+          "grid-column":String(index+1),"grid-row":"1",
+          flex:"none",width:"100%","min-width":"0","max-width":"none",
+          height:"64px","min-height":"64px",margin:"0",padding:"0",
           "align-items":"stretch","justify-content":"stretch",
           transform:"none",inset:"auto","box-sizing":"border-box"
         });
         const control=node.matches(".drop")?node.querySelector(":scope > button"):node;
         if(control)set(control,{
-          display:"flex",position:"relative",width:"100%",height:"62px","min-height":"62px",
-          margin:"0",padding:"0 8px","align-items":"center","justify-content":"center",
+          display:"flex",position:"relative",width:"100%",height:"64px","min-height":"64px",
+          margin:"0",padding:"0 5px","align-items":"center","justify-content":"center",
           "text-align":"center","white-space":"nowrap","text-transform":"uppercase",
-          "font-size":"clamp(10px, .82vw, 12px)","line-height":"1.2",
-          "letter-spacing":".035em","box-sizing":"border-box",transform:"none",inset:"auto"
+          "font-size":"clamp(9px, .72vw, 12px)","line-height":"1.2",
+          "letter-spacing":".02em","box-sizing":"border-box",transform:"none",inset:"auto"
         });
       });
-      const serviceDrop=navLinks.children[3];
-      const resourceDrop=navLinks.children[4];
-      const companyDrop=navLinks.children[2];
+      const companyDrop=navLinks.querySelector(":scope > .drop:nth-of-type(1)");
+      const serviceDrop=navLinks.querySelector(":scope > .drop:nth-of-type(2)");
+      const resourceDrop=navLinks.querySelector(":scope > .drop:nth-of-type(3)");
       [companyDrop,serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
       const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
       if(serviceMenu)set(serviceMenu,{
         position:"absolute",top:"100%",left:"50%",right:"auto",transform:"translateX(-50%)",
-        width:"600px","min-width":"560px","max-width":"calc(100vw - 32px)",
-        "grid-template-columns":"40% 60%","z-index":"100130"
+        width:"600px","min-width":"560px","max-width":"calc(100vw - 32px)","z-index":"100130"
       });
     } else {
       set(navLinks,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
