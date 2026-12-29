@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-header-final-v150");
+    url.searchParams.set("v", "20261229-mobile-nav-align-v151");
     link.href = url.href;
   });
 
