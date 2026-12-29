@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-nav-v154");
+    url.searchParams.set("v", "20261229-shared-nav-v155");
     link.href = url.href;
   });
 
@@ -40,6 +40,7 @@
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
     if (desktop) {
+      navLinks.querySelector(".mobile-careers-link")?.style.setProperty("display","none","important");
       set(navLinks, {
         display:"flex","flex-direction":"row","flex-wrap":"nowrap",
         "align-items":"stretch","justify-content":"space-between",
@@ -47,7 +48,7 @@
         height:"62px","min-height":"62px",margin:"0 auto",
         padding:"0 10px",gap:"8px","box-sizing":"border-box"
       });
-      Array.from(navLinks.children).forEach(node => {
+      Array.from(navLinks.children).filter(node => !node.classList.contains("mobile-careers-link")).forEach(node => {
         set(node,{
           display:"flex",position:"relative",float:"none",clear:"none",
           flex:"1 1 0",width:"auto","min-width":"0","max-width":"none",
