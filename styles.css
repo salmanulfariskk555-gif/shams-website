@@ -10252,3 +10252,20 @@ html body header > nav .company-menu .subdropdown{
   }
   html body header > nav > .navlinks > .nav-refer{margin:0!important;color:#E8B83E!important}
 }
+
+
+/* Dedicated Contact Us item: force the same full-height flex alignment as peers. */
+@media (min-width:901px){
+  html body header nav .navlinks > a.nav-contact-link{
+    display:flex!important;position:relative!important;inset:0 auto auto 0!important;
+    float:none!important;clear:none!important;align-self:stretch!important;
+    flex:1 1 0!important;width:0!important;min-width:0!important;max-width:none!important;
+    height:68px!important;min-height:68px!important;max-height:68px!important;
+    margin:0!important;padding:0 8px!important;
+    align-items:center!important;justify-content:center!important;
+    line-height:68px!important;text-align:center!important;vertical-align:middle!important;
+    transform:none!important;white-space:nowrap!important;box-sizing:border-box!important;
+  }
+  html body header nav .navlinks > a.nav-contact-link::before,
+  html body header nav .navlinks > a.nav-contact-link::after{display:none!important;content:none!important}
+}
