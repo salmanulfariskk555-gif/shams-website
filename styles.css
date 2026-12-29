@@ -10271,36 +10271,88 @@ html body header > nav .company-menu .subdropdown{
 }
 
 
-/* CLEAN DESKTOP HEADER NAV — explicit 7-column grid, no flex width calculations. */
+
+
+/* SHAMS DESKTOP NAV — definitive layout override (replaces earlier patch experiments). */
 @media (min-width:901px){
   html body header > nav{
-    display:block!important;position:relative!important;width:100%!important;
-    max-width:none!important;min-width:0!important;margin:0!important;
-    padding:0!important;overflow:visible!important;background:#07194e!important;
+    display:block!important;position:relative!important;float:none!important;
+    width:100%!important;max-width:none!important;min-width:0!important;
+    left:0!important;right:0!important;transform:none!important;
+    margin:0!important;padding:0!important;overflow:visible!important;
+    background:#07194e!important;box-sizing:border-box!important;
   }
   html body header > nav > .navlinks{
-    display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;
-    grid-auto-flow:row!important;align-items:stretch!important;justify-items:stretch!important;
-    gap:0!important;width:100%!important;max-width:1480px!important;min-width:0!important;
-    height:68px!important;min-height:68px!important;margin:0 auto!important;
-    padding:0 18px!important;overflow:visible!important;box-sizing:border-box!important;
+    display:grid!important;
+    grid-template-columns: .82fr 1fr 1.42fr .92fr 1fr .92fr 1.18fr!important;
+    grid-template-rows:68px!important;
+    grid-auto-flow:column!important;
+    align-items:stretch!important;justify-items:stretch!important;
+    width:100%!important;max-width:1480px!important;min-width:0!important;
+    height:68px!important;min-height:68px!important;
+    margin:0 auto!important;padding:0 14px!important;gap:0!important;
+    overflow:visible!important;box-sizing:border-box!important;
   }
   html body header > nav > .navlinks > a,
   html body header > nav > .navlinks > .drop{
-    display:flex!important;position:relative!important;float:none!important;clear:none!important;
-    width:auto!important;min-width:0!important;max-width:none!important;
-    height:68px!important;min-height:68px!important;margin:0!important;padding:0!important;
-    align-self:stretch!important;justify-self:stretch!important;align-items:stretch!important;
-    justify-content:stretch!important;transform:none!important;inset:auto!important;
+    display:flex!important;position:static!important;float:none!important;clear:none!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    height:68px!important;min-height:68px!important;max-height:68px!important;
+    margin:0!important;padding:0!important;inset:auto!important;transform:none!important;
+    align-self:stretch!important;justify-self:stretch!important;
+    align-items:stretch!important;justify-content:stretch!important;
     white-space:nowrap!important;box-sizing:border-box!important;
   }
+  html body header > nav > .navlinks > .drop{position:relative!important}
   html body header > nav > .navlinks > a,
   html body header > nav > .navlinks > .drop > button{
-    display:flex!important;width:100%!important;height:68px!important;min-height:68px!important;
-    margin:0!important;padding:0 5px!important;align-items:center!important;
-    justify-content:center!important;text-align:center!important;white-space:nowrap!important;
-    font-size:clamp(10px,.88vw,13px)!important;line-height:1.15!important;
+    display:flex!important;position:static!important;
+    width:100%!important;min-width:0!important;height:68px!important;min-height:68px!important;
+    margin:0!important;padding:0 6px!important;inset:auto!important;transform:none!important;
+    align-items:center!important;justify-content:center!important;
+    text-align:center!important;white-space:nowrap!important;
+    font-size:clamp(10px,.78vw,13px)!important;line-height:1.15!important;
     letter-spacing:0!important;box-sizing:border-box!important;
   }
-  html body header > nav > .navlinks > .nav-refer{color:#e8b83e!important;font-weight:800!important}
+  html body header > nav > .navlinks > a.nav-contact-link{
+    position:static!important;inset:auto!important;transform:none!important;
+    align-self:stretch!important;justify-self:stretch!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    width:100%!important;height:68px!important;min-height:68px!important;
+    margin:0!important;padding:0 6px!important;line-height:1.15!important;
+  }
+  html body header > nav > .navlinks > a.nav-refer{
+    color:#e8b83e!important;font-weight:900!important;
+  }
+  html body header > nav > .navlinks > .drop > .dropdown.service-mega{
+    display:none!important;position:absolute!important;top:100%!important;
+    left:0!important;right:auto!important;bottom:auto!important;
+    width:560px!important;min-width:560px!important;max-width:calc(100vw - 24px)!important;
+    height:auto!important;min-height:0!important;max-height:420px!important;
+    margin:0!important;padding:0!important;transform:none!important;translate:none!important;
+    grid-template-columns:42% 58%!important;grid-template-rows:auto!important;
+    overflow:hidden!important;box-sizing:border-box!important;
+    background:#062d36!important;z-index:30000!important;
+  }
+  html body header > nav > .navlinks > .drop.open > .dropdown.service-mega,
+  html body header > nav > .navlinks > .drop:hover:not(.click-closed) > .dropdown.service-mega,
+  html body header > nav > .navlinks > .drop:focus-within:not(.click-closed) > .dropdown.service-mega{
+    display:grid!important;
+  }
+  html body header > nav > .navlinks > .drop > .dropdown.service-mega > .mega-cats,
+  html body header > nav > .navlinks > .drop > .dropdown.service-mega > .mega-panels{
+    width:100%!important;min-width:0!important;max-width:none!important;
+    margin:0!important;padding:0!important;box-sizing:border-box!important;
+  }
+  html body header > nav > .navlinks > .drop > .dropdown.service-mega .mega-panel a{
+    min-width:0!important;overflow-wrap:anywhere!important;
+  }
+}
+@media (max-width:900px){
+  html body header > nav > .navlinks{display:flex!important;flex-direction:column!important}
+  html body header > nav > .navlinks > a.nav-contact-link{
+    position:static!important;inset:auto!important;transform:none!important;
+    width:100%!important;min-height:48px!important;height:auto!important;
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  }
 }
