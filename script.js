@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-shared-header-v137");
+    url.searchParams.set("v", "20261229-hamburger-fix-v139");
     link.href = url.href;
   });
 
@@ -201,7 +201,7 @@
     }
   }
 
-  const nav = document.querySelector(":is(body > nav, header > nav)");
+  const nav = document.querySelector("header > nav");
   const menuButton = document.querySelector(".hamb");
 
   // Route primary navigation links in capture phase so later menu handlers cannot cancel them.
