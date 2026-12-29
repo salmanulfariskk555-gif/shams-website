@@ -25,7 +25,7 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
-  // Canonical desktop navigation: use flex slots with explicit widths, not the legacy wrap/grid rules.
+  // Desktop navigation: equal-width slots with stable label alignment across laptop sizes.
   const navLinks = document.querySelector("header > nav > .navlinks");
   if (navLinks) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
@@ -34,36 +34,36 @@
       set(navLinks, {
         display:"flex","flex-direction":"row","flex-wrap":"nowrap",
         "align-items":"stretch","justify-content":"space-between",
-        width:"100%","max-width":"1480px","min-width":"0",
-        height:"68px","min-height":"68px",margin:"0 auto",
-        padding:"0 14px",gap:"0","box-sizing":"border-box"
+        width:"100%","max-width":"1240px","min-width":"0",
+        height:"62px","min-height":"62px",margin:"0 auto",
+        padding:"0 10px",gap:"8px","box-sizing":"border-box"
       });
-      const widths = ["9%","12%","21%","13%","14%","12%","19%"];
-      Array.from(navLinks.children).forEach((node,index) => {
+      Array.from(navLinks.children).forEach(node => {
         set(node,{
-          display:"flex",position:"static",float:"none",clear:"none",
-          flex:"0 0 "+widths[index],width:widths[index],"min-width":"0","max-width":"none",
-          height:"68px","min-height":"68px",margin:"0",padding:"0",
+          display:"flex",position:"relative",float:"none",clear:"none",
+          flex:"1 1 0",width:"auto","min-width":"0","max-width":"none",
+          height:"62px","min-height":"62px",margin:"0",padding:"0",
           "align-items":"stretch","justify-content":"stretch",
           transform:"none",inset:"auto","box-sizing":"border-box"
         });
         const control=node.matches(".drop")?node.querySelector(":scope > button"):node;
         if(control)set(control,{
-          display:"flex",position:"static",width:"100%",height:"68px","min-height":"68px",
-          margin:"0",padding:"0 4px","align-items":"center","justify-content":"center",
+          display:"flex",position:"relative",width:"100%",height:"62px","min-height":"62px",
+          margin:"0",padding:"0 8px","align-items":"center","justify-content":"center",
           "text-align":"center","white-space":"nowrap","text-transform":"uppercase",
-          "font-size":"clamp(10px, .72vw, 12px)","line-height":"1.15",
-          "box-sizing":"border-box",transform:"none",inset:"auto"
+          "font-size":"clamp(10px, .82vw, 12px)","line-height":"1.2",
+          "letter-spacing":".035em","box-sizing":"border-box",transform:"none",inset:"auto"
         });
       });
       const serviceDrop=navLinks.children[3];
       const resourceDrop=navLinks.children[4];
-      [serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
+      const companyDrop=navLinks.children[2];
+      [companyDrop,serviceDrop,resourceDrop].forEach(drop=>{if(drop)set(drop,{position:"relative"});});
       const serviceMenu=serviceDrop?.querySelector(":scope > .service-mega");
       if(serviceMenu)set(serviceMenu,{
-        position:"absolute",top:"100%",left:"0",right:"auto",
-        width:"560px","min-width":"560px","max-width":"calc(100vw - 24px)",
-        "grid-template-columns":"42% 58%","z-index":"30000"
+        position:"absolute",top:"100%",left:"50%",right:"auto",transform:"translateX(-50%)",
+        width:"600px","min-width":"560px","max-width":"calc(100vw - 32px)",
+        "grid-template-columns":"40% 60%","z-index":"100130"
       });
     } else {
       set(navLinks,{"display":"flex","flex-direction":"column","height":"auto","min-height":"0","width":"100%","max-width":"100%"});
