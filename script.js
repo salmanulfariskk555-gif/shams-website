@@ -289,35 +289,31 @@
     });
   });
 
-  document.querySelectorAll(":is(body > nav, header > nav) .drop > button").forEach(button => {
-    button.setAttribute("aria-expanded", "false");
-    button.addEventListener("click", event => {
-      event.preventDefault();
-      event.stopPropagation();
-      const parent = button.parentElement;
-      const wasOpen = parent.classList.contains("open") && parent.dataset.menuOpen === "true";
-      document.querySelectorAll(":is(body > nav, header > nav) .drop").forEach(item => {
-        item.classList.remove("open", "click-closed");
-        item.dataset.menuOpen = "false";
-        item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
-        item.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
-      });
-      if (!wasOpen) {
-        parent.classList.add("open");
-        parent.dataset.menuOpen = "true";
-        parent.querySelector(":scope > .dropdown")?.style.removeProperty("display");
-        button.setAttribute("aria-expanded", "true");
-      } else {
-        parent.classList.add("click-closed");
-        parent.dataset.menuOpen = "false";
-        parent.querySelector(":scope > .dropdown")?.style.setProperty("display", "none", "important");
-        button.setAttribute("aria-expanded", "false");
-      }
+  // Use one delegated handler for every top-level dropdown. Capture phase keeps
+  // legacy page handlers from swallowing menu clicks on mobile.
+  nav?.querySelectorAll(".drop > button").forEach(button => button.setAttribute("aria-expanded", "false"));
+  nav?.addEventListener("click", event => {
+    const button = event.target instanceof Element ? event.target.closest(".drop > button") : null;
+    if (!button || !nav.contains(button)) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    const parent = button.parentElement;
+    const shouldOpen = !parent.classList.contains("open");
+    nav.querySelectorAll(".drop").forEach(item => {
+      item.classList.remove("open", "click-closed");
+      item.dataset.menuOpen = "false";
+      item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
+      item.querySelector(":scope > .dropdown")?.style.removeProperty("display");
     });
-  });
+    if (shouldOpen) {
+      parent.classList.add("open");
+      parent.dataset.menuOpen = "true";
+      button.setAttribute("aria-expanded", "true");
+    }
+  }, true);
 
   document.addEventListener("click", event => {
-    if (event.target instanceof Element && !event.target.closest(":is(body > nav, header > nav) .drop")) {
+    if (event.target instanceof Element && !event.target.closest("header nav .drop")) {
       document.querySelectorAll(":is(body > nav, header > nav) .drop.open").forEach(item => {
         item.classList.remove("open", "click-closed");
         item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
