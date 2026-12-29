@@ -80,7 +80,7 @@ jobs:
           const { chromium } = require('playwright');
           const fs = require('fs');
           const xml = fs.readFileSync('sitemap.xml', 'utf8');
-          const paths = [...xml.matchAll(/<loc>https?:\\/\\/[^/]+([^<]*)<\\/loc>/g)].map(m => m[1] || '/');
+          const locations = xml.split('<loc>').slice(1).map(s => s.split('</loc>')[0]);\n          const paths = locations.map(url => new URL(url).pathname);
           const keyPaths = ['/', '/about/', '/business-setup/', '/freezone-setup/', '/contact/'];
           (async () => {
             const browser = await chromium.launch({headless:true});
