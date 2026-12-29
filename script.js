@@ -235,7 +235,7 @@
     document.body.classList.remove("mobile-menu-open");
     menuButton?.setAttribute("aria-expanded", "false");
     menuButton?.setAttribute("aria-label", "Open menu");
-    if (menuButton) menuButton.textContent = "☰";
+    if (menuButton) menuButton.textContent = "";
   }
 
   // Add a logo and direct Careers entry inside the mobile overlay, matching the supplied reference.
@@ -275,13 +275,13 @@
     document.body.classList.toggle("mobile-menu-open", open);
     menuButton.setAttribute("aria-expanded", String(open));
     menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    menuButton.textContent = open ? "×" : "☰";
+    menuButton.textContent = "";
   });
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") closeMobileMenu();
   });
   document.addEventListener("click", event => {
-    if (window.innerWidth <= 900 && nav?.classList.contains("mobile-open")) {
+    if (nav?.classList.contains("mobile-open")) {
       const target = event.target;
       if (target instanceof Element && !target.closest("header, :is(body > nav, header > nav)")) closeMobileMenu();
     }
