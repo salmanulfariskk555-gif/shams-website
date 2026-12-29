@@ -11595,3 +11595,106 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>.head>.topbar{position:static!important}
   html body>header>nav:not(.mobile-open){display:none!important}
   html body>header>nav.mobile-open .mobile-menu-brand{display:block!important}}
+ 
+/* MOBILE NAVIGATION — consistent full-width stacked dropdowns */
+@media (max-width:900px){
+  html body>header>nav.mobile-open{
+    position:fixed!important;inset:0!important;z-index:100110!important;
+    width:100vw!important;height:100dvh!important;max-height:100dvh!important;
+    margin:0!important;padding:0!important;overflow:hidden!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav.mobile-open>.navlinks{
+    position:absolute!important;top:112px!important;right:16px!important;bottom:env(safe-area-inset-bottom,0px)!important;left:16px!important;
+    display:block!important;width:auto!important;height:auto!important;
+    min-height:0!important;max-height:calc(100dvh - 132px)!important;
+    margin:0!important;padding:0 0 24px!important;overflow-x:hidden!important;overflow-y:auto!important;
+    box-sizing:border-box!important;overscroll-behavior:contain!important;
+  }
+  html body>header>nav.mobile-open>.navlinks>a,
+  html body>header>nav.mobile-open>.navlinks>.drop{
+    position:relative!important;display:block!important;float:none!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;margin:0!important;padding:0!important;
+    transform:none!important;box-sizing:border-box!important;
+  }
+  html body>header>nav.mobile-open>.navlinks>a,
+  html body>header>nav.mobile-open>.navlinks>.drop>button{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    min-height:48px!important;height:auto!important;margin:0!important;padding:13px 14px!important;
+    box-sizing:border-box!important;text-align:left!important;white-space:normal!important;
+    overflow-wrap:anywhere!important;line-height:1.35!important;
+    border-bottom:1px solid rgba(255,255,255,.14)!important;
+  }
+  html body>header>nav.mobile-open .dropdown,
+  html body>header>nav.mobile-open .service-mega,
+  html body>header>nav.mobile-open .subdropdown{
+    position:static!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    transform:none!important;float:none!important;clear:both!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;max-height:none!important;
+    margin:0!important;padding:7px 10px!important;box-sizing:border-box!important;
+    overflow:visible!important;border-radius:0!important;box-shadow:none!important;
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+  html body>header>nav.mobile-open .drop>.dropdown,
+  html body>header>nav.mobile-open .drop>.service-mega,
+  html body>header>nav.mobile-open .subdrop>.subdropdown{display:none!important}
+  html body>header>nav.mobile-open .drop.open>.dropdown,
+  html body>header>nav.mobile-open .drop.open>.service-mega,
+  html body>header>nav.mobile-open .subdrop.open>.subdropdown{display:block!important}
+  html body>header>nav.mobile-open .company-menu>a,
+  html body>header>nav.mobile-open .dropdown>a,
+  html body>header>nav.mobile-open .subdropdown>a{
+    display:block!important;position:static!important;inset:auto!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    min-height:42px!important;height:auto!important;margin:0!important;padding:11px 12px!important;
+    box-sizing:border-box!important;white-space:normal!important;overflow-wrap:anywhere!important;
+    line-height:1.4!important;transform:none!important;text-align:left!important;
+    border-bottom:1px solid rgba(255,255,255,.11)!important;
+  }
+  html body>header>nav.mobile-open .subdrop{position:relative!important;display:block!important;width:100%!important;min-width:0!important}
+  html body>header>nav.mobile-open .subdrop>.subdrop-trigger{
+    display:flex!important;justify-content:space-between!important;align-items:center!important;
+    width:100%!important;min-height:46px!important;padding:11px 12px!important;
+    box-sizing:border-box!important;white-space:normal!important;
+  }
+  html body>header>nav.mobile-open .service-mega{
+    display:none!important;padding:8px!important;background:#102957!important;
+  }
+  html body>header>nav.mobile-open .drop.open>.service-mega{display:block!important}
+  html body>header>nav.mobile-open .service-mega>.mega-cats{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    width:100%!important;min-width:0!important;gap:6px!important;margin:0 0 8px!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-cat{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    width:100%!important;min-width:0!important;min-height:42px!important;height:auto!important;
+    padding:9px 10px!important;box-sizing:border-box!important;
+    font-size:11px!important;line-height:1.25!important;white-space:normal!important;
+    text-align:left!important;
+  }
+  html body>header>nav.mobile-open .service-mega>.mega-panels{
+    display:block!important;position:static!important;width:100%!important;min-width:0!important;
+    height:auto!important;max-height:none!important;margin:0!important;padding:6px 10px!important;
+    box-sizing:border-box!important;overflow:visible!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-panel{
+    display:none!important;position:static!important;width:100%!important;min-width:0!important;
+    height:auto!important;max-height:none!important;margin:0!important;padding:0!important;
+    grid-template-columns:minmax(0,1fr)!important;flex-direction:column!important;
+    gap:0!important;overflow:visible!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-panel.active{display:flex!important}
+  html body>header>nav.mobile-open .service-mega .mega-panel>a{
+    display:block!important;position:static!important;width:100%!important;min-width:0!important;
+    min-height:42px!important;height:auto!important;margin:0!important;padding:11px 4px!important;
+    box-sizing:border-box!important;white-space:normal!important;overflow-wrap:anywhere!important;
+    line-height:1.4!important;text-align:left!important;transform:none!important;
+  }
+}
+@media(max-width:560px){
+  html body>header>nav.mobile-open>.navlinks{top:108px!important;right:12px!important;left:12px!important;max-height:calc(100dvh - 124px)!important}
+  html body>header>nav.mobile-open .service-mega>.mega-cats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
