@@ -26,7 +26,7 @@
     });
   }
   // Canonical desktop navigation: use flex slots with explicit widths, not the legacy wrap/grid rules.
-  const navLinks = document.querySelector("header > navLinks > .navlinks");
+  const navLinks = document.querySelector("header > nav > .navlinks");
   if (navLinks) {
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     const set = (node, styles) => Object.entries(styles).forEach(([key, value]) => node.style.setProperty(key, value, "important"));
