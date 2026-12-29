@@ -89,6 +89,7 @@ jobs:
             const browser = await chromium.launch({headless:true});
             const errors = [];
             const page = await browser.newPage({viewport:{width:1366,height:900}});
+          page.setDefaultTimeout(5000);
             page.on('pageerror', e => errors.push('JS: '+e.message));
             page.on('requestfailed', req => {
               if (req.url().startsWith('http://127.0.0.1:4173')) errors.push('REQUEST: '+req.url());
@@ -127,7 +128,14 @@ jobs:
                 if (!(await page.locator('.subdrop.open .subdropdown').isVisible())) errors.push('Free Zone nested menu failed '+width+'px: '+path);
                 await page.getByRole('button', {name:/Services/i}).click();
                 if (!(await page.locator('.service-mega').isVisible())) errors.push('Services dropdown failed '+width+'px: '+path);
-                await page.locator('.mega-cat[data-service-panel="vis"]').click();
+                const serviceTab = page.locator('.mega-cat[data-service-panel="vis"]');
+                const debug = await serviceTab.evaluate(el => {
+                  const info = n => ({tag:n.tagName,cls:String(n.className),display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,opacity:getComputedStyle(n).opacity,width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height});
+                  return {tab:info(el),tabs:info(el.parentElement),menu:info(el.parentElement.parentElement),dropClass:el.closest('.drop')?.className,navClass:el.closest('nav')?.className};
+                });
+                console.log('SERVICES_TAB_DEBUG '+width+' '+path+' '+JSON.stringify(debug));
+                if (await serviceTab.isVisible()) await serviceTab.click();
+                else errors.push('Services tab not visible '+width+'px: '+path+' '+JSON.stringify(debug));
                 if (!(await page.locator('#vis.mega-panel.active').isVisible())) errors.push('Services category panel failed '+width+'px: '+path);
                 await page.locator('.mobile-menu-close').click();
                 if (await page.locator('header > nav.mobile-open').count()) errors.push('Mobile menu did not close '+width+'px: '+path);
