@@ -1,0 +1,53 @@
+name: SHAMS website checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [fix/shared-header-navigation]
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    name: HTML, JavaScript and CSS integrity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: node --check script.js
+
+      - name: Verify sitemap pages and CSS structure
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlparse
+          import xml.etree.ElementTree as ET
+
+          root = Path(".")
+          sitemap = ET.parse(root / "sitemap.xml").getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [node.text for node in sitemap.findall("sm:url/sm:loc", ns)]
+          missing = []
+          for url in urls:
+              path = urlparse(url).path.strip("/")
+              file_path = root / (f"{path}/index.html" if path else "index.html")
+              if not file_path.is_file():
+                  missing.append(str(file_path))
+          if missing:
+              raise SystemExit("Missing sitemap pages:\n" + "\n".join(missing))
+          print(f"Verified {len(urls)} sitemap page files.")
+
+          css = (root / "header-clean.css").read_text(encoding="utf-8")
+          if css.count("{") != css.count("}"):
+              raise SystemExit("header-clean.css has unbalanced braces.")
+          print("header-clean.css brace structure is balanced.")
+          PY
