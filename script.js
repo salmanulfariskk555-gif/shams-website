@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-mobile-nav-align-v151");
+    url.searchParams.set("v", "20261229-shared-nav-v154");
     link.href = url.href;
   });
 
@@ -25,6 +25,15 @@
       if (node !== canonicalNavNode) node.remove();
     });
   }
+  // Keep the mobile-only logo, Careers shortcut and close control out of desktop flow.
+  const mobileOnlyNodes = nav?.querySelectorAll(".mobile-menu-brand, .mobile-careers-link, .mobile-menu-close") || [];
+  mobileOnlyNodes.forEach(node => {
+    node.style.removeProperty("position");
+    node.style.removeProperty("left");
+    node.style.removeProperty("top");
+    node.style.removeProperty("transform");
+  });
+
   // Desktop navigation: equal-width slots with stable label alignment across laptop sizes.
   const navLinks = document.querySelector("header > nav > .navlinks");
   if (navLinks) {
