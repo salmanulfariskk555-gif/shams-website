@@ -100,7 +100,7 @@ jobs:
               if (!response || response.status() >= 400) errors.push('HTTP '+(response && response.status())+' '+path);
               if (await page.locator('header > nav .navlinks').count() !== 1) errors.push('Missing/shared nav issue: '+path);
               const navItems = await page.locator('header > nav .navlinks').evaluate(el => Array.from(el.children).map(n => ({tag:n.tagName,cls:String(n.className),text:n.textContent.trim().slice(0,50)})));
-              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
+              console.log('NAV_ITEMS '+path+' '+JSON.stringify(navItems));\n              if (navItems.length !== 7) errors.push('Top-level nav count '+navItems.length+': '+path+' '+JSON.stringify(navItems));
               if (await page.locator('header .hamb').count() !== 1) errors.push('Hamburger missing: '+path);
               if (await page.locator('body > .topbar').count() !== 0) errors.push('Duplicate legacy topbar: '+path);
             }
@@ -131,7 +131,10 @@ jobs:
                 if (!(await page.locator('.subdrop.open .subdropdown').isVisible())) errors.push('Free Zone nested menu failed '+width+'px: '+path);
                 const servicesButton = page.getByRole('button', {name:/Services/i});
                 await servicesButton.click();
-                console.log('SERVICES_STATE '+width+' '+path+' '+JSON.stringify(await servicesButton.evaluate(el => ({text:el.textContent.trim(),parent:el.parentElement.className,aria:el.getAttribute('aria-expanded'),menu:getComputedStyle(el.parentElement.querySelector(':scope > .service-mega')).display,nav:el.closest('nav').className}))));
+                console.log('SERVICES_STATE '+width+' '+path+' '+JSON.stringify(await servicesButton.evaluate(el => {
+                  const r=el.getBoundingClientRect(), hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
+                  return {text:el.textContent.trim(),parent:el.parentElement.className,aria:el.getAttribute('aria-expanded'),menu:getComputedStyle(el.parentElement.querySelector(':scope > .service-mega')).display,nav:el.closest('nav').className,rect:{x:r.x,y:r.y,w:r.width,h:r.height},pointer:getComputedStyle(el).pointerEvents,hit:hit?{tag:hit.tagName,cls:String(hit.className),text:hit.textContent.trim().slice(0,40)}:null};
+                })));
                 if (!(await page.locator('.service-mega').isVisible())) errors.push('Services dropdown failed '+width+'px: '+path);
                 const serviceTab = page.locator('.mega-cat[data-service-panel="vis"]');
                 const debug = await serviceTab.evaluate(el => {
