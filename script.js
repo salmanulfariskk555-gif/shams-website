@@ -15,7 +15,7 @@
     headerStyles.rel = "stylesheet";
     document.head.appendChild(headerStyles);
   }
-  headerStyles.href = "/header-clean.css?v=20261229-homeaudit-v175";
+  headerStyles.href = "/header-clean.css?v=20261230-header-v76";
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
