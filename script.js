@@ -4,7 +4,7 @@
   // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261229-navfix-v169");
+    url.searchParams.set("v", "20261229-navfix-v170");
     link.href = url.href;
   });
 
@@ -15,7 +15,7 @@
     headerStyles.rel = "stylesheet";
     document.head.appendChild(headerStyles);
   }
-  headerStyles.href = "/header-clean.css?v=20261229-navfix-v169";
+  headerStyles.href = "/header-clean.css?v=20261229-navfix-v170";
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
@@ -46,7 +46,7 @@
     node.style.removeProperty("transform");
   });
 
-  // Enforce the desktop nav positions directly on the canonical DOM nodes.
+  // Desktop header: use a deterministic absolute 7-slot navigation layout.
   const lockDesktopNav = () => {
     if (!nav) return;
     const links = nav.querySelector(".navlinks");
@@ -59,32 +59,33 @@
     const set = (el, key, value) => el && el.style.setProperty(key, value, "important");
     set(nav,"display","block"); set(nav,"position","relative"); set(nav,"width","100%");
     set(nav,"height","68px"); set(nav,"min-height","68px"); set(nav,"overflow","visible");
-    set(links,"display","grid");
-    set(links,"grid-template-columns","8% 11% 19% 13% 14% 12% 23%");
-    set(links,"grid-template-rows","68px");
-    set(links,"grid-auto-flow","row");
-    set(links,"align-items","stretch"); set(links,"justify-content","stretch");
-    set(links,"gap","0"); set(links,"width","calc(100% - 48px)");
-    set(links,"max-width","1600px"); set(links,"height","68px");
-    set(links,"min-height","68px"); set(links,"margin","0 auto");
-    set(links,"padding","0"); set(links,"box-sizing","border-box");
+    set(links,"display","block"); set(links,"position","relative");
+    set(links,"width","calc(100% - 48px)"); set(links,"max-width","1600px");
+    set(links,"height","68px"); set(links,"min-height","68px");
+    set(links,"margin","0 auto"); set(links,"padding","0");
+    set(links,"overflow","visible"); set(links,"box-sizing","border-box");
+    const slots = [
+      ["0%","8%"],["8%","11%"],["19%","19%"],["38%","13%"],
+      ["51%","14%"],["65%","12%"],["77%","23%"]
+    ];
     [...links.children].forEach((el,index) => {
-      set(el,"position","relative"); set(el,"inset","auto"); set(el,"top","auto");
-      set(el,"right","auto"); set(el,"bottom","auto"); set(el,"left","auto");
+      const [left,width] = slots[index] || ["0%","0%"];
+      set(el,"position","absolute"); set(el,"left",left); set(el,"top","0");
+      set(el,"right","auto"); set(el,"bottom","auto"); set(el,"inset-block","0 auto");
       set(el,"float","none"); set(el,"transform","none"); set(el,"display","flex");
-      set(el,"grid-column",String(index+1)); set(el,"grid-row","1");
-      set(el,"align-self","stretch"); set(el,"justify-self","stretch");
       set(el,"align-items","center"); set(el,"justify-content","center");
-      set(el,"width","100%"); set(el,"min-width","0"); set(el,"max-width","none");
+      set(el,"width",width); set(el,"min-width","0"); set(el,"max-width",width);
       set(el,"height","68px"); set(el,"min-height","68px"); set(el,"max-height","68px");
       set(el,"margin","0"); set(el,"padding","0 4px"); set(el,"box-sizing","border-box");
       if(el.classList.contains("drop")){
         set(el,"flex-direction","column"); set(el,"overflow","visible");
         const button=el.querySelector(":scope > button");
-        set(button,"position","relative"); set(button,"display","flex");
-        set(button,"align-items","center"); set(button,"justify-content","center");
-        set(button,"width","100%"); set(button,"height","68px"); set(button,"min-height","68px");
-        set(button,"margin","0"); set(button,"padding","0 3px"); set(button,"white-space","nowrap");
+        set(button,"position","relative"); set(button,"inset","auto");
+        set(button,"display","flex"); set(button,"align-items","center");
+        set(button,"justify-content","center"); set(button,"width","100%");
+        set(button,"height","68px"); set(button,"min-height","68px");
+        set(button,"margin","0"); set(button,"padding","0 3px");
+        set(button,"white-space","nowrap"); set(button,"transform","none");
       }
     });
   };
