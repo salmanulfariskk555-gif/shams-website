@@ -11698,3 +11698,59 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>nav.mobile-open>.navlinks{top:108px!important;right:12px!important;left:12px!important;max-height:calc(100dvh - 124px)!important}
   html body>header>nav.mobile-open .service-mega>.mega-cats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+
+/* MOBILE MENU READABILITY — final stacked service categories */
+@media(max-width:900px){
+  html body>header>nav.mobile-open>.navlinks{
+    left:14px!important;right:14px!important;
+    font-size:14px!important;
+  }
+  html body>header>nav.mobile-open>.navlinks>a,
+  html body>header>nav.mobile-open>.navlinks>.drop>button{
+    min-height:50px!important;padding:14px 13px!important;
+    font-size:14px!important;line-height:1.4!important;
+    font-weight:700!important;
+  }
+  html body>header>nav.mobile-open .drop.open>.service-mega{
+    display:block!important;position:static!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    padding:10px!important;
+  }
+  html body>header>nav.mobile-open .service-mega>.mega-cats{
+    display:flex!important;flex-direction:column!important;
+    align-items:stretch!important;justify-content:flex-start!important;
+    width:100%!important;min-width:0!important;gap:5px!important;
+    margin:0 0 9px!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-cat{
+    display:flex!important;width:100%!important;min-height:42px!important;
+    justify-content:space-between!important;padding:10px 12px!important;
+    font-size:12px!important;font-weight:800!important;
+    line-height:1.3!important;white-space:normal!important;
+    text-align:left!important;
+  }
+  html body>header>nav.mobile-open .service-mega>.mega-panels{
+    display:block!important;width:100%!important;min-width:0!important;
+    margin:0!important;padding:7px 12px!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-panel.active{
+    display:flex!important;flex-direction:column!important;
+    width:100%!important;min-width:0!important;gap:0!important;
+  }
+  html body>header>nav.mobile-open .service-mega .mega-panel>a{
+    min-height:44px!important;padding:12px 5px!important;
+    font-size:13px!important;line-height:1.4!important;
+    font-weight:600!important;white-space:normal!important;
+  }
+  html body>header>nav.mobile-open .company-menu>a,
+  html body>header>nav.mobile-open .dropdown>a,
+  html body>header>nav.mobile-open .subdropdown>a{
+    min-height:44px!important;padding:12px 13px!important;
+    font-size:13px!important;line-height:1.4!important;
+  }
+}
+@media(max-width:560px){
+  html body>header>nav.mobile-open>.navlinks{left:12px!important;right:12px!important}
+}
