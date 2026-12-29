@@ -238,6 +238,27 @@
     if (menuButton) menuButton.textContent = "☰";
   }
 
+  // Add a logo and direct Careers entry inside the mobile overlay, matching the supplied reference.
+  if (nav && !nav.querySelector(".mobile-menu-brand")) {
+    const sourceLogo = document.querySelector("header .logo-brand");
+    if (sourceLogo) {
+      const mobileLogo = sourceLogo.cloneNode(true);
+      mobileLogo.classList.add("mobile-menu-brand");
+      mobileLogo.setAttribute("aria-label", "SHAMS Business Services");
+      nav.insertBefore(mobileLogo, nav.firstChild);
+    }
+  }
+  if (nav && !nav.querySelector(".mobile-careers-link")) {
+    const links = nav.querySelector(".navlinks");
+    if (links) {
+      const careers = document.createElement("a");
+      careers.className = "mobile-careers-link";
+      careers.href = "/careers/";
+      careers.textContent = "Careers";
+      links.appendChild(careers);
+    }
+  }
+
   // The desktop navigation uses the header logo only. Do not clone a second logo into the nav bar.
   if (nav && !nav.querySelector(".mobile-menu-close")) {
     const closeButton = document.createElement("button");
