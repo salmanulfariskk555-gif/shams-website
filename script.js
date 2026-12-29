@@ -377,7 +377,7 @@
         document.body.classList.remove("mobile-menu-open");
         menuButton?.setAttribute("aria-expanded", "false");
         menuButton?.setAttribute("aria-label", "Open menu");
-        if (menuButton) menuButton.textContent = "☰";
+        if (menuButton) menuButton.textContent = "";
       }
     });
   });
