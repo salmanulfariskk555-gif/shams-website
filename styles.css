@@ -11786,3 +11786,73 @@ body.mobile-menu-open{overflow:hidden!important}
   body>header>nav>.navlinks>a,body>header>nav>.navlinks>.drop>button{font-size:10px!important;padding:0 4px!important}
   body>header>nav .drop>.service-mega{width:560px!important;min-width:540px!important}
 }
+
+
+/* SHARED NAV FIX — desktop shows one header logo and one clean seven-item navigation.
+   Mobile overlay keeps its cloned logo, Careers shortcut and close control. */
+@media(min-width:901px){
+  body>header>nav .mobile-menu-brand,
+  body>header>nav .mobile-careers-link,
+  body>header>nav .mobile-menu-close{display:none!important}
+  body>header>nav{
+    display:block!important;position:relative!important;
+    width:100%!important;min-height:64px!important;height:auto!important;
+    margin:0!important;padding:0!important;overflow:visible!important;
+    background:#0b2054!important;border-top:1px solid rgba(255,255,255,.12)!important;
+  }
+  body>header>nav>.navlinks{
+    display:flex!important;flex-flow:row nowrap!important;
+    align-items:stretch!important;justify-content:space-between!important;
+    width:min(1480px,calc(100% - 64px))!important;max-width:1480px!important;
+    min-width:0!important;height:64px!important;min-height:64px!important;
+    margin:0 auto!important;padding:0!important;gap:8px!important;
+    box-sizing:border-box!important;overflow:visible!important;
+  }
+  body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  body>header>nav>.navlinks>.drop{
+    display:flex!important;position:relative!important;
+    flex:1 1 0!important;width:auto!important;min-width:0!important;
+    height:64px!important;min-height:64px!important;margin:0!important;padding:0!important;
+    float:none!important;transform:none!important;box-sizing:border-box!important;
+    align-items:stretch!important;justify-content:stretch!important;
+  }
+  body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  body>header>nav>.navlinks>.drop>button{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    width:100%!important;min-width:0!important;height:64px!important;min-height:64px!important;
+    margin:0!important;padding:0 9px!important;box-sizing:border-box!important;
+    border:0!important;border-radius:0!important;background:transparent!important;
+    color:#f4f6fb!important;font-family:"DM Sans",Arial,sans-serif!important;
+    font-size:clamp(10px,.78vw,13px)!important;font-weight:800!important;
+    line-height:1.25!important;letter-spacing:.025em!important;
+    text-align:center!important;text-transform:uppercase!important;
+    white-space:nowrap!important;overflow:visible!important;
+  }
+  body>header>nav>.navlinks>a:hover,
+  body>header>nav>.navlinks>.drop>button:hover{
+    color:#e6c36d!important;background:rgba(255,255,255,.045)!important;
+  }
+  body>header>nav>.navlinks>.drop{position:relative!important}
+  body>header>nav>.navlinks>.drop>.dropdown{
+    position:absolute!important;top:100%!important;left:0!important;right:auto!important;
+    z-index:100130!important;min-width:240px!important;margin:0!important;
+    border-top:3px solid #e0bd69!important;border-radius:0 0 8px 8px!important;
+    box-shadow:0 16px 34px rgba(0,0,0,.24)!important;
+  }
+  body>header>nav>.navlinks>.drop>.service-mega{
+    left:50%!important;right:auto!important;top:100%!important;
+    width:600px!important;min-width:560px!important;max-width:calc(100vw - 40px)!important;
+    transform:translateX(-50%)!important;grid-template-columns:40% 60%!important;
+  }
+}
+@media(min-width:901px) and (max-width:1200px){
+  body>header>nav>.navlinks{width:calc(100% - 36px)!important;gap:3px!important}
+  body>header>nav>.navlinks>a:not(.mobile-careers-link),
+  body>header>nav>.navlinks>.drop>button{padding:0 4px!important;font-size:10px!important}
+}
+@media(max-width:900px){
+  body>header>nav:not(.mobile-open){display:none!important}
+  body>header>nav.mobile-open .mobile-menu-brand{display:block!important}
+  body>header>nav.mobile-open .mobile-careers-link{display:flex!important}
+  body>header>nav.mobile-open .mobile-menu-close{display:grid!important}
+}
