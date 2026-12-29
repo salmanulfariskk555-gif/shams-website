@@ -190,15 +190,20 @@
 
   // Mobile: first tap expands the nested Free Zone submenu; the next tap follows its landing-page link.
   nav?.addEventListener("click", event => {
-    if (window.innerWidth > 900) return;
+    if (!window.matchMedia("(max-width: 900px)").matches) return;
     const trigger = event.target instanceof Element ? event.target.closest("a.subdrop-trigger") : null;
     if (!trigger || !nav.contains(trigger)) return;
     const parent = trigger.closest(".subdrop");
-    if (!parent || parent.classList.contains("open")) return;
-    event.preventDefault();
-    event.stopImmediatePropagation();
-    parent.classList.add("open");
-    trigger.setAttribute("aria-expanded", "true");
+    if (!parent) return;
+    if (parent.dataset.mobileOpened !== "true") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      parent.classList.add("open");
+      parent.dataset.mobileOpened = "true";
+      trigger.setAttribute("aria-expanded", "true");
+    } else {
+      parent.dataset.mobileOpened = "false";
+    }
   }, true);
 
   // Route primary navigation links in capture phase so later menu handlers cannot cancel them.
@@ -298,10 +303,16 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     const parent = button.parentElement;
-    const shouldOpen = !parent.classList.contains("open");
+    const isMobile = window.matchMedia("(max-width: 900px)").matches;
+    const shouldOpen = isMobile || !parent.classList.contains("open");
     nav.querySelectorAll(".drop").forEach(item => {
       item.classList.remove("open", "click-closed");
       item.dataset.menuOpen = "false";
+      item.querySelectorAll(".subdrop").forEach(sub => {
+        sub.classList.remove("open");
+        sub.dataset.mobileOpened = "false";
+        sub.querySelector(":scope > a")?.setAttribute("aria-expanded", "false");
+      });
       item.querySelector(":scope > button")?.setAttribute("aria-expanded", "false");
       item.querySelector(":scope > .dropdown")?.style.removeProperty("display");
     });
