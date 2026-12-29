@@ -163,3 +163,25 @@ html body>header>nav>div.wrap.navlinks>.drop.open>.service-mega{display:flex!imp
   html body>header>.head>.logo-brand{max-width:165px!important}
   html body>header>.head>.logo-brand img{max-width:165px!important;max-height:52px!important}
 }
+
+
+/* MOBILE SERVICES MENU — force category tabs to remain visible above their panels. */
+@media (max-width:900px){
+  html body>header>nav.mobile-open .drop.open>.service-mega{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;
+    overflow:visible!important;
+  }
+  html body>header>nav.mobile-open .drop.open>.service-mega>.mega-cats{
+    display:flex!important;position:static!important;flex:0 0 auto!important;
+    flex-direction:column!important;align-items:stretch!important;width:100%!important;
+    height:auto!important;min-height:0!important;max-height:none!important;
+    visibility:visible!important;opacity:1!important;overflow:visible!important;
+  }
+  html body>header>nav.mobile-open .drop.open>.service-mega>.mega-cats>.mega-cat{
+    display:flex!important;position:relative!important;flex:0 0 auto!important;
+    align-items:center!important;justify-content:space-between!important;
+    width:100%!important;height:auto!important;min-height:44px!important;
+    visibility:visible!important;opacity:1!important;
+  }
+}
