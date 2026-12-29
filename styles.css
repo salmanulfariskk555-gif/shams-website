@@ -10269,3 +10269,38 @@ html body header > nav .company-menu .subdropdown{
   html body header nav .navlinks > a.nav-contact-link::before,
   html body header nav .navlinks > a.nav-contact-link::after{display:none!important;content:none!important}
 }
+
+
+/* CLEAN DESKTOP HEADER NAV — explicit 7-column grid, no flex width calculations. */
+@media (min-width:901px){
+  html body header > nav{
+    display:block!important;position:relative!important;width:100%!important;
+    max-width:none!important;min-width:0!important;margin:0!important;
+    padding:0!important;overflow:visible!important;background:#07194e!important;
+  }
+  html body header > nav > .navlinks{
+    display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;align-items:stretch!important;justify-items:stretch!important;
+    gap:0!important;width:100%!important;max-width:1480px!important;min-width:0!important;
+    height:68px!important;min-height:68px!important;margin:0 auto!important;
+    padding:0 18px!important;overflow:visible!important;box-sizing:border-box!important;
+  }
+  html body header > nav > .navlinks > a,
+  html body header > nav > .navlinks > .drop{
+    display:flex!important;position:relative!important;float:none!important;clear:none!important;
+    width:auto!important;min-width:0!important;max-width:none!important;
+    height:68px!important;min-height:68px!important;margin:0!important;padding:0!important;
+    align-self:stretch!important;justify-self:stretch!important;align-items:stretch!important;
+    justify-content:stretch!important;transform:none!important;inset:auto!important;
+    white-space:nowrap!important;box-sizing:border-box!important;
+  }
+  html body header > nav > .navlinks > a,
+  html body header > nav > .navlinks > .drop > button{
+    display:flex!important;width:100%!important;height:68px!important;min-height:68px!important;
+    margin:0!important;padding:0 5px!important;align-items:center!important;
+    justify-content:center!important;text-align:center!important;white-space:nowrap!important;
+    font-size:clamp(10px,.88vw,13px)!important;line-height:1.15!important;
+    letter-spacing:0!important;box-sizing:border-box!important;
+  }
+  html body header > nav > .navlinks > .nav-refer{color:#e8b83e!important;font-weight:800!important}
+}
