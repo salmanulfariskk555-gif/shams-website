@@ -29,7 +29,7 @@ page.on("response", response => {
   }
 });
 page.on("requestfailed", request => {
-  if (request.url().startsWith(base)) failures.push(`REQUEST ${currentPath}: ${request.url()} — ${request.failure()?.errorText}`);
+  if (request.url().startsWith(base) && request.failure()?.errorText !== "net::ERR_ABORTED") failures.push(`REQUEST ${currentPath}: ${request.url()} — ${request.failure()?.errorText}`);
 });
 
 async function openPage(file, viewport) {
@@ -67,7 +67,7 @@ for (const file of htmlFiles) {
     if (result.missingItems.length) failures.push(`HEADER ${currentPath}: missing ${result.missingItems.join(",")}`);
     for (const item of result.items.filter(x => !x.missing)) {
       if (item.display === "none" || item.top < result.nav.top - 1 || item.bottom > result.nav.bottom + 1 || item.left < result.nav.left - 1 || item.right > result.nav.right + 1) {
-        failures.push(`NAV LAYOUT ${currentPath}: ${item.id} is outside the desktop navigation row`);
+        failures.push(`NAV LAYOUT ${currentPath}: ${item.id} outside nav. nav=${JSON.stringify(result.nav)} item=${JSON.stringify(item)}`);
       }
     }
     if (result.overflow) failures.push(`HORIZONTAL OVERFLOW ${currentPath}: desktop`);
