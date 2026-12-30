@@ -12943,3 +12943,92 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>nav>.navlinks>*{padding-left:4px!important;padding-right:4px!important}
   html body>header>nav>.navlinks>:nth-child(7){font-size:10px!important}
 }
+
+
+/* DESKTOP NAV ROOT CAUSE OVERRIDE — outrank legacy grid/position selectors */
+@media screen and (min-width:901px){
+  html body>header>nav>div.wrap.navlinks{
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    align-items:stretch!important;
+    justify-content:space-between!important;
+    gap:0!important;
+    position:relative!important;
+    inset:auto!important;
+    width:calc(100% - 48px)!important;
+    max-width:1600px!important;
+    height:68px!important;
+    min-height:68px!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>div.wrap.navlinks>a[href="/"],
+  html body>header>nav>div.wrap.navlinks>a[href="/about/"],
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(3),
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(4),
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(5),
+  html body>header>nav>div.wrap.navlinks>a.nav-contact-link,
+  html body>header>nav>div.wrap.navlinks>a.nav-refer{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    left:auto!important;
+    float:none!important;
+    clear:none!important;
+    transform:none!important;
+    display:flex!important;
+    flex:0 1 auto!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    align-self:stretch!important;
+    justify-self:auto!important;
+    grid-column:auto!important;
+    grid-row:auto!important;
+    width:auto!important;
+    min-width:0!important;
+    max-width:none!important;
+    height:68px!important;
+    min-height:68px!important;
+    max-height:68px!important;
+    margin:0!important;
+    padding:0 8px!important;
+    box-sizing:border-box!important;
+    white-space:nowrap!important;
+  }
+  html body>header>nav>div.wrap.navlinks>a[href="/"]{flex:0 0 9%!important}
+  html body>header>nav>div.wrap.navlinks>a[href="/about/"]{flex:0 0 12%!important}
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(3){flex:0 0 19%!important}
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(4){flex:0 0 14%!important}
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(5){flex:0 0 14%!important}
+  html body>header>nav>div.wrap.navlinks>a.nav-contact-link{flex:0 0 12%!important}
+  html body>header>nav>div.wrap.navlinks>a.nav-refer{flex:1 1 20%!important}
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(3)>button,
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(4)>button,
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(5)>button{
+    position:relative!important;
+    inset:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    height:68px!important;
+    min-height:68px!important;
+    margin:0!important;
+    padding:0 4px!important;
+    white-space:nowrap!important;
+    line-height:1.2!important;
+  }
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(3)>.dropdown,
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(4)>.dropdown,
+  html body>header>nav>div.wrap.navlinks>div.drop:nth-child(5)>.dropdown{
+    position:absolute!important;
+    top:100%!important;
+    z-index:100130!important;
+  }
+}
