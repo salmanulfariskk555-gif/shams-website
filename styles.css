@@ -13168,3 +13168,21 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
     background-color:#00383d!important;
   }
 }
+
+/* SHAMS FINAL HEADER COLOUR FIX — About page reference teal across every page */
+html body header>nav,
+html body>header>nav,
+html body header nav,
+html body>header nav{
+  background:#004B4B!important;
+  background-color:#004B4B!important;
+}
+@media screen and (max-width:900px){
+  html body header>nav.mobile-open,
+  html body>header>nav.mobile-open,
+  html body header nav.mobile-open,
+  html body>header nav.mobile-open{
+    background:#004B4B!important;
+    background-color:#004B4B!important;
+  }
+}
