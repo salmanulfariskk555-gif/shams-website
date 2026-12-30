@@ -88,11 +88,11 @@ if (mobileResult.overflow) failures.push("MOBILE: horizontal page overflow at 39
 try {
   await page.locator("header .hamb").click();
   await page.waitForFunction(() => document.querySelector("header > nav")?.classList.contains("mobile-open"));
-  await page.locator("header > nav .mobile-menu-close").click();
-  await page.waitForFunction(() => !document.querySelector("header > nav")?.classList.contains("mobile-open"));
   await page.locator("#nav-company > button").click();
   const companyOpen = await page.locator("#nav-company").evaluate(el => el.classList.contains("open"));
   if (!companyOpen) failures.push("MOBILE: Company Setup dropdown did not open");
+  await page.locator("header > nav .mobile-menu-close").click();
+  await page.waitForFunction(() => !document.querySelector("header > nav")?.classList.contains("mobile-open"));
 } catch (error) {
   failures.push("MOBILE INTERACTION: " + error.message);
 }
