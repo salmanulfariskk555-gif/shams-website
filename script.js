@@ -8,14 +8,7 @@
     link.href = url.href;
   });
 
-  // Always refresh the shared navigation stylesheet, including links already present in older HTML.
-  let headerStyles = document.querySelector('link[rel="stylesheet"][href*="header-clean.css"]');
-  if (!headerStyles) {
-    headerStyles = document.createElement("link");
-    headerStyles.rel = "stylesheet";
-    document.head.appendChild(headerStyles);
-  }
-  headerStyles.href = "/header-clean.css?v=20261229-homeaudit-v175";
+  // header-clean.css is imported once by styles.css so every page uses the same cached header rules.
 
   // Normalize every page to the homepage's shared SHAMS header and navigation.
   const canonicalHeader = "<header><div class=\"wrap head\"><a class=\"brand logo-brand\" href=\"/\" aria-label=\"SHAMS Business Services\"><img src=\"/SHAMS-original-logo-transparent-HD.png?v=20261226-logo-v9\" alt=\"SHAMS Business Services — Business Setup, Golden Visa and Visa Services\" width=\"600\" height=\"200\"></a><div class=\"topbar\"><div class=\"topflex\"><span class=\"contact-item\"><b>☎</b><span><a href=\"tel:+971588853354\">+971 588853354</a><small>Call Us</small></span></span><span class=\"contact-item\"><b>✉</b><span><a href=\"mailto:info@shamsbiz.com\">info@shamsbiz.com</a><small>Email Us</small></span></span><span class=\"contact-item\"><b>⌖</b><span>Dubai, UAE<small>Visit us</small></span></span></div></div><a class=\"call\" href=\"/cost-calculator/\">COST CALCULATOR</a><a class=\"refer-cta\" href=\"/contact/\">GET A FREE CONSULTATION ↗</a><button class=\"hamb\" aria-label=\"Toggle menu\">☰</button></div></header>";
