@@ -13032,3 +13032,69 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
     z-index:100130!important;
   }
 }
+
+
+/* SHAMS NAVIGATION REWRITE — one deterministic desktop row; preserve existing theme */
+@media screen and (min-width:901px){
+  html body>header>nav#shams-primary-nav{
+    display:block!important;position:relative!important;inset:auto!important;
+    width:100%!important;height:68px!important;min-height:68px!important;
+    margin:0!important;padding:0!important;overflow:visible!important;
+    background:#0b2054!important;transform:none!important;
+  }
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks{
+    display:grid!important;
+    grid-template-columns:9fr 12fr 19fr 14fr 14fr 12fr 20fr!important;
+    grid-template-rows:68px!important;grid-auto-flow:row!important;
+    align-items:stretch!important;justify-content:stretch!important;gap:0!important;
+    position:relative!important;inset:auto!important;
+    width:min(1600px,calc(100% - 48px))!important;max-width:1600px!important;
+    height:68px!important;min-height:68px!important;margin:0 auto!important;
+    padding:0!important;overflow:visible!important;box-sizing:border-box!important;
+  }
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-home,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-about,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-company,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-services,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-resources,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-contact,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-refer{
+    position:relative!important;inset:auto!important;top:auto!important;right:auto!important;
+    bottom:auto!important;left:auto!important;float:none!important;clear:none!important;
+    transform:none!important;display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;align-self:stretch!important;
+    justify-self:stretch!important;width:100%!important;min-width:0!important;max-width:none!important;
+    height:68px!important;min-height:68px!important;max-height:68px!important;
+    margin:0!important;padding:0 5px!important;box-sizing:border-box!important;
+    white-space:nowrap!important;overflow:visible!important;
+  }
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-home{grid-column:1!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-about{grid-column:2!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-company{grid-column:3!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-services{grid-column:4!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-resources{grid-column:5!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-contact{grid-column:6!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-refer{grid-column:7!important;grid-row:1!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>.drop>button{
+    display:flex!important;position:relative!important;inset:auto!important;
+    align-items:center!important;justify-content:center!important;
+    width:100%!important;height:68px!important;min-height:68px!important;
+    margin:0!important;padding:0 3px!important;border:0!important;
+    background:transparent!important;color:#f4f6fb!important;
+    font:800 12px/1.2 "DM Sans",Arial,sans-serif!important;
+    text-align:center!important;text-transform:uppercase!important;white-space:nowrap!important;
+  }
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>a{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    color:#f4f6fb!important;font:800 12px/1.2 "DM Sans",Arial,sans-serif!important;
+    text-align:center!important;text-transform:uppercase!important;white-space:nowrap!important;
+  }
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>#nav-refer{color:#e8b83e!important;font-size:13px!important;font-weight:900!important}
+  html body>header>nav#shams-primary-nav .dropdown{position:absolute!important;top:100%!important;z-index:100130!important}
+  html body>header>nav#shams-primary-nav .service-mega{left:50%!important;transform:translateX(-50%)!important}
+}
+@media screen and (min-width:901px) and (max-width:1200px){
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks{width:calc(100% - 24px)!important}
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>.drop>button,
+  html body>header>nav#shams-primary-nav>div.wrap.navlinks>a{font-size:10px!important}
+}
