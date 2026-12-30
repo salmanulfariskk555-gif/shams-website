@@ -56,7 +56,8 @@ for (const file of htmlFiles) {
     });
     return {
       missingNav: false,
-      missingItems: items.filter(x => x.missing).map(x => x.id),\n      detachedItems: ids.filter(id => document.getElementById(id)?.parentElement !== nav.querySelector(".navlinks")),
+      missingItems: items.filter(x => x.missing).map(x => x.id), 
+      detachedItems: ids.filter(id => document.getElementById(id)?.parentElement !== nav.querySelector(".navlinks")),
       nav: { top: nr.top, bottom: nr.bottom, left: nr.left, right: nr.right },
       items,
       overflow: document.documentElement.scrollWidth > innerWidth + 2
