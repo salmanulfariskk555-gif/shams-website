@@ -13098,3 +13098,57 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>nav#shams-primary-nav>div.wrap.navlinks>.drop>button,
   html body>header>nav#shams-primary-nav>div.wrap.navlinks>a{font-size:10px!important}
 }
+
+
+/* DESKTOP HEADER CONTACT DETAILS — use the free space beside the logo */
+@media screen and (min-width:901px){
+  html body>header>.topbar{display:none!important}
+  html body>header>.head{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    gap:clamp(12px,1.4vw,24px)!important;
+    width:min(1540px,calc(100% - 48px))!important;
+    height:112px!important;min-height:112px!important;
+  }
+  html body>header>.head>.logo-brand{
+    flex:0 0 330px!important;width:330px!important;max-width:330px!important;
+    margin:0!important;
+  }
+  html body>header>.head>.head-contact{
+    display:flex!important;flex:1 1 auto!important;align-items:center!important;
+    justify-content:center!important;gap:clamp(12px,1.5vw,26px)!important;
+    min-width:0!important;margin:0!important;padding:0 8px!important;
+  }
+  html body>header>.head>.head-contact .contact-item{
+    display:flex!important;align-items:center!important;gap:8px!important;
+    min-width:0!important;margin:0!important;padding:0!important;
+    color:#fff!important;font-size:12px!important;line-height:1.2!important;
+    white-space:nowrap!important;
+  }
+  html body>header>.head>.head-contact .contact-item>b{
+    color:#e8b83e!important;font-size:19px!important;line-height:1!important;
+  }
+  html body>header>.head>.head-contact .contact-item>span{
+    display:flex!important;flex-direction:column!important;gap:3px!important;
+  }
+  html body>header>.head>.head-contact .contact-item a{
+    color:#fff!important;font-size:12px!important;font-weight:700!important;
+    text-decoration:none!important;
+  }
+  html body>header>.head>.head-contact .contact-item small{
+    display:block!important;color:#cbd4e4!important;font-size:10px!important;
+  }
+  html body>header>.head>.call,html body>header>.head>.refer-cta{
+    flex:0 0 210px!important;width:210px!important;min-width:210px!important;
+  }
+}
+@media screen and (min-width:901px) and (max-width:1250px){
+  html body>header>.head{gap:10px!important;width:calc(100% - 28px)!important}
+  html body>header>.head>.logo-brand{flex-basis:250px!important;width:250px!important;max-width:250px!important}
+  html body>header>.head>.head-contact{gap:10px!important;padding:0 2px!important}
+  html body>header>.head>.head-contact .contact-item{gap:5px!important;font-size:10px!important}
+  html body>header>.head>.head-contact .contact-item a{font-size:10px!important}
+  html body>header>.head>.call,html body>header>.head>.refer-cta{flex-basis:175px!important;width:175px!important;min-width:175px!important;font-size:11px!important;padding:0 6px!important}
+}
+@media screen and (max-width:900px){
+  html body>header>.head>.head-contact{display:none!important}
+}
