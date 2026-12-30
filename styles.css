@@ -12851,3 +12851,95 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>.head{width:calc(100% - 24px)!important;gap:6px!important}
   html body>header>.head>.call,html body>header>.head>.refer-cta{padding:0 8px!important;font-size:9px!important}
 }
+
+
+/* FINAL DESKTOP HEADER ROW FIX — keep every navigation item in one row */
+@media screen and (min-width:901px){
+  html body>header>nav{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    height:68px!important;
+    min-height:68px!important;
+    overflow:visible!important;
+  }
+  html body>header>nav>.navlinks{
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    align-items:stretch!important;
+    justify-content:space-between!important;
+    gap:0!important;
+    width:min(1600px,calc(100% - 48px))!important;
+    max-width:1600px!important;
+    height:68px!important;
+    min-height:68px!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+    box-sizing:border-box!important;
+  }
+  html body>header>nav>.navlinks>*{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;
+    right:auto!important;
+    bottom:auto!important;
+    left:auto!important;
+    float:none!important;
+    clear:none!important;
+    transform:none!important;
+    display:flex!important;
+    flex:0 1 auto!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:center!important;
+    align-self:stretch!important;
+    width:auto!important;
+    min-width:0!important;
+    max-width:none!important;
+    height:68px!important;
+    min-height:68px!important;
+    max-height:68px!important;
+    margin:0!important;
+    padding:0 10px!important;
+    box-sizing:border-box!important;
+    white-space:nowrap!important;
+  }
+  html body>header>nav>.navlinks>:nth-child(1){flex:0 0 9%!important}
+  html body>header>nav>.navlinks>:nth-child(2){flex:0 0 12%!important}
+  html body>header>nav>.navlinks>:nth-child(3){flex:0 0 19%!important}
+  html body>header>nav>.navlinks>:nth-child(4){flex:0 0 14%!important}
+  html body>header>nav>.navlinks>:nth-child(5){flex:0 0 14%!important}
+  html body>header>nav>.navlinks>:nth-child(6){flex:0 0 12%!important}
+  html body>header>nav>.navlinks>:nth-child(7){flex:1 1 20%!important}
+  html body>header>nav>.navlinks>.drop{flex-direction:column!important}
+  html body>header>nav>.navlinks>.drop>button{
+    position:relative!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:100%!important;
+    height:68px!important;
+    min-height:68px!important;
+    margin:0!important;
+    padding:0 4px!important;
+    white-space:nowrap!important;
+    line-height:1.2!important;
+  }
+  html body>header>nav>.navlinks>a{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    white-space:nowrap!important;
+    line-height:1.2!important;
+  }
+  html body>header>nav>.navlinks>.drop>.dropdown{
+    position:absolute!important;
+    top:100%!important;
+    z-index:100130!important;
+  }
+}
+@media screen and (min-width:901px) and (max-width:1200px){
+  html body>header>nav>.navlinks>*{padding-left:4px!important;padding-right:4px!important}
+  html body>header>nav>.navlinks>:nth-child(7){font-size:10px!important}
+}
