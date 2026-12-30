@@ -90,3 +90,143 @@
     color:#f4c94f!important;font-size:38px!important;line-height:1!important;
   }
 }
+
+
+/* MOBILE HEADER ROOT FIX — keep the existing visual identity, replace only the broken responsive layout */
+@media (max-width:900px){
+  html body>header{
+    display:block!important;position:relative!important;inset:auto!important;
+    width:100%!important;height:auto!important;min-height:0!important;
+    overflow:visible!important;transform:none!important;
+    padding:0!important;margin:0!important;background:#061747!important;
+    z-index:1000!important;
+  }
+  html body>header>.topbar{
+    display:block!important;position:relative!important;inset:auto!important;
+    width:100%!important;height:auto!important;min-height:34px!important;
+    margin:0!important;padding:0!important;background:#061226!important;
+  }
+  html body>header>.topbar>.topflex{
+    display:flex!important;position:relative!important;align-items:center!important;
+    justify-content:center!important;gap:clamp(8px,2.5vw,20px)!important;
+    width:calc(100% - 24px)!important;height:auto!important;min-height:34px!important;
+    margin:0 auto!important;padding:5px 0!important;overflow:visible!important;
+    white-space:normal!important;box-sizing:border-box!important;
+  }
+  html body>header>.topbar .contact-item{
+    display:flex!important;align-items:center!important;gap:5px!important;
+    min-width:0!important;color:#fff!important;font-size:10px!important;line-height:1.25!important;
+  }
+  html body>header>.topbar .contact-item>b{display:inline!important;color:#e8b83e!important}
+  html body>header>.topbar .contact-item>span{display:grid!important}
+  html body>header>.topbar .contact-item small{display:block!important;font-size:8px!important}
+  html body>header>.head{
+    display:grid!important;position:relative!important;inset:auto!important;
+    left:auto!important;top:auto!important;transform:none!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-areas:"brand menu" "calculator consultation"!important;
+    align-items:center!important;justify-content:stretch!important;
+    gap:10px 12px!important;width:calc(100% - 28px)!important;
+    height:auto!important;min-height:0!important;margin:0 auto!important;
+    padding:12px 0!important;box-sizing:border-box!important;
+    pointer-events:auto!important;
+  }
+  html body>header>.head>.brand{
+    grid-area:brand!important;display:flex!important;align-items:center!important;
+    justify-self:start!important;min-width:0!important;max-width:100%!important;
+    margin:0!important;
+  }
+  html body>header>.head>.brand img{
+    display:block!important;width:clamp(145px,42vw,220px)!important;
+    max-width:100%!important;height:auto!important;max-height:66px!important;
+    object-fit:contain!important;
+  }
+  html body>header>.head>.hamb{
+    grid-area:menu!important;display:flex!important;align-items:center!important;
+    justify-content:center!important;justify-self:end!important;
+    position:relative!important;inset:auto!important;transform:none!important;
+    width:46px!important;height:44px!important;min-width:46px!important;
+    margin:0!important;padding:0!important;border:1px solid #e8b83e!important;
+    border-radius:7px!important;background:#0b2054!important;color:#fff!important;
+    font-size:0!important;line-height:1!important;cursor:pointer!important;
+    z-index:10040!important;
+  }
+  html body>header>.head>.hamb:before{
+    content:"☰"!important;display:block!important;font:700 25px/1 Arial,sans-serif!important;color:#fff!important;
+  }
+  html body>header>.head>.hamb[aria-expanded="true"]:before{content:"×"!important;font-size:32px!important}
+  html body>header>.head>.call{
+    grid-area:calculator!important;display:flex!important;position:relative!important;
+    inset:auto!important;top:auto!important;right:auto!important;left:auto!important;
+    justify-content:center!important;align-items:center!important;
+    justify-self:stretch!important;min-width:0!important;width:100%!important;
+    min-height:42px!important;margin:0!important;padding:10px 8px!important;
+    border-radius:7px!important;box-sizing:border-box!important;
+    background:#ffda3d!important;color:#111!important;font-size:10px!important;
+    line-height:1.2!important;text-align:center!important;
+  }
+  html body>header>.head>.refer-cta{
+    grid-area:consultation!important;display:flex!important;position:relative!important;
+    inset:auto!important;top:auto!important;right:auto!important;left:auto!important;
+    justify-content:center!important;align-items:center!important;
+    justify-self:stretch!important;min-width:0!important;width:100%!important;
+    min-height:42px!important;margin:0!important;padding:10px 8px!important;
+    border-radius:7px!important;box-sizing:border-box!important;
+    background:#173bb7!important;color:#ffda55!important;
+    font-size:9px!important;font-weight:800!important;line-height:1.2!important;
+    text-align:center!important;white-space:normal!important;
+  }
+  html body>header>nav{display:none!important}
+  html body>header>nav.mobile-open{
+    display:block!important;position:fixed!important;inset:0!important;
+    z-index:10030!important;width:100vw!important;height:100vh!important;
+    height:100dvh!important;min-height:100vh!important;
+    margin:0!important;padding:68px 18px 32px!important;
+    overflow-x:hidden!important;overflow-y:auto!important;
+    box-sizing:border-box!important;background:#061747!important;
+  }
+  html body>header>nav.mobile-open>.navlinks{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    justify-content:flex-start!important;gap:0!important;width:100%!important;
+    height:auto!important;min-height:0!important;margin:0 auto!important;padding:0!important;
+  }
+  html body>header>nav.mobile-open>.navlinks>*{
+    display:flex!important;position:relative!important;inset:auto!important;
+    width:100%!important;min-width:0!important;height:auto!important;
+    min-height:48px!important;max-height:none!important;margin:0!important;
+    padding:10px 12px!important;align-items:center!important;justify-content:flex-start!important;
+    box-sizing:border-box!important;white-space:normal!important;
+    border-bottom:1px solid #ffffff20!important;
+  }
+  html body>header>nav.mobile-open>.navlinks>.drop{display:block!important}
+  html body>header>nav.mobile-open>.navlinks>.drop>button{
+    width:100%!important;min-height:48px!important;padding:10px 0!important;
+    justify-content:flex-start!important;color:#fff!important;background:transparent!important;
+    font-size:14px!important;text-align:left!important;
+  }
+  html body>header>nav.mobile-open .drop>.dropdown{
+    display:none!important;position:static!important;width:100%!important;
+    min-width:0!important;max-width:none!important;max-height:none!important;
+    padding:4px 10px!important;transform:none!important;box-shadow:none!important;
+    border:0!important;background:#10285f!important;
+  }
+  html body>header>nav.mobile-open .drop.open>.dropdown{display:block!important}
+  html body>header>nav.mobile-open .service-mega{
+    display:block!important;position:static!important;width:100%!important;
+    min-width:0!important;max-width:none!important;transform:none!important;
+    box-shadow:none!important;border:0!important;background:#10285f!important;
+  }
+  html body>header>nav.mobile-open>.mobile-menu-close{
+    display:block!important;position:fixed!important;top:12px!important;right:18px!important;
+    z-index:10050!important;width:44px!important;height:44px!important;
+    border:0!important;background:transparent!important;color:#f4c94f!important;
+    font-size:38px!important;line-height:1!important;
+  }
+}
+@media (max-width:420px){
+  html body>header>.topbar>.topflex{justify-content:space-between!important;gap:6px!important}
+  html body>header>.topbar .contact-item{font-size:9px!important}
+  html body>header>.head{width:calc(100% - 22px)!important;gap:8px!important}
+  html body>header>.head>.brand img{width:clamp(132px,43vw,175px)!important}
+  html body>header>.head>.refer-cta,html body>header>.head>.call{font-size:8px!important;padding-left:5px!important;padding-right:5px!important}
+}
