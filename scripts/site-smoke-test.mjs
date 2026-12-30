@@ -56,7 +56,7 @@ for (const file of htmlFiles) {
     });
     return {
       missingNav: false,
-      missingItems: items.filter(x => x.missing).map(x => x.id),
+      missingItems: items.filter(x => x.missing).map(x => x.id),\n      detachedItems: ids.filter(id => document.getElementById(id)?.parentElement !== nav.querySelector(".navlinks")),
       nav: { top: nr.top, bottom: nr.bottom, left: nr.left, right: nr.right },
       items,
       overflow: document.documentElement.scrollWidth > innerWidth + 2
@@ -64,7 +64,7 @@ for (const file of htmlFiles) {
   });
   if (result.missingNav) failures.push(`HEADER ${currentPath}: canonical navigation missing`);
   else {
-    if (result.missingItems.length) failures.push(`HEADER ${currentPath}: missing ${result.missingItems.join(",")}`);
+    if (result.missingItems.length) failures.push(`HEADER ${currentPath}: missing ${result.missingItems.join(",")}`);\n    if (result.detachedItems.length) failures.push(`HEADER ${currentPath}: items outside navlinks: ${result.detachedItems.join(",")}`);
     for (const item of result.items.filter(x => !x.missing)) {
       if (item.display === "none" || item.top < result.nav.top - 1 || item.bottom > result.nav.bottom + 1 || item.left < result.nav.left - 1 || item.right > result.nav.right + 1) {
         failures.push(`NAV LAYOUT ${currentPath}: ${item.id} outside nav. nav=${JSON.stringify(result.nav)} item=${JSON.stringify(item)}`);
