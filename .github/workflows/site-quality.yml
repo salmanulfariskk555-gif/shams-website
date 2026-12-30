@@ -1,0 +1,45 @@
+name: SHAMS Website Quality Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-smoke-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Start local website
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/shams-site.log 2>&1 &
+          echo $! > /tmp/shams-site.pid
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/shams-site.log
+          exit 1
+      - name: Test all pages and responsive navigation
+        env:
+          SITE_BASE_URL: http://127.0.0.1:4173
+        run: node scripts/site-smoke-test.mjs
+      - name: Stop local website
+        if: always()
+        run: |
+          if [ -f /tmp/shams-site.pid ]; then kill "$(cat /tmp/shams-site.pid)" || true; fi
