@@ -12777,81 +12777,8 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
 @media (min-width:901px) and (max-width:1200px){html body>header>nav>div.wrap.navlinks{width:calc(100% - 24px)!important}html body>header>nav>div.wrap.navlinks>.drop>button,html body>header>nav>div.wrap.navlinks>a{font-size:10px!important}html body>header>nav>div.wrap.navlinks>a.nav-refer{font-size:11px!important}}
 
 
-/* Final desktop header row repair: override legacy absolute-positioned header rules. */
-@media (min-width:901px){
-  html body>header{
-    position:relative!important;top:auto!important;left:auto!important;right:auto!important;
-    display:flex!important;flex-direction:column!important;align-items:stretch!important;
-    width:100%!important;height:auto!important;min-height:0!important;margin:0!important;
-    padding:0!important;overflow:visible!important;transform:none!important;
-    background:#061747!important;z-index:1000!important;
-  }
-  html body>header>.topbar{
-    position:relative!important;inset:auto!important;display:block!important;
-    width:100%!important;height:42px!important;min-height:42px!important;
-    margin:0!important;padding:0!important;transform:none!important;
-    background:#061226!important;z-index:2!important;
-  }
-  html body>header>.topbar>.topflex{
-    display:flex!important;position:relative!important;align-items:center!important;
-    justify-content:flex-end!important;gap:28px!important;
-    width:min(1540px,85%)!important;height:42px!important;min-height:42px!important;
-    margin:0 auto!important;padding:0!important;box-sizing:border-box!important;
-  }
-  html body>header>.topbar .contact-item{
-    display:flex!important;align-items:center!important;gap:8px!important;
-    margin:0!important;padding:0!important;white-space:nowrap!important;
-    color:#fff!important;font-size:12px!important;line-height:1.15!important;
-  }
-  html body>header>.topbar .contact-item>b{font-size:17px!important;color:#e8b83e!important}
-  html body>header>.topbar .contact-item>span{display:flex!important;flex-direction:column!important;gap:2px!important}
-  html body>header>.topbar .contact-item a{color:#fff!important;font-size:12px!important}
-  html body>header>.topbar .contact-item small{display:block!important;color:#cbd4e4!important;font-size:10px!important}
-  html body>header>.head{
-    position:relative!important;inset:auto!important;display:flex!important;
-    align-items:center!important;justify-content:space-between!important;
-    gap:18px!important;width:min(1540px,85%)!important;max-width:1540px!important;
-    height:112px!important;min-height:112px!important;margin:0 auto!important;padding:0!important;
-    transform:none!important;pointer-events:auto!important;box-sizing:border-box!important;
-  }
-  html body>header>.head>.logo-brand{
-    position:relative!important;display:flex!important;flex:1 1 auto!important;
-    width:auto!important;max-width:330px!important;height:92px!important;
-    min-width:0!important;margin:0 auto 0 0!important;overflow:hidden!important;
-  }
-  html body>header>.head>.logo-brand img{
-    display:block!important;width:100%!important;height:100%!important;
-    object-fit:contain!important;object-position:left center!important;
-  }
-  html body>header>.head>.call,
-  html body>header>.head>.refer-cta{
-    position:relative!important;inset:auto!important;display:inline-flex!important;
-    flex:0 0 225px!important;width:225px!important;min-width:225px!important;
-    height:54px!important;min-height:54px!important;margin:0!important;padding:0 12px!important;
-    align-items:center!important;justify-content:center!important;transform:none!important;
-    border-radius:8px!important;white-space:nowrap!important;box-sizing:border-box!important;
-    font-size:13px!important;font-weight:800!important;text-align:center!important;
-  }
-  html body>header>.head>.call{background:#ffdf3d!important;color:#07172e!important}
-  html body>header>.head>.refer-cta{background:#10a7a1!important;color:#fff!important}
-  html body>header>.head>.hamb{display:none!important}
-  html body>header>nav{
-    position:relative!important;inset:auto!important;display:block!important;
-    width:100%!important;max-width:none!important;height:68px!important;min-height:68px!important;
-    margin:0!important;padding:0!important;transform:none!important;
-    background:#0b2054!important;box-shadow:none!important;
-  }
-}
-@media (min-width:901px) and (max-width:1250px){
-  html body>header>.topbar>.topflex{width:calc(100% - 48px)!important;gap:18px!important}
-  html body>header>.head{width:calc(100% - 48px)!important;gap:12px!important}
-  html body>header>.head>.logo-brand{max-width:260px!important}
-  html body>header>.head>.call,
-  html body>header>.head>.refer-cta{flex-basis:190px!important;width:190px!important;min-width:190px!important;font-size:11px!important}
-}
-
-
-/* SHAMS HEADER — final unified layout reset. Keep this block last in styles.css. */
+/* SHAMS HEADER — single final responsive layout override.
+   Keep the legacy page styles above; this block is the only final header authority. */
 @media (min-width:901px){
   html body>header{position:relative!important;inset:auto!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;overflow:visible!important;transform:none!important;background:#061747!important;z-index:1000!important}
   html body>header>.topbar{position:relative!important;inset:auto!important;display:block!important;width:100%!important;height:42px!important;min-height:42px!important;margin:0!important;padding:0!important;transform:none!important;background:#061226!important}
@@ -12866,7 +12793,7 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>.head>.logo-brand img{display:block!important;width:100%!important;height:100%!important;max-height:92px!important;object-fit:contain!important;object-position:left center!important}
   html body>header>.head>.call,html body>header>.head>.refer-cta{position:relative!important;inset:auto!important;display:inline-flex!important;flex:0 0 225px!important;align-items:center!important;justify-content:center!important;width:225px!important;min-width:225px!important;height:54px!important;min-height:54px!important;margin:0!important;padding:0 12px!important;transform:none!important;border-radius:8px!important;white-space:nowrap!important;box-sizing:border-box!important;font-size:13px!important;font-weight:800!important;text-align:center!important}
   html body>header>.head>.call{background:#ffdf3d!important;color:#07172e!important}
-  html body>header>.head>.refer-cta{background:#10a7a1!important;color:#fff!important}
+  html body>header>.head>.refer-cta{background:#173bb7!important;color:#ffda55!important;border:1px solid #ffffff26!important}
   html body>header>.head>.hamb{display:none!important}
   html body>header>nav{position:relative!important;inset:auto!important;display:block!important;width:100%!important;max-width:none!important;height:68px!important;min-height:68px!important;margin:0!important;padding:0!important;transform:none!important;background:#0b2054!important;box-shadow:none!important;overflow:visible!important}
   html body>header>nav>.navlinks{display:grid!important;grid-template-columns:8fr 11fr 19fr 13fr 14fr 12fr 23fr!important;grid-template-rows:68px!important;grid-auto-flow:row!important;align-items:stretch!important;justify-content:stretch!important;gap:0!important;width:min(1600px,calc(100% - 48px))!important;height:68px!important;min-height:68px!important;margin:0 auto!important;padding:0!important;overflow:visible!important;box-sizing:border-box!important}
@@ -12901,7 +12828,7 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
   html body>header>.head>.logo-brand img{display:block!important;width:100%!important;height:100%!important;max-height:66px!important;object-fit:contain!important;object-position:left center!important}
   html body>header>.head>.hamb{grid-area:hamburger!important;display:grid!important;place-items:center!important;justify-self:end!important;position:relative!important;inset:auto!important;width:44px!important;height:44px!important;margin:0!important;padding:0!important;border:1px solid #ffffff55!important;border-radius:8px!important;background:transparent!important;color:#fff!important;font-size:26px!important;line-height:1!important;z-index:10030!important}
   html body>header>.head>.call{grid-area:call!important;display:inline-flex!important;justify-self:start!important;align-items:center!important;justify-content:center!important;position:relative!important;inset:auto!important;width:auto!important;min-width:0!important;max-width:100%!important;height:36px!important;min-height:36px!important;margin:0!important;padding:0 12px!important;background:#ffdf3d!important;color:#07172e!important;border-radius:6px!important;font-size:10px!important;white-space:nowrap!important}
-  html body>header>.head>.refer-cta{grid-area:refer!important;display:inline-flex!important;justify-self:end!important;align-items:center!important;justify-content:center!important;position:relative!important;inset:auto!important;width:auto!important;min-width:0!important;max-width:100%!important;height:36px!important;min-height:36px!important;margin:0!important;padding:0 12px!important;background:#10a7a1!important;color:#fff!important;border-radius:6px!important;font-size:10px!important;white-space:nowrap!important}
+  html body>header>.head>.refer-cta{grid-area:refer!important;display:inline-flex!important;justify-self:end!important;align-items:center!important;justify-content:center!important;position:relative!important;inset:auto!important;width:auto!important;min-width:0!important;max-width:100%!important;height:36px!important;min-height:36px!important;margin:0!important;padding:0 12px!important;background:#173bb7!important;color:#ffda55!important;border:1px solid #ffffff26!important;border-radius:6px!important;font-size:10px!important;white-space:nowrap!important}
   html body>header>nav{display:none!important;position:fixed!important;inset:0!important;z-index:10020!important;width:100%!important;height:100dvh!important;min-height:100vh!important;max-width:none!important;margin:0!important;padding:24px 18px 40px!important;overflow-x:hidden!important;overflow-y:auto!important;transform:none!important;background:#061747!important;box-shadow:none!important}
   html body>header>nav.mobile-open{display:block!important}
   html body>header>nav.mobile-open>.navlinks{position:relative!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important}
