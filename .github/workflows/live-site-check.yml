@@ -1,0 +1,33 @@
+name: SHAMS Live Website Verification
+
+on:
+  workflow_run:
+    workflows: ["Deploy SHAMS website to GitHub Pages"]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  live-browser-check:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout deployed source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify the live custom domain
+        env:
+          SITE_BASE_URL: https://shamsbiz.com
+        run: node scripts/site-smoke-test.mjs
