@@ -13152,3 +13152,11 @@ body.mobile-menu-open{overflow:hidden!important}@media(min-width:901px) and (max
 @media screen and (max-width:900px){
   html body>header>.head>.head-contact{display:none!important}
 }
+
+
+/* SHAMS NAVIGATION COLOUR ALIGNMENT — match the About page header */
+html body>header>nav,
+html body>header>nav#shams-primary-nav,
+html body>header>nav.mobile-open{
+  background-color:#00383d!important;
+}
