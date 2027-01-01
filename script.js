@@ -471,3 +471,5 @@ document.addEventListener("DOMContentLoaded", function () {
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",addNewYearCountdown,{once:true});
   else addNewYearCountdown();
 })();
+
+/* SHAMS theme rollout: shared script cache refreshed across all routes. */
