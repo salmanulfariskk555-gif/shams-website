@@ -60,7 +60,11 @@ for (const file of htmlFiles) {
       detachedItems: ids.filter(id => document.getElementById(id)?.parentElement !== nav.querySelector(".navlinks")),
       nav: { top: nr.top, bottom: nr.bottom, left: nr.left, right: nr.right },
       items,
-      overflow: document.documentElement.scrollWidth > innerWidth + 2
+      overflow: document.documentElement.scrollWidth > innerWidth + 2,
+      headerCount: document.querySelectorAll("body > header").length,
+      navCount: document.querySelectorAll("body > header > nav#shams-primary-nav").length,
+      themeHref: document.querySelector('link[href*="brand-theme.css"]')?.href || "",
+      themeLoaded: [...document.styleSheets].some(sheet => sheet.href?.includes("brand-theme.css"))
     };
   });
   if (result.missingNav) failures.push(`HEADER ${currentPath}: canonical navigation missing`);
@@ -73,6 +77,8 @@ for (const file of htmlFiles) {
       }
     }
     if (result.overflow) failures.push(`HORIZONTAL OVERFLOW ${currentPath}: desktop`);
+    if (result.headerCount !== 1 || result.navCount !== 1) failures.push(`DUPLICATE HEADER/NAV ${currentPath}: header=${result.headerCount}, nav=${result.navCount}`);
+    if (!result.themeLoaded || !result.themeHref.includes("20270101-clean-theme-v3")) failures.push(`THEME CSS ${currentPath}: missing or stale brand-theme stylesheet (${result.themeHref})`);
   }
 }
 
