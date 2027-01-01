@@ -13186,3 +13186,11 @@ html body>header nav{
     background-color:#004B4B!important;
   }
 }
+
+
+/* 2027-01-01: Homepage navigation theme alignment — match SHAMS teal used on inner pages. */
+html body>header>nav#shams-primary-nav,
+html body>header>nav#shams-primary-nav.mobile-open {
+  background: #004B4B !important;
+  background-color: #004B4B !important;
+}
