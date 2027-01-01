@@ -5,12 +5,12 @@
   // final stylesheet in the document and remains the authority over legacy CSS.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20270101-teal-gold-v4");
+    url.searchParams.set("v", "20270101-header-clean-v5");
     link.href = url.href;
   });
   document.querySelectorAll('link[rel="stylesheet"][href*="brand-theme.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20270101-teal-gold-v4");
+    url.searchParams.set("v", "20270101-header-clean-v5");
     link.href = url.href;
   });
   const themeMeta = document.querySelector('meta[name="theme-color"]');
@@ -443,39 +443,5 @@ document.addEventListener("DOMContentLoaded", function () {
   else cleanPlaceholderSocialLinks();
 })();
 
-
-/* SHAMS New Year 2027 live countdown — Dubai local time */
-(function(){
-  function addNewYearCountdown(){
-    const header=document.querySelector("header");
-    if(!header) { window.setTimeout(addNewYearCountdown,150); return; }
-    if(header.querySelector(".shams-newyear-countdown")) return;
-    const box=document.createElement("div");
-    box.className="shams-newyear-countdown";
-    box.setAttribute("role","timer");
-    box.setAttribute("aria-label","New Year offer closing countdown, Dubai time");
-    // Inline placement guarantees visibility even if a mobile stylesheet is stale.
-    box.style.cssText="position:relative!important;inset:auto!important;transform:none!important;z-index:2!important;display:flex!important;align-items:center!important;justify-content:center!important;visibility:visible!important;opacity:1!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;white-space:nowrap!important;";
-    box.innerHTML='<span class="ny-label">NEW YEAR OFFER</span><span class="ny-year">ENDS 2027</span><span class="ny-units"><span class="ny-unit"><strong data-ny-days>00</strong><small>Days</small></span><span class="ny-unit"><strong data-ny-hours>00</strong><small>Hours</small></span><span class="ny-unit"><strong data-ny-minutes>00</strong><small>Mins</small></span><span class="ny-unit"><strong data-ny-seconds>00</strong><small>Secs</small></span></span>';
-    header.insertBefore(box,header.firstChild);
-    const target=Date.parse("2027-01-01T00:00:00+04:00");
-    const pad=n=>String(n).padStart(2,"0");
-    function tick(){
-      let remaining=Math.max(0,target-Date.now());
-      const days=Math.floor(remaining/86400000); remaining%=86400000;
-      const hours=Math.floor(remaining/3600000); remaining%=3600000;
-      const minutes=Math.floor(remaining/60000); remaining%=60000;
-      const seconds=Math.floor(remaining/1000);
-      box.querySelector("[data-ny-days]").textContent=pad(days);
-      box.querySelector("[data-ny-hours]").textContent=pad(hours);
-      box.querySelector("[data-ny-minutes]").textContent=pad(minutes);
-      box.querySelector("[data-ny-seconds]").textContent=pad(seconds);
-      if(target<=Date.now()) box.querySelector(".ny-label").textContent="OFFER CLOSED";
-    }
-    tick(); window.setInterval(tick,1000);
-  }
-  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",addNewYearCountdown,{once:true});
-  else addNewYearCountdown();
-})();
 
 /* SHAMS theme rollout: shared script cache refreshed across all routes. */
