@@ -1,14 +1,20 @@
 /* SHAMS website interactions */
 (() => {
 
-  // Keep the shared responsive stylesheet cache key current on every page.
+  // Apply one cache key to both shared stylesheets. The brand theme is the
+  // final stylesheet in the document and remains the authority over legacy CSS.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20270101-brand-theme-v2");
-    const themeMeta = document.querySelector('meta[name="theme-color"]');
-    if (themeMeta) themeMeta.setAttribute("content", "#002C31");
+    url.searchParams.set("v", "20270101-clean-theme-v3");
     link.href = url.href;
   });
+  document.querySelectorAll('link[rel="stylesheet"][href*="brand-theme.css"]').forEach(link => {
+    const url = new URL(link.href, window.location.href);
+    url.searchParams.set("v", "20270101-clean-theme-v3");
+    link.href = url.href;
+  });
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) themeMeta.setAttribute("content", "#002C31");
 
   // header-clean.css is imported once by styles.css so every page uses the same cached header rules.
 
