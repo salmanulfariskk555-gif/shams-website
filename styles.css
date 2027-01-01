@@ -13194,3 +13194,24 @@ html body>header>nav#shams-primary-nav.mobile-open {
   background: #004B4B !important;
   background-color: #004B4B !important;
 }
+
+
+/* 2027-01-01 FIX: Homepage uses the same teal navigation panel as inner pages.
+   The homepage nav has no #shams-primary-nav id; target its actual .navlinks element. */
+@media screen and (min-width:901px){
+  html body:not([class*="page-"])>header>nav>.navlinks{
+    background:#00343D!important;
+    background-color:#00343D!important;
+  }
+  html body:not([class*="page-"])>header>nav{
+    background:#00343D!important;
+    background-color:#00343D!important;
+  }
+}
+@media screen and (max-width:900px){
+  html body:not([class*="page-"])>header>nav.mobile-open,
+  html body:not([class*="page-"])>header>nav.mobile-open>.navlinks{
+    background:#00343D!important;
+    background-color:#00343D!important;
+  }
+}
