@@ -230,3 +230,75 @@
   html body>header>.head>.brand img{width:clamp(132px,43vw,175px)!important}
   html body>header>.head>.refer-cta,html body>header>.head>.call{font-size:8px!important;padding-left:5px!important;padding-right:5px!important}
 }
+
+
+/* ===== FINAL HEADER PROPORTION + BRAND PALETTE — 2027-01-01 ===== */
+@media (min-width:901px){
+  html body>header>.head{
+    width:calc(100% - 48px)!important;
+    max-width:1720px!important;
+    min-height:150px!important;
+    height:auto!important;
+    padding:18px 0!important;
+    box-sizing:border-box!important;
+    align-items:center!important;
+  }
+  html body>header>nav,
+  html body>header>nav>.navlinks,
+  html body>header>nav>.navlinks>*,
+  html body>header>nav>.navlinks>.drop>button{
+    height:72px!important;
+    min-height:72px!important;
+    max-height:72px!important;
+  }
+  html body>header>.topbar{
+    display:none!important;
+  }
+}
+@media (max-width:900px){
+  html body>header>.topbar{display:none!important}
+  html body>header>.head{padding-top:16px!important;padding-bottom:16px!important}
+}
+/* All shared navigation dropdowns, including Resources, must stay teal. */
+html body>header>nav .dropdown,
+html body>header>nav .dropdown *,
+html body>header>nav .service-mega,
+html body>header>nav .service-mega *,
+html body>header>nav .company-menu,
+html body>header>nav .company-menu *{
+  scrollbar-color:#E6B83E #002C31!important;
+}
+html body>header>nav .dropdown,
+html body>header>nav .dropdown a,
+html body>header>nav .service-mega,
+html body>header>nav .mega-cats,
+html body>header>nav .mega-panels,
+html body>header>nav .mega-panel,
+html body>header>nav .mega-panel a,
+html body>header>nav .company-menu,
+html body>header>nav .company-menu a,
+html body>header>nav .company-menu .subdropdown{
+  background-color:#00383D!important;
+}
+html body>header>nav .dropdown a,
+html body>header>nav .mega-panel a,
+html body>header>nav .company-menu a{
+  color:#F7F5EC!important;
+  border-bottom:1px solid rgba(247,245,236,.14)!important;
+}
+html body>header>nav .dropdown a:hover,
+html body>header>nav .mega-panel a:hover,
+html body>header>nav .company-menu a:hover{
+  background:#E6B83E!important;
+  color:#002C31!important;
+}
+html body>header>.head>.call,
+html body>header>.head>.refer-cta{
+  background:#E6B83E!important;
+  color:#002C31!important;
+}
+html body>header>.head>.call:hover,
+html body>header>.head>.refer-cta:hover{
+  background:#F4D36B!important;
+  color:#002C31!important;
+}
