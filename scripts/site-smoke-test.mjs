@@ -76,6 +76,36 @@ for (const file of htmlFiles) {
   }
 }
 
+
+currentPath = "/index.html (desktop theme and CTA audit)";
+await page.setViewportSize({ width: 1728, height: 980 });
+await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+await page.waitForTimeout(500);
+try {
+  await page.locator("#nav-company > button").hover();
+  await page.locator("#nav-company .subdrop-trigger").hover();
+  await page.waitForTimeout(150);
+  const theme = await page.locator("#nav-company .subdropdown").evaluate(el => ({
+    panel: getComputedStyle(el).backgroundColor,
+    link: getComputedStyle(el.querySelector("a")).backgroundColor,
+    text: getComputedStyle(el.querySelector("a")).color,
+    visible: getComputedStyle(el).display !== "none"
+  }));
+  if (!theme.visible) failures.push("DESKTOP THEME: nested Free Zone submenu did not open");
+  if (theme.panel !== "rgb(0, 56, 61)" || theme.link !== "rgb(0, 56, 61)" || theme.text !== "rgb(247, 245, 236)") {
+    failures.push("DESKTOP THEME: nested submenu palette mismatch " + JSON.stringify(theme));
+  }
+  const cta = await page.locator("header .refer-cta").evaluate(el => {
+    const r = el.getBoundingClientRect();
+    return { left:r.left, right:r.right, scrollWidth:el.scrollWidth, clientWidth:el.clientWidth };
+  });
+  if (cta.left < 0 || cta.right > 1728 || cta.scrollWidth > cta.clientWidth + 2) {
+    failures.push("DESKTOP CTA: consultation button clipping/overflow " + JSON.stringify(cta));
+  }
+} catch (error) {
+  failures.push("DESKTOP THEME AUDIT: " + error.message);
+}
+
 currentPath = "/index.html (mobile interaction)";
 await page.setViewportSize({ width: 390, height: 844 });
 await page.goto(base + "/", { waitUntil: "domcontentloaded" });
