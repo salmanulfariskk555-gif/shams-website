@@ -328,3 +328,60 @@ html body .page-content[style*="background"] li{
     color:#002C31!important;
   }
 }
+
+
+/* ===== VERIFIED DESKTOP HEADER FIX — 2027-01-01 ===== */
+/* The company menu uses nested anchors; style every level explicitly so
+   legacy dropdown rules cannot restore the old navy-blue panels. */
+@media (min-width:901px){
+  html body>header>nav>.navlinks>.drop>.company-menu,
+  html body>header>nav>.navlinks>.drop>.company-menu *,
+  html body>header>nav>.navlinks>.drop>.company-menu .subdropdown{
+    background-color:#00383D!important;
+  }
+  html body>header>nav>.navlinks>.drop>.company-menu>a,
+  html body>header>nav>.navlinks>.drop>.company-menu>.subdrop>a,
+  html body>header>nav>.navlinks>.drop>.company-menu .subdropdown>a{
+    display:block!important;
+    color:#F7F5EC!important;
+    background:#00383D!important;
+    border-bottom:1px solid rgba(247,245,236,.14)!important;
+  }
+  html body>header>nav>.navlinks>.drop>.company-menu>a:hover,
+  html body>header>nav>.navlinks>.drop>.company-menu>.subdrop>a:hover,
+  html body>header>nav>.navlinks>.drop>.company-menu .subdropdown>a:hover{
+    color:#002C31!important;
+    background:#E6B83E!important;
+  }
+  html body>header>nav>.navlinks>.drop>.company-menu{
+    border-top:3px solid #E6B83E!important;
+    box-shadow:0 16px 36px rgba(0,0,0,.34)!important;
+  }
+  /* Keep the consultation label completely inside its button. */
+  html body>header>.head>a.refer-cta{
+    flex:0 0 270px!important;
+    width:270px!important;
+    min-width:270px!important;
+    max-width:270px!important;
+    box-sizing:border-box!important;
+    padding:0 12px!important;
+    font-size:12px!important;
+    letter-spacing:0!important;
+    line-height:1.2!important;
+    text-align:center!important;
+    white-space:nowrap!important;
+    overflow:visible!important;
+  }
+  html body>header>.head>a.call{
+    flex:0 0 240px!important;
+    width:240px!important;
+    min-width:240px!important;
+    max-width:240px!important;
+    box-sizing:border-box!important;
+    padding:0 12px!important;
+    font-size:12px!important;
+    line-height:1.2!important;
+    text-align:center!important;
+    white-space:nowrap!important;
+  }
+}
