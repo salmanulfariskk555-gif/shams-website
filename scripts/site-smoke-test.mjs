@@ -78,7 +78,7 @@ for (const file of htmlFiles) {
     }
     if (result.overflow) failures.push(`HORIZONTAL OVERFLOW ${currentPath}: desktop`);
     if (result.headerCount !== 1 || result.navCount !== 1) failures.push(`DUPLICATE HEADER/NAV ${currentPath}: header=${result.headerCount}, nav=${result.navCount}`);
-    if (!result.themeLoaded || !result.themeHref.includes("20270101-clean-theme-v3")) failures.push(`THEME CSS ${currentPath}: missing or stale brand-theme stylesheet (${result.themeHref})`);
+    if (!result.themeLoaded || !result.themeHref.includes("20270101-teal-gold-v4")) failures.push(`THEME CSS ${currentPath}: missing or stale brand-theme stylesheet (${result.themeHref})`);
   }
 }
 
@@ -141,6 +141,45 @@ await page.goto(base + "/", { waitUntil: "domcontentloaded" });
 await page.waitForTimeout(350);
 const tabletOverflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2);
 if (tabletOverflow) failures.push("TABLET: horizontal page overflow at 768px");
+
+
+for (const file of htmlFiles) {
+  for (const viewport of [
+    { width: 390, height: 844, label: "mobile" },
+    { width: 768, height: 1024, label: "tablet" }
+  ]) {
+    await openPage(file, { width: viewport.width, height: viewport.height });
+    const audit = await page.evaluate(() => {
+      const visible = el => {
+        const r = el.getBoundingClientRect();
+        const s = getComputedStyle(el);
+        return r.width > 0 && r.height > 0 && s.display !== "none" && s.visibility !== "hidden";
+      };
+      const brokenImages = [...document.images].filter(img => visible(img) && img.complete && img.naturalWidth === 0).map(img => img.currentSrc || img.src);
+      const controls = [...document.querySelectorAll("input,select,textarea,button")].filter(visible);
+      const clippedControls = controls.filter(el => {
+        const r = el.getBoundingClientRect();
+        return r.width > 0 && (el.scrollWidth > el.clientWidth + 4 || r.left < -2 || r.right > innerWidth + 2);
+      }).map(el => el.tagName.toLowerCase() + (el.type ? "[" + el.type + "]" : "") + (el.name ? ":" + el.name : ""));
+      const header = document.querySelector("body > header");
+      const hero = document.querySelector(".page-hero");
+      return {
+        overflow: document.documentElement.scrollWidth > innerWidth + 2,
+        brokenImages,
+        clippedControls,
+        headerBg: header ? getComputedStyle(header).backgroundColor : null,
+        heroBg: hero ? getComputedStyle(hero).backgroundImage : "",
+        themeLoaded: [...document.styleSheets].some(s => s.href?.includes("brand-theme.css"))
+      };
+    });
+    if (audit.overflow) failures.push("HORIZONTAL OVERFLOW " + currentPath + ": " + viewport.label);
+    if (audit.brokenImages.length) failures.push("BROKEN IMAGES " + currentPath + " (" + viewport.label + "): " + audit.brokenImages.slice(0,5).join(", "));
+    if (audit.clippedControls.length) failures.push("CLIPPED CONTROLS " + currentPath + " (" + viewport.label + "): " + audit.clippedControls.slice(0,8).join(", "));
+    if (!audit.themeLoaded) failures.push("THEME CSS " + currentPath + " (" + viewport.label + "): brand theme not loaded");
+    if (audit.headerBg !== "rgb(0, 44, 49)") failures.push("HEADER PALETTE " + currentPath + " (" + viewport.label + "): " + audit.headerBg);
+    if (/rgb\\(6, 22, 56\\)|rgb\\(16, 47, 104\\)|rgb\\(9, 43, 112\\)/.test(audit.heroBg)) failures.push("LEGACY BLUE HERO " + currentPath + " (" + viewport.label + "): " + audit.heroBg);
+  }
+}
 
 await browser.close();
 console.log(`Checked ${htmlFiles.length} HTML pages plus mobile/tablet interactions.`);
