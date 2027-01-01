@@ -84,3 +84,247 @@ html body .wa-float{background:#168B60!important;color:#fff!important}
 }
 
 /* cache-safe deployment trigger */
+
+
+/* ===== GLOBAL SHAMS BRAND + READABILITY CORRECTIONS ===== */
+/* Keep all navigation levels on the approved deep-teal / gold palette. */
+html body>header>nav,
+html body>header>nav>.navlinks,
+html body>header>nav .navlinks,
+html body>header>nav .navlinks>a,
+html body>header>nav .navlinks>.drop>button{
+  background-color:#00383D!important;
+}
+html body>header>nav .navlinks>a:hover,
+html body>header>nav .navlinks>.drop>button:hover,
+html body>header>nav .navlinks>a:focus-visible,
+html body>header>nav .navlinks>.drop>button:focus-visible,
+html body>header>nav .navlinks>a.active,
+html body>header>nav .navlinks>.drop.open>button,
+html body>header>nav .navlinks>.drop:hover>button{
+  background:#06474A!important;
+  color:#F4D36B!important;
+}
+html body>header>nav .navlinks>a.nav-refer{
+  color:#E6B83E!important;
+}
+html body>header>nav .dropdown,
+html body>header>nav .company-menu,
+html body>header>nav .subdropdown,
+html body>header>nav .service-mega,
+html body>header>nav .wide-menu{
+  background:#002C31!important;
+  background-color:#002C31!important;
+  border:1px solid rgba(230,184,62,.72)!important;
+  border-top:3px solid #E6B83E!important;
+  box-shadow:0 16px 36px rgba(0,0,0,.34)!important;
+}
+html body>header>nav .company-menu>a,
+html body>header>nav .subdropdown>a,
+html body>header>nav .dropdown>a,
+html body>header>nav .wide-menu a,
+html body>header>nav .service-mega a{
+  color:#F7F5EC!important;
+  background:#00383D!important;
+}
+html body>header>nav .company-menu>a:hover,
+html body>header>nav .subdropdown>a:hover,
+html body>header>nav .dropdown>a:hover,
+html body>header>nav .wide-menu a:hover,
+html body>header>nav .service-mega a:hover{
+  color:#002C31!important;
+  background:#E6B83E!important;
+}
+html body>header>nav .mega-cats,
+html body>header>nav .mega-panels{
+  background:#00383D!important;
+}
+html body>header>nav .mega-cat{
+  color:#F7F5EC!important;
+  background:#00383D!important;
+  border-bottom:1px solid rgba(247,245,236,.16)!important;
+}
+html body>header>nav .mega-cat:hover,
+html body>header>nav .mega-cat.active{
+  color:#002C31!important;
+  background:#E6B83E!important;
+  border-left:3px solid #F4D36B!important;
+}
+html body>header>nav .mega-cat span{
+  color:inherit!important;
+  background:transparent!important;
+}
+html body>header>nav .mega-panel{
+  background:#00383D!important;
+}
+html body>header>nav .mega-panel a{
+  color:#F7F5EC!important;
+  background:#00383D!important;
+  border-bottom:1px solid rgba(247,245,236,.16)!important;
+}
+html body>header>nav .mega-panel a:hover{
+  color:#002C31!important;
+  background:#E6B83E!important;
+}
+/* Header contact hierarchy and consultation button alignment. */
+@media(min-width:901px){
+  html body>header>.head{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:22px!important;
+  }
+  html body>header>.head .head-contact{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:22px!important;
+    margin:0 auto 0 24px!important;
+    min-width:0!important;
+  }
+  html body>header>.head .head-contact .contact-item{
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    white-space:nowrap!important;
+  }
+  html body>header>.head .head-contact .contact-item>a,
+  html body>header>.head .head-contact .contact-item span>a{
+    font-size:15px!important;
+    font-weight:800!important;
+    line-height:1.25!important;
+    color:#F7F5EC!important;
+  }
+  html body>header>.head .head-contact .contact-item small{
+    color:#D5DDD9!important;
+    font-size:11px!important;
+  }
+  html body>header>.head>.refer-cta{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
+    white-space:nowrap!important;
+    box-sizing:border-box!important;
+    min-width:250px!important;
+    min-height:58px!important;
+    padding:14px 22px!important;
+    line-height:1.25!important;
+    border-radius:10px!important;
+    font-size:14px!important;
+    font-weight:800!important;
+  }
+  html body>header>.head>.call{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
+    white-space:nowrap!important;
+    box-sizing:border-box!important;
+    min-width:220px!important;
+    min-height:58px!important;
+    padding:14px 22px!important;
+    line-height:1.25!important;
+    border-radius:10px!important;
+    font-size:14px!important;
+    font-weight:800!important;
+  }
+}
+/* Dark content cards and contact panels: make all supporting copy readable. */
+html body .page-content .steps article,
+html body .page-content .detail-list article,
+html body .page-content .sidebox,
+html body .page-content .contact-card,
+html body .page-content .info-card{
+  background:#00383D!important;
+  border-color:rgba(230,184,62,.72)!important;
+}
+html body .page-content .steps article *,
+html body .page-content .detail-list article *,
+html body .page-content .sidebox *,
+html body .page-content .contact-card *,
+html body .page-content .info-card *{
+  color:#F7F5EC!important;
+}
+html body .page-content .steps article>b,
+html body .page-content .detail-list article>b,
+html body .page-content .sidebox h2,
+html body .page-content .sidebox h3,
+html body .page-content .contact-card h2,
+html body .page-content .contact-card h3,
+html body .page-content .info-card h2,
+html body .page-content .info-card h3{
+  color:#F4D36B!important;
+}
+html body .page-content .steps article p,
+html body .page-content .detail-list article p,
+html body .page-content .sidebox p{
+  color:#D5DDD9!important;
+  opacity:1!important;
+}
+html body footer,
+html body footer p,
+html body footer li,
+html body footer address,
+html body footer small,
+html body footer .footerlinks,
+html body footer .footerlinks a,
+html body footer .foot a,
+html body footer .copyright{
+  color:#D5DDD9!important;
+  opacity:1!important;
+}
+html body footer h2,
+html body footer h3,
+html body footer h4,
+html body footer strong{
+  color:#F4D36B!important;
+}
+html body footer a:hover,
+html body footer .footerlinks a:hover{
+  color:#F4D36B!important;
+}
+html body .page-content .sidebox a,
+html body .page-content .contact-card a,
+html body .page-content .info-card a{
+  color:#F4D36B!important;
+  opacity:1!important;
+}
+/* Preserve readable body copy in dark sections without changing light sections. */
+html body .why p,
+html body .cta-band p,
+html body .calculator p,
+html body .page-content[style*="background"] p,
+html body .page-content[style*="background"] li{
+  color:#D5DDD9!important;
+}
+@media(max-width:900px){
+  html body>header>nav.mobile-open,
+  html body>header>nav.mobile-open>.navlinks,
+  html body>header>nav.mobile-open .drop>.dropdown,
+  html body>header>nav.mobile-open .company-menu,
+  html body>header>nav.mobile-open .company-menu .subdropdown,
+  html body>header>nav.mobile-open .service-mega,
+  html body>header>nav.mobile-open .mega-cats,
+  html body>header>nav.mobile-open .mega-panels,
+  html body>header>nav.mobile-open .mega-panel{
+    background:#002C31!important;
+    background-color:#002C31!important;
+  }
+  html body>header>nav.mobile-open .navlinks>a,
+  html body>header>nav.mobile-open .drop>button,
+  html body>header>nav.mobile-open .dropdown a,
+  html body>header>nav.mobile-open .subdropdown a,
+  html body>header>nav.mobile-open .mega-panel a{
+    color:#F7F5EC!important;
+  }
+  html body>header>nav.mobile-open .mega-cat.active,
+  html body>header>nav.mobile-open .mega-cat:hover{
+    background:#E6B83E!important;
+    color:#002C31!important;
+  }
+  html body>header>.head>.refer-cta{
+    background:#E6B83E!important;
+    color:#002C31!important;
+  }
+}
