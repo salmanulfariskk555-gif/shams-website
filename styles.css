@@ -13215,3 +13215,95 @@ html body>header>nav#shams-primary-nav.mobile-open {
     background-color:#00343D!important;
   }
 }
+
+
+/* 2027-01-01 SITE-WIDE BRAND THEME
+   Reference: deep teal background with warm metallic gold accents.
+   Colour-only overrides; preserve layout, typography, content and imagery. */
+:root{
+  --shams-teal-deep:#002C31;
+  --shams-teal:#00383D;
+  --shams-teal-mid:#06474A;
+  --shams-gold:#E6B83E;
+  --shams-gold-light:#F4D36B;
+}
+html body{--navy:var(--shams-teal-deep);--gold:var(--shams-gold)}
+html body header,
+html body>header,
+html body footer,
+html body .shams-site-footer,
+html body .why,
+html body .calculator,
+html body .cta-band,
+html body .page-hero{
+  background-color:var(--shams-teal-deep)!important;
+}
+html body header nav,
+html body header>nav,
+html body header nav .navlinks,
+html body>header>nav,
+html body>header>nav>.navlinks,
+html body nav.mobile-open,
+html body nav.mobile-open>.navlinks{
+  background-color:var(--shams-teal)!important;
+}
+html body header .dropdown,
+html body header .company-menu,
+html body header .service-mega,
+html body header .wide-menu,
+html body header .subdropdown{
+  background-color:var(--shams-teal-deep)!important;
+  border-color:var(--shams-gold)!important;
+}
+html body header .dropdown a,
+html body header .company-menu>a,
+html body header .subdrop-trigger,
+html body header .service-mega a,
+html body header .wide-menu a{
+  background-color:transparent!important;
+  color:#F7F5EC!important;
+}
+html body header .dropdown a:hover,
+html body header .company-menu>a:hover,
+html body header .service-mega a:hover,
+html body header .wide-menu a:hover{
+  background-color:var(--shams-teal-mid)!important;
+  color:var(--shams-gold-light)!important;
+}
+html body header .navlinks>a:hover,
+html body header .navlinks .drop>button:hover,
+html body header .navlinks>a:focus,
+html body header .navlinks .drop>button:focus{
+  background-color:rgba(230,184,62,.10)!important;
+  color:var(--shams-gold-light)!important;
+}
+html body header .call,
+html body header .refer-cta,
+html body .goldbtn,
+html body .navcta,
+html body button.goldbtn,
+html body input[type=submit]{
+  background-color:var(--shams-gold)!important;
+  border-color:var(--shams-gold)!important;
+  color:var(--shams-teal-deep)!important;
+}
+html body header .refer-cta:hover,
+html body .goldbtn:hover,
+html body .navcta:hover,
+html body button.goldbtn:hover{
+  background-color:var(--shams-gold-light)!important;
+  border-color:var(--shams-gold-light)!important;
+}
+html body .hero em,
+html body h2 em,
+html body .eyebrow,
+html body .herotext>label,
+html body .nav-refer,
+html body .points p>b,
+html body .steps article>b{
+  color:var(--shams-gold)!important;
+}
+html body .hero .shade{
+  background:linear-gradient(90deg,rgba(0,35,39,.88),rgba(0,44,49,.58) 58%,rgba(0,44,49,.18))!important;
+}
+html body .wa-float{background:#168B60!important;color:#fff!important}
