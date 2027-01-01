@@ -1,10 +1,10 @@
 /* SHAMS website interactions */
 (() => {
 
-  // Force the current shared responsive stylesheet on every page, including older cache-busted HTML files.
+  // Keep the shared responsive stylesheet cache key current on every page.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20261230-contact-row-v8");
+    url.searchParams.set("v", "20270101-brand-theme-v2");
     link.href = url.href;
   });
 
