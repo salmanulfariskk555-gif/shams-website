@@ -405,3 +405,55 @@ html body .page-content[style*="background"] li{
     color:#002C31!important;background:#E6B83E!important;
   }
 }
+
+
+/* ===== SINGLE AUTHORITATIVE NAVIGATION THEME OVERRIDE ===== */
+/* This block intentionally uses the canonical navigation IDs so legacy
+   page-level selectors cannot repaint the nested menus navy/blue. */
+@media (min-width:901px){
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdrop,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdropdown,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdropdown > a{
+    background:#00383D!important;
+    background-color:#00383D!important;
+  }
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu > a,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdrop > .subdrop-trigger,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdrop .subdropdown > a{
+    color:#F7F5EC!important;
+    background:#00383D!important;
+    border-color:rgba(247,245,236,.16)!important;
+    text-decoration:none!important;
+  }
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu > a:hover,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdrop > .subdrop-trigger:hover,
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdrop .subdropdown > a:hover{
+    color:#002C31!important;
+    background:#E6B83E!important;
+    border-color:#E6B83E!important;
+  }
+  html body header nav#shams-primary-nav .navlinks #nav-company .company-menu .subdropdown{
+    border:1px solid rgba(230,184,62,.72)!important;
+    border-top:3px solid #E6B83E!important;
+    box-shadow:0 16px 36px rgba(0,0,0,.34)!important;
+  }
+  html body header .head > a.refer-cta{
+    flex:0 0 290px!important;width:290px!important;min-width:290px!important;max-width:290px!important;
+    padding:0 10px!important;font-size:11px!important;letter-spacing:0!important;
+    line-height:1.2!important;text-align:center!important;white-space:nowrap!important;
+  }
+}
+@media (max-width:900px){
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu,
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu .subdrop,
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu .subdropdown,
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu .subdropdown > a{
+    background:#00383D!important;background-color:#00383D!important;
+  }
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu > a,
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu .subdrop > .subdrop-trigger,
+  html body header nav#shams-primary-nav.mobile-open .navlinks #nav-company .company-menu .subdropdown > a{
+    color:#F7F5EC!important;
+  }
+}
