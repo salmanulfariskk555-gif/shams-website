@@ -457,3 +457,50 @@ html body .page-content[style*="background"] li{
     color:#F7F5EC!important;
   }
 }
+
+
+/* ===== GLOBAL LEGACY BLUE CLEANUP — 2027-01-01 ===== */
+/* Replace remaining page-template navy/royal-blue accents with SHAMS teal. */
+html body .page-hero{
+  background:linear-gradient(120deg,#002C31 0%,#00383D 58%,#06474A 100%)!important;
+  background-color:#002C31!important;
+}
+html body .setup-type:before{
+  background:linear-gradient(135deg,rgba(0,44,49,.94),rgba(0,56,61,.86))!important;
+}
+html body .ref-section-title>i{
+  background:#E6B83E!important;
+}
+html body .popular-grid>a{
+  border-bottom-color:#E6B83E!important;
+}
+html body .popular-grid b,
+html body .popular-grid span,
+html body .ref-section-title>span{
+  color:#B88919!important;
+}
+html body .popular-grid h3,
+html body .offer-price,
+html body .ref-section-title h2{
+  color:#002C31!important;
+}
+html body .ref-offer-grid article>a{
+  background:#00383D!important;
+  color:#F7F5EC!important;
+}
+html body .ref-offer-grid article>a:hover{
+  background:#E6B83E!important;
+  color:#002C31!important;
+}
+html body .setup-copy>span,
+html body .offer-tag{
+  color:#F4D36B!important;
+}
+html body .setup-copy>a{
+  border-color:#E6B83E!important;
+  color:#F7F5EC!important;
+}
+html body .setup-copy>a:hover{
+  background:#E6B83E!important;
+  color:#002C31!important;
+}
