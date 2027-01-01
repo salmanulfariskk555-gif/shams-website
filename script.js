@@ -5,12 +5,12 @@
   // final stylesheet in the document and remains the authority over legacy CSS.
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20270101-clean-theme-v3");
+    url.searchParams.set("v", "20270101-teal-gold-v4");
     link.href = url.href;
   });
   document.querySelectorAll('link[rel="stylesheet"][href*="brand-theme.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
-    url.searchParams.set("v", "20270101-clean-theme-v3");
+    url.searchParams.set("v", "20270101-teal-gold-v4");
     link.href = url.href;
   });
   const themeMeta = document.querySelector('meta[name="theme-color"]');
