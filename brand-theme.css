@@ -504,3 +504,29 @@ html body .setup-copy>a:hover{
   background:#E6B83E!important;
   color:#002C31!important;
 }
+
+
+/* Header cleanup: remove closed New Year offer remnants and old blue dropdowns. */
+html body>header .shams-newyear-countdown{display:none!important}
+html body>header .dropdown,
+html body>header .dropdown a,
+html body>header .service-mega,
+html body>header .mega-cats,
+html body>header .mega-panels,
+html body>header .mega-panel,
+html body>header .mega-panel a,
+html body>header .company-menu,
+html body>header .company-menu a,
+html body>header .company-menu .subdropdown{
+ background-color:#00383D!important;
+}
+html body>header .dropdown a,
+html body>header .mega-panel a,
+html body>header .company-menu a{
+ color:#F7F5EC!important;
+}
+html body>header .dropdown a:hover,
+html body>header .mega-panel a:hover,
+html body>header .company-menu a:hover{
+ background:#E6B83E!important;color:#002C31!important;
+}
