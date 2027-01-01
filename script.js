@@ -5,6 +5,8 @@
   document.querySelectorAll('link[rel="stylesheet"][href*="styles.css"]').forEach(link => {
     const url = new URL(link.href, window.location.href);
     url.searchParams.set("v", "20270101-brand-theme-v2");
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.setAttribute("content", "#002C31");
     link.href = url.href;
   });
 
