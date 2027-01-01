@@ -385,3 +385,23 @@ html body .page-content[style*="background"] li{
     white-space:nowrap!important;
   }
 }
+
+
+/* ===== NESTED FREE-ZONE MENU PALETTE FIX ===== */
+@media (min-width:901px){
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdrop,
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdropdown{
+    background:#00383D!important;background-color:#00383D!important;
+    border-color:rgba(230,184,62,.65)!important;
+  }
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdropdown>a,
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdrop>.subdropdown>a{
+    display:block!important;width:100%!important;box-sizing:border-box!important;
+    color:#F7F5EC!important;background:#00383D!important;
+    border-bottom:1px solid rgba(247,245,236,.16)!important;
+  }
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdropdown>a:hover,
+  html body>header>nav>.navlinks>.drop>.dropdown.company-menu .subdrop>.subdropdown>a:hover{
+    color:#002C31!important;background:#E6B83E!important;
+  }
+}
