@@ -78,7 +78,7 @@ for (const file of htmlFiles) {
     }
     if (result.overflow) failures.push(`HORIZONTAL OVERFLOW ${currentPath}: desktop`);
     if (result.headerCount !== 1 || result.navCount !== 1) failures.push(`DUPLICATE HEADER/NAV ${currentPath}: header=${result.headerCount}, nav=${result.navCount}`);
-    if (!result.themeLoaded || !result.themeHref.includes("20270101-teal-gold-v4")) failures.push(`THEME CSS ${currentPath}: missing or stale brand-theme stylesheet (${result.themeHref})`);
+    if (!result.themeLoaded || !result.themeHref.includes("20270101-header-clean-v5")) failures.push(`THEME CSS ${currentPath}: missing or stale brand-theme stylesheet (${result.themeHref})`);
   }
 }
 
