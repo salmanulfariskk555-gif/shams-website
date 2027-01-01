@@ -1,0 +1,84 @@
+/* SHAMS Brand Theme — authoritative stylesheet loaded after legacy styles.
+   Deep teal + warm gold palette from the approved New Year reference. */
+:root{
+ --shams-brand-deep:#002C31;
+ --shams-brand-teal:#00383D;
+ --shams-brand-mid:#06474A;
+ --shams-brand-gold:#E6B83E;
+ --shams-brand-gold-light:#F4D36B;
+ --shams-brand-white:#F7F5EC;
+}
+html body{--navy:#002C31!important;--gold:#E6B83E!important}
+html body>header,html body header,html body footer,html body .shams-site-footer{
+ background:#002C31!important;background-color:#002C31!important;
+}
+html body>header>.topbar,html body header .topbar{
+ background:#002C31!important;background-color:#002C31!important;
+}
+html body>header>.head,html body header .head{
+ background:#00383D!important;background-color:#00383D!important;
+}
+html body>header>nav,html body header>nav,html body header nav,
+html body>header>nav>.navlinks,html body header nav .navlinks{
+ background:#00383D!important;background-color:#00383D!important;
+}
+html body>header>nav .navlinks>a,html body>header>nav .navlinks>.drop>button,
+html body header nav .navlinks>a,html body header nav .navlinks>.drop>button{
+ color:#F7F5EC!important;background:transparent!important;
+}
+html body>header>nav .navlinks>a:hover,html body>header>nav .navlinks>.drop>button:hover,
+html body header nav .navlinks>a:hover,html body header nav .navlinks>.drop>button:hover,
+html body>header>nav .navlinks>a:focus,html body>header>nav .navlinks>.drop>button:focus{
+ color:#F4D36B!important;background:rgba(230,184,62,.12)!important;
+}
+html body>header>nav .navlinks>a.nav-refer,html body header nav .navlinks>a.nav-refer{
+ color:#E6B83E!important;
+}
+html body>header>nav .dropdown,html body>header>nav .company-menu,
+html body>header>nav .service-mega,html body>header>nav .wide-menu,
+html body>header>nav .subdropdown,html body header nav .dropdown,
+html body header nav .company-menu,html body header nav .service-mega{
+ background:#002C31!important;background-color:#002C31!important;
+ border-color:#E6B83E!important;
+}
+html body>header>nav .dropdown a,html body>header>nav .company-menu>a,
+html body>header>nav .subdrop-trigger,html body>header>nav .service-mega a,
+html body header nav .dropdown a,html body header nav .company-menu>a,
+html body header nav .service-mega a{
+ color:#F7F5EC!important;background:transparent!important;
+}
+html body>header>nav .dropdown a:hover,html body>header>nav .company-menu>a:hover,
+html body>header>nav .service-mega a:hover,html body header nav .dropdown a:hover{
+ color:#F4D36B!important;background:#06474A!important;
+}
+html body>header>.head>.call,html body>header>.head>.refer-cta,
+html body header .call,html body header .refer-cta,
+html body .goldbtn,html body .navcta,html body button.goldbtn,
+html body input[type=submit],html body .outlinebtn:hover{
+ background:#E6B83E!important;background-color:#E6B83E!important;
+ border-color:#E6B83E!important;color:#002C31!important;
+}
+html body>header>.head>.call:hover,html body>header>.head>.refer-cta:hover,
+html body .goldbtn:hover,html body .navcta:hover,html body button.goldbtn:hover{
+ background:#F4D36B!important;background-color:#F4D36B!important;
+ border-color:#F4D36B!important;color:#002C31!important;
+}
+html body .why,html body .calculator,html body .cta-band,html body .page-hero{
+ background-color:#002C31!important;
+}
+html body .hero .shade{
+ background:linear-gradient(90deg,rgba(0,35,39,.88),rgba(0,44,49,.58) 58%,rgba(0,44,49,.18))!important;
+}
+html body .eyebrow,html body .herotext>label,html body .hero em,
+html body h2 em,html body .nav-refer,html body .points p>b,
+html body .steps article>b,html body .sectionhead .eyebrow{
+ color:#E6B83E!important;
+}
+html body .topflex a:hover,html body footer a:hover{color:#F4D36B!important}
+html body .wa-float{background:#168B60!important;color:#fff!important}
+@media(max-width:900px){
+ html body>header>nav.mobile-open,html body header>nav.mobile-open,
+ html body>header>nav.mobile-open>.navlinks,html body header>nav.mobile-open .navlinks{
+  background:#00383D!important;background-color:#00383D!important;
+ }
+}
